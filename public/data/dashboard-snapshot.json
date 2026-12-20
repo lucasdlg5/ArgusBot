@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-20T08:34:26.899Z",
+  "generatedAt": "2026-12-20T14:55:27.161Z",
   "homeLocation": {
     "lat": -23.305,
     "lng": -45.965,
@@ -388,7 +388,7 @@
       "estimated_package_price": 4.99,
       "min_historical_price": 4.99,
       "max_historical_price": 4.99,
-      "days_since_last_seen": 174,
+      "days_since_last_seen": 175,
       "last_seen_at": "2026-06-28T13:50:53.000Z",
       "observations_count": 1
     },
@@ -847,7 +847,7 @@
       "estimated_package_price": 7.68,
       "min_historical_price": 7.68,
       "max_historical_price": 7.68,
-      "days_since_last_seen": 174,
+      "days_since_last_seen": 175,
       "last_seen_at": "2026-06-28T13:50:53.000Z",
       "observations_count": 1
     },
@@ -1051,7 +1051,7 @@
       "estimated_package_price": 10.99,
       "min_historical_price": 10.99,
       "max_historical_price": 10.99,
-      "days_since_last_seen": 185,
+      "days_since_last_seen": 186,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -2122,7 +2122,7 @@
       "estimated_package_price": 8.29,
       "min_historical_price": 8.29,
       "max_historical_price": 8.29,
-      "days_since_last_seen": 185,
+      "days_since_last_seen": 186,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -2377,7 +2377,7 @@
       "estimated_package_price": 7.89,
       "min_historical_price": 6.49,
       "max_historical_price": 8.49,
-      "days_since_last_seen": 365,
+      "days_since_last_seen": 366,
       "last_seen_at": "2025-12-19T12:29:55.000Z",
       "observations_count": 2
     },
@@ -3720,7 +3720,7 @@
       "estimated_package_price": 17.49,
       "min_historical_price": 17.49,
       "max_historical_price": 17.49,
-      "days_since_last_seen": 150,
+      "days_since_last_seen": 151,
       "last_seen_at": "2026-07-22T13:14:00.000Z",
       "observations_count": 1
     },
@@ -3754,7 +3754,7 @@
       "estimated_package_price": 10.99,
       "min_historical_price": 10.99,
       "max_historical_price": 10.99,
-      "days_since_last_seen": 185,
+      "days_since_last_seen": 186,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -4026,7 +4026,7 @@
       "estimated_package_price": 8.4,
       "min_historical_price": 8.06,
       "max_historical_price": 8.54,
-      "days_since_last_seen": 185,
+      "days_since_last_seen": 186,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 2
     },
@@ -4043,7 +4043,7 @@
       "estimated_package_price": 3.57,
       "min_historical_price": 3.48,
       "max_historical_price": 3.78,
-      "days_since_last_seen": 174,
+      "days_since_last_seen": 175,
       "last_seen_at": "2026-06-28T13:50:53.000Z",
       "observations_count": 2
     },
@@ -4315,7 +4315,7 @@
       "estimated_package_price": 6.49,
       "min_historical_price": 6.49,
       "max_historical_price": 6.49,
-      "days_since_last_seen": 150,
+      "days_since_last_seen": 151,
       "last_seen_at": "2026-07-22T13:14:00.000Z",
       "observations_count": 2
     },
@@ -4400,7 +4400,7 @@
       "estimated_package_price": 6.19,
       "min_historical_price": 6.19,
       "max_historical_price": 6.19,
-      "days_since_last_seen": 174,
+      "days_since_last_seen": 175,
       "last_seen_at": "2026-06-28T13:50:53.000Z",
       "observations_count": 1
     },
@@ -5012,7 +5012,7 @@
       "estimated_package_price": 7.99,
       "min_historical_price": 7.99,
       "max_historical_price": 7.99,
-      "days_since_last_seen": 365,
+      "days_since_last_seen": 366,
       "last_seen_at": "2025-12-19T12:29:55.000Z",
       "observations_count": 1
     },
@@ -5573,7 +5573,7 @@
       "estimated_package_price": 7.39,
       "min_historical_price": 7.39,
       "max_historical_price": 7.39,
-      "days_since_last_seen": 185,
+      "days_since_last_seen": 186,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -5692,7 +5692,7 @@
       "estimated_package_price": 13.07,
       "min_historical_price": 13.07,
       "max_historical_price": 13.07,
-      "days_since_last_seen": 185,
+      "days_since_last_seen": 186,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -5777,7 +5777,7 @@
       "estimated_package_price": 0.59,
       "min_historical_price": 0.59,
       "max_historical_price": 0.59,
-      "days_since_last_seen": 171,
+      "days_since_last_seen": 172,
       "last_seen_at": "2026-07-01T10:52:02.000Z",
       "observations_count": 2
     },
@@ -5913,7 +5913,7 @@
       "estimated_package_price": 6.99,
       "min_historical_price": 6.99,
       "max_historical_price": 6.99,
-      "days_since_last_seen": 365,
+      "days_since_last_seen": 366,
       "last_seen_at": "2025-12-19T12:29:55.000Z",
       "observations_count": 1
     },
@@ -6185,7 +6185,7 @@
       "estimated_package_price": 4.99,
       "min_historical_price": 4.99,
       "max_historical_price": 4.99,
-      "days_since_last_seen": 174,
+      "days_since_last_seen": 175,
       "last_seen_at": "2026-06-28T13:50:53.000Z",
       "observations_count": 1
     },
@@ -6236,7 +6236,7 @@
       "estimated_package_price": 7.99,
       "min_historical_price": 7.99,
       "max_historical_price": 7.99,
-      "days_since_last_seen": 185,
+      "days_since_last_seen": 186,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -6287,7 +6287,7 @@
       "estimated_package_price": 14.99,
       "min_historical_price": 14.99,
       "max_historical_price": 14.99,
-      "days_since_last_seen": 185,
+      "days_since_last_seen": 186,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -6338,7 +6338,7 @@
       "estimated_package_price": 15.47,
       "min_historical_price": 15.47,
       "max_historical_price": 15.47,
-      "days_since_last_seen": 185,
+      "days_since_last_seen": 186,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -6440,7 +6440,7 @@
       "estimated_package_price": 19.99,
       "min_historical_price": 19.99,
       "max_historical_price": 19.99,
-      "days_since_last_seen": 174,
+      "days_since_last_seen": 175,
       "last_seen_at": "2026-06-28T13:50:53.000Z",
       "observations_count": 1
     },
@@ -6627,7 +6627,7 @@
       "estimated_package_price": 3.49,
       "min_historical_price": 3.49,
       "max_historical_price": 3.49,
-      "days_since_last_seen": 171,
+      "days_since_last_seen": 172,
       "last_seen_at": "2026-07-01T10:52:02.000Z",
       "observations_count": 1
     },
@@ -6644,7 +6644,7 @@
       "estimated_package_price": 2.29,
       "min_historical_price": 2.29,
       "max_historical_price": 2.29,
-      "days_since_last_seen": 171,
+      "days_since_last_seen": 172,
       "last_seen_at": "2026-07-01T10:52:02.000Z",
       "observations_count": 1
     },
@@ -6729,7 +6729,7 @@
       "estimated_package_price": 52.08,
       "min_historical_price": 52.08,
       "max_historical_price": 52.08,
-      "days_since_last_seen": 185,
+      "days_since_last_seen": 186,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -6882,7 +6882,7 @@
       "estimated_package_price": 7.99,
       "min_historical_price": 7.99,
       "max_historical_price": 7.99,
-      "days_since_last_seen": 185,
+      "days_since_last_seen": 186,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -6950,7 +6950,7 @@
       "estimated_package_price": 25.77,
       "min_historical_price": 25.77,
       "max_historical_price": 25.77,
-      "days_since_last_seen": 185,
+      "days_since_last_seen": 186,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -6984,7 +6984,7 @@
       "estimated_package_price": 7.29,
       "min_historical_price": 7.29,
       "max_historical_price": 7.29,
-      "days_since_last_seen": 185,
+      "days_since_last_seen": 186,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -7001,7 +7001,7 @@
       "estimated_package_price": 35.63,
       "min_historical_price": 35.63,
       "max_historical_price": 35.63,
-      "days_since_last_seen": 185,
+      "days_since_last_seen": 186,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -7290,7 +7290,7 @@
       "estimated_package_price": 5.99,
       "min_historical_price": 5.99,
       "max_historical_price": 5.99,
-      "days_since_last_seen": 174,
+      "days_since_last_seen": 175,
       "last_seen_at": "2026-06-28T13:50:53.000Z",
       "observations_count": 1
     },
@@ -7460,7 +7460,7 @@
       "estimated_package_price": 11.49,
       "min_historical_price": 11.49,
       "max_historical_price": 11.49,
-      "days_since_last_seen": 150,
+      "days_since_last_seen": 151,
       "last_seen_at": "2026-07-22T13:14:00.000Z",
       "observations_count": 1
     },
@@ -8242,7 +8242,7 @@
       "estimated_package_price": 19.02,
       "min_historical_price": 18,
       "max_historical_price": 21.98,
-      "days_since_last_seen": 185,
+      "days_since_last_seen": 186,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -8327,7 +8327,7 @@
       "estimated_package_price": 6.49,
       "min_historical_price": 6.49,
       "max_historical_price": 6.49,
-      "days_since_last_seen": 174,
+      "days_since_last_seen": 175,
       "last_seen_at": "2026-06-28T13:50:53.000Z",
       "observations_count": 1
     },
@@ -8830,7 +8830,7 @@
       "products_tracked": 3,
       "competitiveness_index": 100,
       "basket_category_cost": 76.96,
-      "min_days_since_seen": 174,
+      "min_days_since_seen": 175,
       "max_days_since_seen": 187,
       "freshness_tier": "> 30 dias"
     },
@@ -8874,8 +8874,8 @@
       "products_tracked": 1,
       "competitiveness_index": 95.4,
       "basket_category_cost": 19.02,
-      "min_days_since_seen": 185,
-      "max_days_since_seen": 185,
+      "min_days_since_seen": 186,
+      "max_days_since_seen": 186,
       "freshness_tier": "> 30 dias"
     },
     {
@@ -8885,8 +8885,8 @@
       "products_tracked": 5,
       "competitiveness_index": 100,
       "basket_category_cost": 87.67,
-      "min_days_since_seen": 185,
-      "max_days_since_seen": 185,
+      "min_days_since_seen": 186,
+      "max_days_since_seen": 186,
       "freshness_tier": "> 30 dias"
     },
     {
@@ -8896,8 +8896,8 @@
       "products_tracked": 9,
       "competitiveness_index": 100,
       "basket_category_cost": 138.67,
-      "min_days_since_seen": 185,
-      "max_days_since_seen": 185,
+      "min_days_since_seen": 186,
+      "max_days_since_seen": 186,
       "freshness_tier": "> 30 dias"
     },
     {
@@ -462097,7 +462097,7 @@
       "momSpendDeltaPct": null,
       "dailySpendRateHistorical": 0.8,
       "dailySpendRateCurrentMonth": 0,
-      "activeSpanDays": 186,
+      "activeSpanDays": 187,
       "avgDaysBetweenVisits": null,
       "visitsPerWeek": 0.04,
       "firstPurchaseAt": "2026-06-17T13:36:36.000Z",
