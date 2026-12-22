@@ -1,19 +1,19 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-22T11:52:09.398Z",
+  "generatedAt": "2026-12-22T18:23:21.727Z",
   "homeLocation": {
     "lat": -23.305,
     "lng": -45.965,
     "address": "Jacareí / São Paulo - SP (Coordenadas Protegidas OpSec)"
   },
   "kpis": {
-    "totalMonthSpent": 626.01,
-    "potentialMonthlySavings": 167.02,
-    "vrVaBurnAmount": 626.01,
+    "totalMonthSpent": 678.45,
+    "potentialMonthlySavings": 185.51,
+    "vrVaBurnAmount": 678.45,
     "vrVaMonthlyBudget": 850,
-    "vrVaBurnRatePct": 73.6,
-    "reconciliationRatePct": 27,
-    "scannedReceiptsCount": 37,
+    "vrVaBurnRatePct": 79.8,
+    "reconciliationRatePct": 28.9,
+    "scannedReceiptsCount": 38,
     "pluggyTransactionsCount": 0,
     "collectedPricesCount": 0
   },
@@ -65,7 +65,7 @@
       "estimated_package_price": 17.98,
       "min_historical_price": 5.45,
       "max_historical_price": 23.34,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 2
     },
@@ -99,7 +99,7 @@
       "estimated_package_price": 13.99,
       "min_historical_price": 13.99,
       "max_historical_price": 13.99,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -167,7 +167,7 @@
       "estimated_package_price": 6.99,
       "min_historical_price": 6.99,
       "max_historical_price": 6.99,
-      "days_since_last_seen": 217,
+      "days_since_last_seen": 218,
       "last_seen_at": "2026-05-18T17:29:43.000Z",
       "observations_count": 1
     },
@@ -184,7 +184,7 @@
       "estimated_package_price": 2.69,
       "min_historical_price": 2.69,
       "max_historical_price": 2.69,
-      "days_since_last_seen": 217,
+      "days_since_last_seen": 218,
       "last_seen_at": "2026-05-18T17:29:43.000Z",
       "observations_count": 1
     },
@@ -286,7 +286,7 @@
       "estimated_package_price": 21.98,
       "min_historical_price": 21.98,
       "max_historical_price": 21.98,
-      "days_since_last_seen": 159,
+      "days_since_last_seen": 160,
       "last_seen_at": "2026-07-15T16:24:56.000Z",
       "observations_count": 1
     },
@@ -337,7 +337,7 @@
       "estimated_package_price": 8.99,
       "min_historical_price": 5.39,
       "max_historical_price": 8.99,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -388,7 +388,7 @@
       "estimated_package_price": 4.99,
       "min_historical_price": 4.99,
       "max_historical_price": 4.99,
-      "days_since_last_seen": 176,
+      "days_since_last_seen": 177,
       "last_seen_at": "2026-06-28T13:50:53.000Z",
       "observations_count": 1
     },
@@ -405,7 +405,7 @@
       "estimated_package_price": 4.99,
       "min_historical_price": 4.99,
       "max_historical_price": 4.99,
-      "days_since_last_seen": 187,
+      "days_since_last_seen": 188,
       "last_seen_at": "2026-06-17T17:24:45.000Z",
       "observations_count": 1
     },
@@ -541,7 +541,7 @@
       "estimated_package_price": 2.29,
       "min_historical_price": 2.29,
       "max_historical_price": 2.29,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -609,7 +609,7 @@
       "estimated_package_price": 20.89,
       "min_historical_price": 20.89,
       "max_historical_price": 20.89,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -654,15 +654,15 @@
       "base_unit": "un",
       "standard_package_size": 1,
       "is_essential": true,
-      "store_id": "34125694-9b81-4873-b4b4-f10d47a3beb5",
-      "store_name": "Mercado Identificado",
-      "estimated_base_price": 6.39,
-      "estimated_package_price": 6.39,
+      "store_id": "c013869d-0289-4f38-9022-51e7c7e5ed6b",
+      "store_name": "COMERCIAL MATRIZ LTDA",
+      "estimated_base_price": 5.94,
+      "estimated_package_price": 5.94,
       "min_historical_price": 2.19,
       "max_historical_price": 16.99,
-      "days_since_last_seen": 100,
-      "last_seen_at": "2026-09-12T17:04:36.000Z",
-      "observations_count": 1
+      "days_since_last_seen": 229,
+      "last_seen_at": "2026-05-07T01:52:00.000Z",
+      "observations_count": 2
     },
     {
       "canonical_product_id": "3ffa5249-9b1a-4c00-adec-41c6f7b2e735",
@@ -671,15 +671,15 @@
       "base_unit": "un",
       "standard_package_size": 1,
       "is_essential": true,
-      "store_id": "c013869d-0289-4f38-9022-51e7c7e5ed6b",
-      "store_name": "COMERCIAL MATRIZ LTDA",
-      "estimated_base_price": 10.94,
-      "estimated_package_price": 10.94,
+      "store_id": "34125694-9b81-4873-b4b4-f10d47a3beb5",
+      "store_name": "Mercado Identificado",
+      "estimated_base_price": 6.39,
+      "estimated_package_price": 6.39,
       "min_historical_price": 2.19,
       "max_historical_price": 16.99,
-      "days_since_last_seen": 229,
-      "last_seen_at": "2026-05-07T01:52:00.000Z",
-      "observations_count": 2
+      "days_since_last_seen": 101,
+      "last_seen_at": "2026-09-12T17:04:36.000Z",
+      "observations_count": 1
     },
     {
       "canonical_product_id": "3ffa5249-9b1a-4c00-adec-41c6f7b2e735",
@@ -728,7 +728,7 @@
       "estimated_package_price": 4.99,
       "min_historical_price": 4.99,
       "max_historical_price": 4.99,
-      "days_since_last_seen": 189,
+      "days_since_last_seen": 190,
       "last_seen_at": "2026-06-15T15:37:41.000Z",
       "observations_count": 1
     },
@@ -762,7 +762,7 @@
       "estimated_package_price": 6.49,
       "min_historical_price": 6.49,
       "max_historical_price": 6.49,
-      "days_since_last_seen": 200,
+      "days_since_last_seen": 201,
       "last_seen_at": "2026-06-04T15:49:25.000Z",
       "observations_count": 1
     },
@@ -847,7 +847,7 @@
       "estimated_package_price": 7.68,
       "min_historical_price": 7.68,
       "max_historical_price": 7.68,
-      "days_since_last_seen": 176,
+      "days_since_last_seen": 177,
       "last_seen_at": "2026-06-28T13:50:53.000Z",
       "observations_count": 1
     },
@@ -915,7 +915,7 @@
       "estimated_package_price": 7.49,
       "min_historical_price": 5.99,
       "max_historical_price": 7.49,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -932,7 +932,7 @@
       "estimated_package_price": 3.19,
       "min_historical_price": 3.19,
       "max_historical_price": 3.19,
-      "days_since_last_seen": 217,
+      "days_since_last_seen": 218,
       "last_seen_at": "2026-05-18T17:29:43.000Z",
       "observations_count": 1
     },
@@ -949,7 +949,7 @@
       "estimated_package_price": 17.99,
       "min_historical_price": 17.99,
       "max_historical_price": 17.99,
-      "days_since_last_seen": 202,
+      "days_since_last_seen": 203,
       "last_seen_at": "2026-06-02T16:00:39.000Z",
       "observations_count": 1
     },
@@ -983,7 +983,7 @@
       "estimated_package_price": 4.99,
       "min_historical_price": 4.99,
       "max_historical_price": 4.99,
-      "days_since_last_seen": 159,
+      "days_since_last_seen": 160,
       "last_seen_at": "2026-07-15T16:24:56.000Z",
       "observations_count": 1
     },
@@ -1051,7 +1051,7 @@
       "estimated_package_price": 10.99,
       "min_historical_price": 10.99,
       "max_historical_price": 10.99,
-      "days_since_last_seen": 187,
+      "days_since_last_seen": 188,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -1068,7 +1068,7 @@
       "estimated_package_price": 10.79,
       "min_historical_price": 10.79,
       "max_historical_price": 10.79,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -1115,11 +1115,11 @@
       "is_essential": true,
       "store_id": "34125694-9b81-4873-b4b4-f10d47a3beb5",
       "store_name": "Mercado Identificado",
-      "estimated_base_price": 7.36,
-      "estimated_package_price": 7.36,
+      "estimated_base_price": 6.76,
+      "estimated_package_price": 6.76,
       "min_historical_price": 2.69,
       "max_historical_price": 7.99,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 4
     },
@@ -1136,7 +1136,7 @@
       "estimated_package_price": 1.37,
       "min_historical_price": 1.37,
       "max_historical_price": 2.99,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -1221,7 +1221,7 @@
       "estimated_package_price": 11.49,
       "min_historical_price": 11.49,
       "max_historical_price": 11.49,
-      "days_since_last_seen": 160,
+      "days_since_last_seen": 161,
       "last_seen_at": "2026-07-14T16:16:00.000Z",
       "observations_count": 1
     },
@@ -1238,7 +1238,7 @@
       "estimated_package_price": 12.99,
       "min_historical_price": 12.99,
       "max_historical_price": 12.99,
-      "days_since_last_seen": 160,
+      "days_since_last_seen": 161,
       "last_seen_at": "2026-07-14T16:16:00.000Z",
       "observations_count": 1
     },
@@ -1289,7 +1289,7 @@
       "estimated_package_price": 3.99,
       "min_historical_price": 3.99,
       "max_historical_price": 3.99,
-      "days_since_last_seen": 189,
+      "days_since_last_seen": 190,
       "last_seen_at": "2026-06-15T15:37:41.000Z",
       "observations_count": 1
     },
@@ -1561,7 +1561,7 @@
       "estimated_package_price": 0.99,
       "min_historical_price": 0.99,
       "max_historical_price": 0.99,
-      "days_since_last_seen": 200,
+      "days_since_last_seen": 201,
       "last_seen_at": "2026-06-04T15:49:25.000Z",
       "observations_count": 1
     },
@@ -1578,7 +1578,7 @@
       "estimated_package_price": 15.49,
       "min_historical_price": 15.49,
       "max_historical_price": 15.49,
-      "days_since_last_seen": 200,
+      "days_since_last_seen": 201,
       "last_seen_at": "2026-06-04T15:49:25.000Z",
       "observations_count": 1
     },
@@ -1663,7 +1663,7 @@
       "estimated_package_price": 2.69,
       "min_historical_price": 2.69,
       "max_historical_price": 2.69,
-      "days_since_last_seen": 217,
+      "days_since_last_seen": 218,
       "last_seen_at": "2026-05-18T17:29:43.000Z",
       "observations_count": 1
     },
@@ -1680,7 +1680,7 @@
       "estimated_package_price": 7.99,
       "min_historical_price": 7.99,
       "max_historical_price": 7.99,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -1714,7 +1714,7 @@
       "estimated_package_price": 2.29,
       "min_historical_price": 2.29,
       "max_historical_price": 2.29,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -1748,7 +1748,7 @@
       "estimated_package_price": 14.99,
       "min_historical_price": 14.99,
       "max_historical_price": 14.99,
-      "days_since_last_seen": 193,
+      "days_since_last_seen": 194,
       "last_seen_at": "2026-06-11T17:54:12.000Z",
       "observations_count": 1
     },
@@ -1884,7 +1884,7 @@
       "estimated_package_price": 12.52,
       "min_historical_price": 12.52,
       "max_historical_price": 12.52,
-      "days_since_last_seen": 32,
+      "days_since_last_seen": 33,
       "last_seen_at": "2026-11-19T15:50:24.000Z",
       "observations_count": 1
     },
@@ -2071,7 +2071,7 @@
       "estimated_package_price": 0.99,
       "min_historical_price": 0.99,
       "max_historical_price": 0.99,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -2122,7 +2122,7 @@
       "estimated_package_price": 8.29,
       "min_historical_price": 8.29,
       "max_historical_price": 8.29,
-      "days_since_last_seen": 187,
+      "days_since_last_seen": 188,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -2190,7 +2190,7 @@
       "estimated_package_price": 7.99,
       "min_historical_price": 7.99,
       "max_historical_price": 7.99,
-      "days_since_last_seen": 189,
+      "days_since_last_seen": 190,
       "last_seen_at": "2026-06-15T15:37:41.000Z",
       "observations_count": 1
     },
@@ -2356,13 +2356,13 @@
       "is_essential": false,
       "store_id": "5a565221-4cbe-4621-bb2c-748b1eeb612f",
       "store_name": "MERCADO SOUZA",
-      "estimated_base_price": 0.00387,
-      "estimated_package_price": 7.74,
+      "estimated_base_price": 0.003995,
+      "estimated_package_price": 7.99,
       "min_historical_price": 3.49,
       "max_historical_price": 8.49,
-      "days_since_last_seen": 3,
-      "last_seen_at": "2026-12-18T21:28:48.000Z",
-      "observations_count": 3
+      "days_since_last_seen": 0,
+      "last_seen_at": "2026-12-21T23:16:47.000Z",
+      "observations_count": 4
     },
     {
       "canonical_product_id": "b03aa752-2652-41d9-8eae-2b1e7f9a5e9f",
@@ -2377,7 +2377,7 @@
       "estimated_package_price": 7.89,
       "min_historical_price": 6.49,
       "max_historical_price": 8.49,
-      "days_since_last_seen": 367,
+      "days_since_last_seen": 368,
       "last_seen_at": "2025-12-19T12:29:55.000Z",
       "observations_count": 2
     },
@@ -2428,7 +2428,7 @@
       "estimated_package_price": 5.49,
       "min_historical_price": 5.49,
       "max_historical_price": 5.49,
-      "days_since_last_seen": 154,
+      "days_since_last_seen": 155,
       "last_seen_at": "2026-07-20T15:08:36.000Z",
       "observations_count": 1
     },
@@ -2462,7 +2462,7 @@
       "estimated_package_price": 6.99,
       "min_historical_price": 6.99,
       "max_historical_price": 6.99,
-      "days_since_last_seen": 29,
+      "days_since_last_seen": 30,
       "last_seen_at": "2026-11-22T16:51:56.000Z",
       "observations_count": 1
     },
@@ -2475,8 +2475,8 @@
       "is_essential": true,
       "store_id": "c013869d-0289-4f38-9022-51e7c7e5ed6b",
       "store_name": "COMERCIAL MATRIZ LTDA",
-      "estimated_base_price": 3.2,
-      "estimated_package_price": 3.2,
+      "estimated_base_price": 5.55,
+      "estimated_package_price": 5.55,
       "min_historical_price": 2.19,
       "max_historical_price": 6.99,
       "days_since_last_seen": 229,
@@ -2547,7 +2547,7 @@
       "estimated_package_price": 5,
       "min_historical_price": 2.29,
       "max_historical_price": 13.99,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 4
     },
@@ -2598,7 +2598,7 @@
       "estimated_package_price": 4.49,
       "min_historical_price": 4.49,
       "max_historical_price": 4.49,
-      "days_since_last_seen": 217,
+      "days_since_last_seen": 218,
       "last_seen_at": "2026-05-18T17:29:43.000Z",
       "observations_count": 1
     },
@@ -2615,7 +2615,7 @@
       "estimated_package_price": 0.99,
       "min_historical_price": 0.99,
       "max_historical_price": 0.99,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -2649,7 +2649,7 @@
       "estimated_package_price": 7.99,
       "min_historical_price": 7.99,
       "max_historical_price": 7.99,
-      "days_since_last_seen": 29,
+      "days_since_last_seen": 30,
       "last_seen_at": "2026-11-22T16:51:56.000Z",
       "observations_count": 1
     },
@@ -2666,7 +2666,7 @@
       "estimated_package_price": 7.99,
       "min_historical_price": 7.99,
       "max_historical_price": 7.99,
-      "days_since_last_seen": 29,
+      "days_since_last_seen": 30,
       "last_seen_at": "2026-11-22T16:51:56.000Z",
       "observations_count": 1
     },
@@ -2853,7 +2853,7 @@
       "estimated_package_price": 13.59,
       "min_historical_price": 13.59,
       "max_historical_price": 13.59,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -2870,7 +2870,7 @@
       "estimated_package_price": 11.99,
       "min_historical_price": 11.99,
       "max_historical_price": 11.99,
-      "days_since_last_seen": 29,
+      "days_since_last_seen": 30,
       "last_seen_at": "2026-11-22T16:51:56.000Z",
       "observations_count": 1
     },
@@ -2887,7 +2887,7 @@
       "estimated_package_price": 34.98,
       "min_historical_price": 34.98,
       "max_historical_price": 34.98,
-      "days_since_last_seen": 189,
+      "days_since_last_seen": 190,
       "last_seen_at": "2026-06-15T15:37:41.000Z",
       "observations_count": 1
     },
@@ -2955,7 +2955,7 @@
       "estimated_package_price": 7.99,
       "min_historical_price": 7.99,
       "max_historical_price": 7.99,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -2972,7 +2972,7 @@
       "estimated_package_price": 16.99,
       "min_historical_price": 16.99,
       "max_historical_price": 16.99,
-      "days_since_last_seen": 29,
+      "days_since_last_seen": 30,
       "last_seen_at": "2026-11-22T16:51:56.000Z",
       "observations_count": 1
     },
@@ -3074,7 +3074,7 @@
       "estimated_package_price": 16.99,
       "min_historical_price": 7.49,
       "max_historical_price": 16.99,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -3108,7 +3108,7 @@
       "estimated_package_price": 4.49,
       "min_historical_price": 4.49,
       "max_historical_price": 4.49,
-      "days_since_last_seen": 217,
+      "days_since_last_seen": 218,
       "last_seen_at": "2026-05-18T17:29:43.000Z",
       "observations_count": 6
     },
@@ -3261,7 +3261,7 @@
       "estimated_package_price": 3.49,
       "min_historical_price": 3.49,
       "max_historical_price": 3.49,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -3295,7 +3295,7 @@
       "estimated_package_price": 8.69,
       "min_historical_price": 8.69,
       "max_historical_price": 8.69,
-      "days_since_last_seen": 159,
+      "days_since_last_seen": 160,
       "last_seen_at": "2026-07-15T16:24:56.000Z",
       "observations_count": 1
     },
@@ -3346,7 +3346,7 @@
       "estimated_package_price": 21.99,
       "min_historical_price": 21.99,
       "max_historical_price": 21.99,
-      "days_since_last_seen": 189,
+      "days_since_last_seen": 190,
       "last_seen_at": "2026-06-15T15:37:41.000Z",
       "observations_count": 1
     },
@@ -3397,7 +3397,7 @@
       "estimated_package_price": 20.79,
       "min_historical_price": 20.79,
       "max_historical_price": 20.79,
-      "days_since_last_seen": 29,
+      "days_since_last_seen": 30,
       "last_seen_at": "2026-11-22T16:51:56.000Z",
       "observations_count": 1
     },
@@ -3499,7 +3499,7 @@
       "estimated_package_price": 3.29,
       "min_historical_price": 3.29,
       "max_historical_price": 3.29,
-      "days_since_last_seen": 217,
+      "days_since_last_seen": 218,
       "last_seen_at": "2026-05-18T17:29:43.000Z",
       "observations_count": 1
     },
@@ -3686,7 +3686,7 @@
       "estimated_package_price": 16.99,
       "min_historical_price": 16.99,
       "max_historical_price": 16.99,
-      "days_since_last_seen": 154,
+      "days_since_last_seen": 155,
       "last_seen_at": "2026-07-20T15:08:36.000Z",
       "observations_count": 1
     },
@@ -3703,7 +3703,7 @@
       "estimated_package_price": 16.99,
       "min_historical_price": 16.99,
       "max_historical_price": 16.99,
-      "days_since_last_seen": 160,
+      "days_since_last_seen": 161,
       "last_seen_at": "2026-07-14T16:16:00.000Z",
       "observations_count": 1
     },
@@ -3720,7 +3720,7 @@
       "estimated_package_price": 17.49,
       "min_historical_price": 17.49,
       "max_historical_price": 17.49,
-      "days_since_last_seen": 152,
+      "days_since_last_seen": 153,
       "last_seen_at": "2026-07-22T13:14:00.000Z",
       "observations_count": 1
     },
@@ -3754,7 +3754,7 @@
       "estimated_package_price": 10.99,
       "min_historical_price": 10.99,
       "max_historical_price": 10.99,
-      "days_since_last_seen": 187,
+      "days_since_last_seen": 188,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -3822,7 +3822,7 @@
       "estimated_package_price": 2.29,
       "min_historical_price": 2.29,
       "max_historical_price": 2.29,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -3856,7 +3856,7 @@
       "estimated_package_price": 9.39,
       "min_historical_price": 7.99,
       "max_historical_price": 9.99,
-      "days_since_last_seen": 32,
+      "days_since_last_seen": 33,
       "last_seen_at": "2026-11-19T15:50:24.000Z",
       "observations_count": 2
     },
@@ -3890,7 +3890,7 @@
       "estimated_package_price": 3.99,
       "min_historical_price": 3.99,
       "max_historical_price": 3.99,
-      "days_since_last_seen": 217,
+      "days_since_last_seen": 218,
       "last_seen_at": "2026-05-18T17:29:43.000Z",
       "observations_count": 1
     },
@@ -3941,7 +3941,7 @@
       "estimated_package_price": 33.9,
       "min_historical_price": 33.9,
       "max_historical_price": 33.9,
-      "days_since_last_seen": 29,
+      "days_since_last_seen": 30,
       "last_seen_at": "2026-11-22T16:51:56.000Z",
       "observations_count": 1
     },
@@ -4026,7 +4026,7 @@
       "estimated_package_price": 8.4,
       "min_historical_price": 8.06,
       "max_historical_price": 8.54,
-      "days_since_last_seen": 187,
+      "days_since_last_seen": 188,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 2
     },
@@ -4043,7 +4043,7 @@
       "estimated_package_price": 3.57,
       "min_historical_price": 3.48,
       "max_historical_price": 3.78,
-      "days_since_last_seen": 176,
+      "days_since_last_seen": 177,
       "last_seen_at": "2026-06-28T13:50:53.000Z",
       "observations_count": 2
     },
@@ -4162,25 +4162,8 @@
       "estimated_package_price": 6.09,
       "min_historical_price": 5.39,
       "max_historical_price": 6.39,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
-      "observations_count": 2
-    },
-    {
-      "canonical_product_id": "5164028b-446b-4523-bcdb-9ac7c450d1eb",
-      "product_name": "LEITE COND ITALAC SE",
-      "category": "Laticínios",
-      "base_unit": "un",
-      "standard_package_size": 1,
-      "is_essential": true,
-      "store_id": "7e01b69c-ddea-4fce-aa20-4cabf5519aa7",
-      "store_name": "COMERCIAL NUTRI T LTDA",
-      "estimated_base_price": 6.39,
-      "estimated_package_price": 6.39,
-      "min_historical_price": 5.39,
-      "max_historical_price": 6.39,
-      "days_since_last_seen": 118,
-      "last_seen_at": "2026-08-25T21:24:28.000Z",
       "observations_count": 2
     },
     {
@@ -4199,6 +4182,23 @@
       "days_since_last_seen": 229,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
+    },
+    {
+      "canonical_product_id": "5164028b-446b-4523-bcdb-9ac7c450d1eb",
+      "product_name": "LEITE COND ITALAC SE",
+      "category": "Laticínios",
+      "base_unit": "un",
+      "standard_package_size": 1,
+      "is_essential": true,
+      "store_id": "7e01b69c-ddea-4fce-aa20-4cabf5519aa7",
+      "store_name": "COMERCIAL NUTRI T LTDA",
+      "estimated_base_price": 6.39,
+      "estimated_package_price": 6.39,
+      "min_historical_price": 5.39,
+      "max_historical_price": 6.39,
+      "days_since_last_seen": 118,
+      "last_seen_at": "2026-08-25T21:24:28.000Z",
+      "observations_count": 2
     },
     {
       "canonical_product_id": "7ee7c22b-4141-45e7-a99e-b3eff0e65e52",
@@ -4230,8 +4230,25 @@
       "estimated_package_price": 6.99,
       "min_historical_price": 6.99,
       "max_historical_price": 6.99,
-      "days_since_last_seen": 202,
+      "days_since_last_seen": 203,
       "last_seen_at": "2026-06-02T16:00:39.000Z",
+      "observations_count": 1
+    },
+    {
+      "canonical_product_id": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+      "product_name": "LEITE CONDENSADO MOCA S",
+      "category": "Laticínios",
+      "base_unit": "un",
+      "standard_package_size": 1,
+      "is_essential": true,
+      "store_id": "5a565221-4cbe-4621-bb2c-748b1eeb612f",
+      "store_name": "MERCADO SOUZA",
+      "estimated_base_price": 5.99,
+      "estimated_package_price": 5.99,
+      "min_historical_price": 5.99,
+      "max_historical_price": 5.99,
+      "days_since_last_seen": 0,
+      "last_seen_at": "2026-12-21T23:16:47.000Z",
       "observations_count": 1
     },
     {
@@ -4247,7 +4264,7 @@
       "estimated_package_price": 2.62,
       "min_historical_price": 1.39,
       "max_historical_price": 5.49,
-      "days_since_last_seen": 217,
+      "days_since_last_seen": 218,
       "last_seen_at": "2026-05-18T17:29:43.000Z",
       "observations_count": 2
     },
@@ -4315,7 +4332,7 @@
       "estimated_package_price": 6.49,
       "min_historical_price": 6.49,
       "max_historical_price": 6.49,
-      "days_since_last_seen": 152,
+      "days_since_last_seen": 153,
       "last_seen_at": "2026-07-22T13:14:00.000Z",
       "observations_count": 2
     },
@@ -4332,7 +4349,7 @@
       "estimated_package_price": 5.49,
       "min_historical_price": 5.49,
       "max_historical_price": 5.49,
-      "days_since_last_seen": 193,
+      "days_since_last_seen": 194,
       "last_seen_at": "2026-06-11T17:54:12.000Z",
       "observations_count": 2
     },
@@ -4400,8 +4417,25 @@
       "estimated_package_price": 6.19,
       "min_historical_price": 6.19,
       "max_historical_price": 6.19,
-      "days_since_last_seen": 176,
+      "days_since_last_seen": 177,
       "last_seen_at": "2026-06-28T13:50:53.000Z",
+      "observations_count": 1
+    },
+    {
+      "canonical_product_id": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+      "product_name": "LEITE PO ITAMBE INST 40",
+      "category": "Laticínios",
+      "base_unit": "un",
+      "standard_package_size": 1,
+      "is_essential": true,
+      "store_id": "5a565221-4cbe-4621-bb2c-748b1eeb612f",
+      "store_name": "MERCADO SOUZA",
+      "estimated_base_price": 14.99,
+      "estimated_package_price": 14.99,
+      "min_historical_price": 14.99,
+      "max_historical_price": 14.99,
+      "days_since_last_seen": 0,
+      "last_seen_at": "2026-12-21T23:16:47.000Z",
       "observations_count": 1
     },
     {
@@ -4417,7 +4451,7 @@
       "estimated_package_price": 1.69,
       "min_historical_price": 1.69,
       "max_historical_price": 1.69,
-      "days_since_last_seen": 160,
+      "days_since_last_seen": 161,
       "last_seen_at": "2026-07-14T16:16:00.000Z",
       "observations_count": 2
     },
@@ -4553,7 +4587,7 @@
       "estimated_package_price": 23.99,
       "min_historical_price": 23.99,
       "max_historical_price": 23.99,
-      "days_since_last_seen": 29,
+      "days_since_last_seen": 30,
       "last_seen_at": "2026-11-22T16:51:56.000Z",
       "observations_count": 1
     },
@@ -4570,7 +4604,7 @@
       "estimated_package_price": 6.49,
       "min_historical_price": 6.49,
       "max_historical_price": 6.49,
-      "days_since_last_seen": 202,
+      "days_since_last_seen": 203,
       "last_seen_at": "2026-06-02T16:00:39.000Z",
       "observations_count": 1
     },
@@ -4706,7 +4740,7 @@
       "estimated_package_price": 5.69,
       "min_historical_price": 3.29,
       "max_historical_price": 5.69,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -4757,7 +4791,7 @@
       "estimated_package_price": 2.9,
       "min_historical_price": 2.69,
       "max_historical_price": 2.99,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 2
     },
@@ -4808,7 +4842,7 @@
       "estimated_package_price": 10.79,
       "min_historical_price": 10.79,
       "max_historical_price": 10.79,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -4859,7 +4893,7 @@
       "estimated_package_price": 14.49,
       "min_historical_price": 14.49,
       "max_historical_price": 14.49,
-      "days_since_last_seen": 159,
+      "days_since_last_seen": 160,
       "last_seen_at": "2026-07-15T16:24:56.000Z",
       "observations_count": 1
     },
@@ -4910,7 +4944,7 @@
       "estimated_package_price": 10.16,
       "min_historical_price": 2.69,
       "max_historical_price": 10.99,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 4
     },
@@ -4961,7 +4995,7 @@
       "estimated_package_price": 8.49,
       "min_historical_price": 8.49,
       "max_historical_price": 8.49,
-      "days_since_last_seen": 202,
+      "days_since_last_seen": 203,
       "last_seen_at": "2026-06-02T16:00:39.000Z",
       "observations_count": 1
     },
@@ -4978,7 +5012,7 @@
       "estimated_package_price": 7.99,
       "min_historical_price": 7.99,
       "max_historical_price": 7.99,
-      "days_since_last_seen": 29,
+      "days_since_last_seen": 30,
       "last_seen_at": "2026-11-22T16:51:56.000Z",
       "observations_count": 1
     },
@@ -5012,7 +5046,7 @@
       "estimated_package_price": 7.99,
       "min_historical_price": 7.99,
       "max_historical_price": 7.99,
-      "days_since_last_seen": 367,
+      "days_since_last_seen": 368,
       "last_seen_at": "2025-12-19T12:29:55.000Z",
       "observations_count": 1
     },
@@ -5029,7 +5063,7 @@
       "estimated_package_price": 11.49,
       "min_historical_price": 11.49,
       "max_historical_price": 11.49,
-      "days_since_last_seen": 154,
+      "days_since_last_seen": 155,
       "last_seen_at": "2026-07-20T15:08:36.000Z",
       "observations_count": 1
     },
@@ -5063,7 +5097,7 @@
       "estimated_package_price": 1.15,
       "min_historical_price": 1.15,
       "max_historical_price": 1.15,
-      "days_since_last_seen": 189,
+      "days_since_last_seen": 190,
       "last_seen_at": "2026-06-15T15:37:41.000Z",
       "observations_count": 1
     },
@@ -5080,7 +5114,7 @@
       "estimated_package_price": 23.98,
       "min_historical_price": 23.98,
       "max_historical_price": 23.98,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -5199,7 +5233,7 @@
       "estimated_package_price": 5.54,
       "min_historical_price": 4.49,
       "max_historical_price": 7.99,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 2
     },
@@ -5229,11 +5263,11 @@
       "is_essential": true,
       "store_id": "34125694-9b81-4873-b4b4-f10d47a3beb5",
       "store_name": "Mercado Identificado",
-      "estimated_base_price": 20.16,
-      "estimated_package_price": 20.16,
+      "estimated_base_price": 12.92,
+      "estimated_package_price": 12.92,
       "min_historical_price": 7.49,
       "max_historical_price": 25.59,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 2
     },
@@ -5284,7 +5318,7 @@
       "estimated_package_price": 3.49,
       "min_historical_price": 3.49,
       "max_historical_price": 3.49,
-      "days_since_last_seen": 217,
+      "days_since_last_seen": 218,
       "last_seen_at": "2026-05-18T17:29:43.000Z",
       "observations_count": 1
     },
@@ -5318,7 +5352,7 @@
       "estimated_package_price": 10.49,
       "min_historical_price": 10.49,
       "max_historical_price": 10.49,
-      "days_since_last_seen": 217,
+      "days_since_last_seen": 218,
       "last_seen_at": "2026-05-18T17:29:43.000Z",
       "observations_count": 1
     },
@@ -5352,7 +5386,7 @@
       "estimated_package_price": 12.99,
       "min_historical_price": 12.99,
       "max_historical_price": 12.99,
-      "days_since_last_seen": 217,
+      "days_since_last_seen": 218,
       "last_seen_at": "2026-05-18T17:29:43.000Z",
       "observations_count": 1
     },
@@ -5382,8 +5416,8 @@
       "is_essential": true,
       "store_id": "c013869d-0289-4f38-9022-51e7c7e5ed6b",
       "store_name": "COMERCIAL MATRIZ LTDA",
-      "estimated_base_price": 2.59,
-      "estimated_package_price": 2.59,
+      "estimated_base_price": 6.19,
+      "estimated_package_price": 6.19,
       "min_historical_price": 1.99,
       "max_historical_price": 7.99,
       "days_since_last_seen": 229,
@@ -5420,7 +5454,7 @@
       "estimated_package_price": 3.69,
       "min_historical_price": 3.69,
       "max_historical_price": 3.69,
-      "days_since_last_seen": 217,
+      "days_since_last_seen": 218,
       "last_seen_at": "2026-05-18T17:29:43.000Z",
       "observations_count": 1
     },
@@ -5471,7 +5505,7 @@
       "estimated_package_price": 19.99,
       "min_historical_price": 19.99,
       "max_historical_price": 19.99,
-      "days_since_last_seen": 193,
+      "days_since_last_seen": 194,
       "last_seen_at": "2026-06-11T17:54:12.000Z",
       "observations_count": 1
     },
@@ -5518,8 +5552,8 @@
       "is_essential": true,
       "store_id": "eb9168e8-73ae-4e9e-94a1-cd5417fb677b",
       "store_name": "COMERCIAL MATRIZ",
-      "estimated_base_price": 0.04018,
-      "estimated_package_price": 40.18,
+      "estimated_base_price": 0.04002,
+      "estimated_package_price": 40.02,
       "min_historical_price": 39.9,
       "max_historical_price": 40.3,
       "days_since_last_seen": 7,
@@ -5573,7 +5607,7 @@
       "estimated_package_price": 7.39,
       "min_historical_price": 7.39,
       "max_historical_price": 7.39,
-      "days_since_last_seen": 187,
+      "days_since_last_seen": 188,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -5607,7 +5641,7 @@
       "estimated_package_price": 8.49,
       "min_historical_price": 7.39,
       "max_historical_price": 9.99,
-      "days_since_last_seen": 189,
+      "days_since_last_seen": 190,
       "last_seen_at": "2026-06-15T15:37:41.000Z",
       "observations_count": 1
     },
@@ -5624,7 +5658,7 @@
       "estimated_package_price": 9.99,
       "min_historical_price": 7.39,
       "max_historical_price": 9.99,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -5641,7 +5675,7 @@
       "estimated_package_price": 5.99,
       "min_historical_price": 5.99,
       "max_historical_price": 5.99,
-      "days_since_last_seen": 217,
+      "days_since_last_seen": 218,
       "last_seen_at": "2026-05-18T17:29:43.000Z",
       "observations_count": 1
     },
@@ -5692,7 +5726,7 @@
       "estimated_package_price": 13.07,
       "min_historical_price": 13.07,
       "max_historical_price": 13.07,
-      "days_since_last_seen": 187,
+      "days_since_last_seen": 188,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -5794,7 +5828,7 @@
       "estimated_package_price": 47.99,
       "min_historical_price": 47.99,
       "max_historical_price": 47.99,
-      "days_since_last_seen": 32,
+      "days_since_last_seen": 33,
       "last_seen_at": "2026-11-19T15:50:24.000Z",
       "observations_count": 1
     },
@@ -5845,7 +5879,7 @@
       "estimated_package_price": 10.49,
       "min_historical_price": 10.49,
       "max_historical_price": 10.49,
-      "days_since_last_seen": 193,
+      "days_since_last_seen": 194,
       "last_seen_at": "2026-06-11T17:54:12.000Z",
       "observations_count": 1
     },
@@ -5879,7 +5913,7 @@
       "estimated_package_price": 19.57,
       "min_historical_price": 2.29,
       "max_historical_price": 59.9,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 2
     },
@@ -5913,7 +5947,7 @@
       "estimated_package_price": 6.99,
       "min_historical_price": 6.99,
       "max_historical_price": 6.99,
-      "days_since_last_seen": 367,
+      "days_since_last_seen": 368,
       "last_seen_at": "2025-12-19T12:29:55.000Z",
       "observations_count": 1
     },
@@ -6083,7 +6117,7 @@
       "estimated_package_price": 17.99,
       "min_historical_price": 17.99,
       "max_historical_price": 17.99,
-      "days_since_last_seen": 32,
+      "days_since_last_seen": 33,
       "last_seen_at": "2026-11-19T15:50:24.000Z",
       "observations_count": 1
     },
@@ -6185,7 +6219,7 @@
       "estimated_package_price": 4.99,
       "min_historical_price": 4.99,
       "max_historical_price": 4.99,
-      "days_since_last_seen": 176,
+      "days_since_last_seen": 177,
       "last_seen_at": "2026-06-28T13:50:53.000Z",
       "observations_count": 1
     },
@@ -6236,7 +6270,7 @@
       "estimated_package_price": 7.99,
       "min_historical_price": 7.99,
       "max_historical_price": 7.99,
-      "days_since_last_seen": 187,
+      "days_since_last_seen": 188,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -6270,7 +6304,7 @@
       "estimated_package_price": 16.99,
       "min_historical_price": 7.49,
       "max_historical_price": 16.99,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -6287,7 +6321,7 @@
       "estimated_package_price": 14.99,
       "min_historical_price": 14.99,
       "max_historical_price": 14.99,
-      "days_since_last_seen": 187,
+      "days_since_last_seen": 188,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -6338,7 +6372,7 @@
       "estimated_package_price": 15.47,
       "min_historical_price": 15.47,
       "max_historical_price": 15.47,
-      "days_since_last_seen": 187,
+      "days_since_last_seen": 188,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -6355,7 +6389,7 @@
       "estimated_package_price": 0.99,
       "min_historical_price": 0.99,
       "max_historical_price": 0.99,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -6406,7 +6440,7 @@
       "estimated_package_price": 31.89,
       "min_historical_price": 31.89,
       "max_historical_price": 31.89,
-      "days_since_last_seen": 29,
+      "days_since_last_seen": 30,
       "last_seen_at": "2026-11-22T16:51:56.000Z",
       "observations_count": 1
     },
@@ -6423,7 +6457,7 @@
       "estimated_package_price": 17.99,
       "min_historical_price": 17.99,
       "max_historical_price": 17.99,
-      "days_since_last_seen": 29,
+      "days_since_last_seen": 30,
       "last_seen_at": "2026-11-22T16:51:56.000Z",
       "observations_count": 1
     },
@@ -6440,7 +6474,7 @@
       "estimated_package_price": 19.99,
       "min_historical_price": 19.99,
       "max_historical_price": 19.99,
-      "days_since_last_seen": 176,
+      "days_since_last_seen": 177,
       "last_seen_at": "2026-06-28T13:50:53.000Z",
       "observations_count": 1
     },
@@ -6457,7 +6491,7 @@
       "estimated_package_price": 24.85,
       "min_historical_price": 15.99,
       "max_historical_price": 28.64,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 2
     },
@@ -6491,7 +6525,7 @@
       "estimated_package_price": 45.16,
       "min_historical_price": 34.56,
       "max_historical_price": 69.91,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 2
     },
@@ -6678,7 +6712,7 @@
       "estimated_package_price": 74.19,
       "min_historical_price": 74.19,
       "max_historical_price": 74.19,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -6729,7 +6763,7 @@
       "estimated_package_price": 52.08,
       "min_historical_price": 52.08,
       "max_historical_price": 52.08,
-      "days_since_last_seen": 187,
+      "days_since_last_seen": 188,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -6848,7 +6882,7 @@
       "estimated_package_price": 44.46,
       "min_historical_price": 44.46,
       "max_historical_price": 44.46,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -6882,7 +6916,7 @@
       "estimated_package_price": 7.99,
       "min_historical_price": 7.99,
       "max_historical_price": 7.99,
-      "days_since_last_seen": 187,
+      "days_since_last_seen": 188,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -6950,7 +6984,7 @@
       "estimated_package_price": 25.77,
       "min_historical_price": 25.77,
       "max_historical_price": 25.77,
-      "days_since_last_seen": 187,
+      "days_since_last_seen": 188,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -6984,7 +7018,7 @@
       "estimated_package_price": 7.29,
       "min_historical_price": 7.29,
       "max_historical_price": 7.29,
-      "days_since_last_seen": 187,
+      "days_since_last_seen": 188,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -7001,7 +7035,7 @@
       "estimated_package_price": 35.63,
       "min_historical_price": 35.63,
       "max_historical_price": 35.63,
-      "days_since_last_seen": 187,
+      "days_since_last_seen": 188,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -7086,7 +7120,7 @@
       "estimated_package_price": 8.49,
       "min_historical_price": 0.99,
       "max_historical_price": 10.99,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 4
     },
@@ -7137,24 +7171,7 @@
       "estimated_package_price": 0.99,
       "min_historical_price": 0.99,
       "max_historical_price": 0.99,
-      "days_since_last_seen": 100,
-      "last_seen_at": "2026-09-12T17:04:36.000Z",
-      "observations_count": 1
-    },
-    {
-      "canonical_product_id": "8b972d7a-0df6-4b16-a381-05a253041873",
-      "product_name": "REFR PO TANG LAR/MAN",
-      "category": "Mercearia",
-      "base_unit": "un",
-      "standard_package_size": 1,
-      "is_essential": true,
-      "store_id": "34125694-9b81-4873-b4b4-f10d47a3beb5",
-      "store_name": "Mercado Identificado",
-      "estimated_base_price": 0.99,
-      "estimated_package_price": 0.99,
-      "min_historical_price": 0.99,
-      "max_historical_price": 12.89,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -7173,6 +7190,23 @@
       "max_historical_price": 12.89,
       "days_since_last_seen": 118,
       "last_seen_at": "2026-08-25T21:24:28.000Z",
+      "observations_count": 1
+    },
+    {
+      "canonical_product_id": "8b972d7a-0df6-4b16-a381-05a253041873",
+      "product_name": "REFR PO TANG LAR/MAN",
+      "category": "Mercearia",
+      "base_unit": "un",
+      "standard_package_size": 1,
+      "is_essential": true,
+      "store_id": "34125694-9b81-4873-b4b4-f10d47a3beb5",
+      "store_name": "Mercado Identificado",
+      "estimated_base_price": 0.99,
+      "estimated_package_price": 0.99,
+      "min_historical_price": 0.99,
+      "max_historical_price": 12.89,
+      "days_since_last_seen": 101,
+      "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
     {
@@ -7218,11 +7252,11 @@
       "is_essential": true,
       "store_id": "34125694-9b81-4873-b4b4-f10d47a3beb5",
       "store_name": "Mercado Identificado",
-      "estimated_base_price": 14.29,
-      "estimated_package_price": 14.29,
+      "estimated_base_price": 6.69,
+      "estimated_package_price": 6.69,
       "min_historical_price": 0.99,
       "max_historical_price": 19.99,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 2
     },
@@ -7256,7 +7290,7 @@
       "estimated_package_price": 25.9,
       "min_historical_price": 0.99,
       "max_historical_price": 25.9,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -7273,7 +7307,7 @@
       "estimated_package_price": 1.29,
       "min_historical_price": 1.29,
       "max_historical_price": 1.29,
-      "days_since_last_seen": 189,
+      "days_since_last_seen": 190,
       "last_seen_at": "2026-06-15T15:37:41.000Z",
       "observations_count": 1
     },
@@ -7290,7 +7324,7 @@
       "estimated_package_price": 5.99,
       "min_historical_price": 5.99,
       "max_historical_price": 5.99,
-      "days_since_last_seen": 176,
+      "days_since_last_seen": 177,
       "last_seen_at": "2026-06-28T13:50:53.000Z",
       "observations_count": 1
     },
@@ -7307,7 +7341,7 @@
       "estimated_package_price": 5.99,
       "min_historical_price": 5.99,
       "max_historical_price": 5.99,
-      "days_since_last_seen": 105,
+      "days_since_last_seen": 106,
       "last_seen_at": "2026-09-07T15:59:01.000Z",
       "observations_count": 8
     },
@@ -7358,7 +7392,7 @@
       "estimated_package_price": 10.99,
       "min_historical_price": 5.69,
       "max_historical_price": 10.99,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -7375,7 +7409,7 @@
       "estimated_package_price": 25.59,
       "min_historical_price": 25.59,
       "max_historical_price": 25.59,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -7460,7 +7494,7 @@
       "estimated_package_price": 11.49,
       "min_historical_price": 11.49,
       "max_historical_price": 11.49,
-      "days_since_last_seen": 152,
+      "days_since_last_seen": 153,
       "last_seen_at": "2026-07-22T13:14:00.000Z",
       "observations_count": 1
     },
@@ -7507,8 +7541,8 @@
       "is_essential": true,
       "store_id": "c013869d-0289-4f38-9022-51e7c7e5ed6b",
       "store_name": "COMERCIAL MATRIZ LTDA",
-      "estimated_base_price": 8.21,
-      "estimated_package_price": 8.21,
+      "estimated_base_price": 3.48,
+      "estimated_package_price": 3.48,
       "min_historical_price": 2.19,
       "max_historical_price": 10.79,
       "days_since_last_seen": 229,
@@ -7562,7 +7596,7 @@
       "estimated_package_price": 5.69,
       "min_historical_price": 5.69,
       "max_historical_price": 5.69,
-      "days_since_last_seen": 29,
+      "days_since_last_seen": 30,
       "last_seen_at": "2026-11-22T16:51:56.000Z",
       "observations_count": 1
     },
@@ -7800,7 +7834,7 @@
       "estimated_package_price": 15.99,
       "min_historical_price": 15.99,
       "max_historical_price": 15.99,
-      "days_since_last_seen": 189,
+      "days_since_last_seen": 190,
       "last_seen_at": "2026-06-15T15:37:41.000Z",
       "observations_count": 1
     },
@@ -7851,26 +7885,9 @@
       "estimated_package_price": 6.99,
       "min_historical_price": 6.99,
       "max_historical_price": 6.99,
-      "days_since_last_seen": 217,
+      "days_since_last_seen": 218,
       "last_seen_at": "2026-05-18T17:29:43.000Z",
       "observations_count": 1
-    },
-    {
-      "canonical_product_id": "32e5e0f6-cf1f-4ee8-8a69-46d530e33aef",
-      "product_name": "SELET LEG OLE LT 170",
-      "category": "Mercearia",
-      "base_unit": "un",
-      "standard_package_size": 1,
-      "is_essential": true,
-      "store_id": "c013869d-0289-4f38-9022-51e7c7e5ed6b",
-      "store_name": "COMERCIAL MATRIZ LTDA",
-      "estimated_base_price": 3.1,
-      "estimated_package_price": 3.1,
-      "min_historical_price": 2.59,
-      "max_historical_price": 4.29,
-      "days_since_last_seen": 229,
-      "last_seen_at": "2026-05-07T01:52:00.000Z",
-      "observations_count": 2
     },
     {
       "canonical_product_id": "32e5e0f6-cf1f-4ee8-8a69-46d530e33aef",
@@ -7885,9 +7902,26 @@
       "estimated_package_price": 3.59,
       "min_historical_price": 2.59,
       "max_historical_price": 4.29,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
+    },
+    {
+      "canonical_product_id": "32e5e0f6-cf1f-4ee8-8a69-46d530e33aef",
+      "product_name": "SELET LEG OLE LT 170",
+      "category": "Mercearia",
+      "base_unit": "un",
+      "standard_package_size": 1,
+      "is_essential": true,
+      "store_id": "c013869d-0289-4f38-9022-51e7c7e5ed6b",
+      "store_name": "COMERCIAL MATRIZ LTDA",
+      "estimated_base_price": 3.78,
+      "estimated_package_price": 3.78,
+      "min_historical_price": 2.59,
+      "max_historical_price": 4.29,
+      "days_since_last_seen": 229,
+      "last_seen_at": "2026-05-07T01:52:00.000Z",
+      "observations_count": 2
     },
     {
       "canonical_product_id": "fa0b8c6e-238b-40d7-8f8a-e7fa62620417",
@@ -7902,7 +7936,7 @@
       "estimated_package_price": 27.9,
       "min_historical_price": 27.9,
       "max_historical_price": 27.9,
-      "days_since_last_seen": 160,
+      "days_since_last_seen": 161,
       "last_seen_at": "2026-07-14T16:16:00.000Z",
       "observations_count": 1
     },
@@ -7936,7 +7970,7 @@
       "estimated_package_price": 24.99,
       "min_historical_price": 24.99,
       "max_historical_price": 24.99,
-      "days_since_last_seen": 202,
+      "days_since_last_seen": 203,
       "last_seen_at": "2026-06-02T16:00:39.000Z",
       "observations_count": 1
     },
@@ -7953,7 +7987,7 @@
       "estimated_package_price": 59.9,
       "min_historical_price": 59.9,
       "max_historical_price": 59.9,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -7987,7 +8021,7 @@
       "estimated_package_price": 0.99,
       "min_historical_price": 0.99,
       "max_historical_price": 25.9,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -8021,7 +8055,7 @@
       "estimated_package_price": 9.99,
       "min_historical_price": 9.99,
       "max_historical_price": 9.99,
-      "days_since_last_seen": 187,
+      "days_since_last_seen": 188,
       "last_seen_at": "2026-06-17T17:24:45.000Z",
       "observations_count": 1
     },
@@ -8055,7 +8089,7 @@
       "estimated_package_price": 19.99,
       "min_historical_price": 19.99,
       "max_historical_price": 19.99,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -8123,7 +8157,7 @@
       "estimated_package_price": 9.99,
       "min_historical_price": 9.99,
       "max_historical_price": 9.99,
-      "days_since_last_seen": 29,
+      "days_since_last_seen": 30,
       "last_seen_at": "2026-11-22T16:51:56.000Z",
       "observations_count": 1
     },
@@ -8208,7 +8242,7 @@
       "estimated_package_price": 10.99,
       "min_historical_price": 10.99,
       "max_historical_price": 10.99,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -8242,7 +8276,7 @@
       "estimated_package_price": 19.02,
       "min_historical_price": 18,
       "max_historical_price": 21.98,
-      "days_since_last_seen": 187,
+      "days_since_last_seen": 188,
       "last_seen_at": "2026-06-17T13:36:36.000Z",
       "observations_count": 1
     },
@@ -8327,7 +8361,7 @@
       "estimated_package_price": 6.49,
       "min_historical_price": 6.49,
       "max_historical_price": 6.49,
-      "days_since_last_seen": 176,
+      "days_since_last_seen": 177,
       "last_seen_at": "2026-06-28T13:50:53.000Z",
       "observations_count": 1
     },
@@ -8344,7 +8378,7 @@
       "estimated_package_price": 14.49,
       "min_historical_price": 14.49,
       "max_historical_price": 14.49,
-      "days_since_last_seen": 200,
+      "days_since_last_seen": 201,
       "last_seen_at": "2026-06-04T15:49:25.000Z",
       "observations_count": 1
     },
@@ -8361,7 +8395,7 @@
       "estimated_package_price": 8.99,
       "min_historical_price": 8.99,
       "max_historical_price": 8.99,
-      "days_since_last_seen": 200,
+      "days_since_last_seen": 201,
       "last_seen_at": "2026-06-04T15:49:25.000Z",
       "observations_count": 1
     },
@@ -8378,7 +8412,7 @@
       "estimated_package_price": 14.89,
       "min_historical_price": 13.99,
       "max_historical_price": 17,
-      "days_since_last_seen": 160,
+      "days_since_last_seen": 161,
       "last_seen_at": "2026-07-14T16:16:00.000Z",
       "observations_count": 2
     },
@@ -8412,7 +8446,7 @@
       "estimated_package_price": 4.99,
       "min_historical_price": 4.99,
       "max_historical_price": 4.99,
-      "days_since_last_seen": 29,
+      "days_since_last_seen": 30,
       "last_seen_at": "2026-11-22T16:51:56.000Z",
       "observations_count": 1
     },
@@ -8429,7 +8463,7 @@
       "estimated_package_price": 7.99,
       "min_historical_price": 7.99,
       "max_historical_price": 16.99,
-      "days_since_last_seen": 100,
+      "days_since_last_seen": 101,
       "last_seen_at": "2026-09-12T17:04:36.000Z",
       "observations_count": 1
     },
@@ -8514,7 +8548,7 @@
       "estimated_package_price": 4.99,
       "min_historical_price": 4.99,
       "max_historical_price": 4.99,
-      "days_since_last_seen": 200,
+      "days_since_last_seen": 201,
       "last_seen_at": "2026-06-04T15:49:25.000Z",
       "observations_count": 1
     },
@@ -8531,7 +8565,7 @@
       "estimated_package_price": 4.49,
       "min_historical_price": 4.49,
       "max_historical_price": 4.49,
-      "days_since_last_seen": 193,
+      "days_since_last_seen": 194,
       "last_seen_at": "2026-06-11T17:54:12.000Z",
       "observations_count": 1
     }
@@ -8631,7 +8665,7 @@
       "category": "Mercearia",
       "products_tracked": 21,
       "competitiveness_index": 98.4,
-      "basket_category_cost": 252.44,
+      "basket_category_cost": 252.28,
       "min_days_since_seen": 7,
       "max_days_since_seen": 7,
       "freshness_tier": "< 15 dias"
@@ -8674,8 +8708,8 @@
       "store_name": "COMERCIAL MATRIZ LTDA",
       "category": "Mercearia",
       "products_tracked": 47,
-      "competitiveness_index": 101,
-      "basket_category_cost": 589.26,
+      "competitiveness_index": 100.7,
+      "basket_category_cost": 586.16,
       "min_days_since_seen": 229,
       "max_days_since_seen": 229,
       "freshness_tier": "> 30 dias"
@@ -8729,7 +8763,7 @@
       "store_name": "COMERCIAL NUTRI T LTDA",
       "category": "Mercearia",
       "products_tracked": 28,
-      "competitiveness_index": 94.4,
+      "competitiveness_index": 96.1,
       "basket_category_cost": 267.16,
       "min_days_since_seen": 118,
       "max_days_since_seen": 118,
@@ -8742,8 +8776,8 @@
       "products_tracked": 3,
       "competitiveness_index": 110.6,
       "basket_category_cost": 50.57,
-      "min_days_since_seen": 100,
-      "max_days_since_seen": 100,
+      "min_days_since_seen": 101,
+      "max_days_since_seen": 101,
       "freshness_tier": "> 30 dias"
     },
     {
@@ -8753,7 +8787,7 @@
       "products_tracked": 3,
       "competitiveness_index": 100,
       "basket_category_cost": 81.73,
-      "min_days_since_seen": 100,
+      "min_days_since_seen": 101,
       "max_days_since_seen": 171,
       "freshness_tier": "> 30 dias"
     },
@@ -8764,8 +8798,8 @@
       "products_tracked": 1,
       "competitiveness_index": 100,
       "basket_category_cost": 0.99,
-      "min_days_since_seen": 100,
-      "max_days_since_seen": 100,
+      "min_days_since_seen": 101,
+      "max_days_since_seen": 101,
       "freshness_tier": "> 30 dias"
     },
     {
@@ -8775,7 +8809,7 @@
       "products_tracked": 5,
       "competitiveness_index": 109.5,
       "basket_category_cost": 80.71,
-      "min_days_since_seen": 100,
+      "min_days_since_seen": 101,
       "max_days_since_seen": 171,
       "freshness_tier": "> 30 dias"
     },
@@ -8786,7 +8820,7 @@
       "products_tracked": 5,
       "competitiveness_index": 105.4,
       "basket_category_cost": 174.19,
-      "min_days_since_seen": 100,
+      "min_days_since_seen": 101,
       "max_days_since_seen": 171,
       "freshness_tier": "> 30 dias"
     },
@@ -8806,9 +8840,9 @@
       "store_name": "Mercado Identificado",
       "category": "Mercearia",
       "products_tracked": 51,
-      "competitiveness_index": 101.4,
-      "basket_category_cost": 674.19,
-      "min_days_since_seen": 100,
+      "competitiveness_index": 100.7,
+      "basket_category_cost": 658.75,
+      "min_days_since_seen": 101,
       "max_days_since_seen": 171,
       "freshness_tier": "> 30 dias"
     },
@@ -8818,8 +8852,8 @@
       "category": "Besteiras/Impulso",
       "products_tracked": 17,
       "competitiveness_index": 100,
-      "basket_category_cost": 278.79,
-      "min_days_since_seen": 3,
+      "basket_category_cost": 279.04,
+      "min_days_since_seen": 0,
       "max_days_since_seen": 390,
       "freshness_tier": "> 30 dias"
     },
@@ -8830,8 +8864,8 @@
       "products_tracked": 3,
       "competitiveness_index": 100,
       "basket_category_cost": 76.96,
-      "min_days_since_seen": 176,
-      "max_days_since_seen": 189,
+      "min_days_since_seen": 177,
+      "max_days_since_seen": 190,
       "freshness_tier": "> 30 dias"
     },
     {
@@ -8842,17 +8876,17 @@
       "competitiveness_index": 101.5,
       "basket_category_cost": 120.3,
       "min_days_since_seen": 6,
-      "max_days_since_seen": 217,
+      "max_days_since_seen": 218,
       "freshness_tier": "> 30 dias"
     },
     {
       "store_id": "5a565221-4cbe-4621-bb2c-748b1eeb612f",
       "store_name": "MERCADO SOUZA",
       "category": "Laticínios",
-      "products_tracked": 15,
+      "products_tracked": 17,
       "competitiveness_index": 100,
-      "basket_category_cost": 2076.93,
-      "min_days_since_seen": 3,
+      "basket_category_cost": 2097.91,
+      "min_days_since_seen": 0,
       "max_days_since_seen": 390,
       "freshness_tier": "> 30 dias"
     },
@@ -8874,8 +8908,8 @@
       "products_tracked": 1,
       "competitiveness_index": 95.4,
       "basket_category_cost": 19.02,
-      "min_days_since_seen": 187,
-      "max_days_since_seen": 187,
+      "min_days_since_seen": 188,
+      "max_days_since_seen": 188,
       "freshness_tier": "> 30 dias"
     },
     {
@@ -8885,8 +8919,8 @@
       "products_tracked": 5,
       "competitiveness_index": 100,
       "basket_category_cost": 87.67,
-      "min_days_since_seen": 187,
-      "max_days_since_seen": 187,
+      "min_days_since_seen": 188,
+      "max_days_since_seen": 188,
       "freshness_tier": "> 30 dias"
     },
     {
@@ -8896,8 +8930,8 @@
       "products_tracked": 9,
       "competitiveness_index": 100,
       "basket_category_cost": 138.67,
-      "min_days_since_seen": 187,
-      "max_days_since_seen": 187,
+      "min_days_since_seen": 188,
+      "max_days_since_seen": 188,
       "freshness_tier": "> 30 dias"
     },
     {
@@ -8951,8 +8985,8 @@
       "products_tracked": 14,
       "competitiveness_index": 100,
       "basket_category_cost": 209.17,
-      "min_days_since_seen": 29,
-      "max_days_since_seen": 29,
+      "min_days_since_seen": 30,
+      "max_days_since_seen": 30,
       "freshness_tier": "15-30 dias"
     }
   ],
@@ -9395,6 +9429,32 @@
       "latest_seen_package_size": 1000,
       "ref_month": "2026-12-01T00:00:00.000Z",
       "avg_std_package_price": 4.79,
+      "mom_inflation_pct": 0,
+      "shrinkflation_detected": false,
+      "package_reduction_pct": 0
+    },
+    {
+      "canonical_product_id": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+      "product_name": "LEITE CONDENSADO MOCA S",
+      "category": "Laticínios",
+      "base_unit": "un",
+      "standard_package_size": 1,
+      "latest_seen_package_size": 1,
+      "ref_month": "2026-12-01T00:00:00.000Z",
+      "avg_std_package_price": 5.99,
+      "mom_inflation_pct": 0,
+      "shrinkflation_detected": false,
+      "package_reduction_pct": 0
+    },
+    {
+      "canonical_product_id": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+      "product_name": "LEITE PO ITAMBE INST 40",
+      "category": "Laticínios",
+      "base_unit": "un",
+      "standard_package_size": 1,
+      "latest_seen_package_size": 1,
+      "ref_month": "2026-12-01T00:00:00.000Z",
+      "avg_std_package_price": 14.99,
       "mom_inflation_pct": 0,
       "shrinkflation_detected": false,
       "package_reduction_pct": 0
@@ -15971,9 +16031,20 @@
       "category": "Besteiras/Impulso",
       "is_essential": false,
       "spending_pillar": "Besteiras/Impulso",
+      "receipts_count": 4,
+      "reconciled_receipts_count": 4,
+      "total_spent": 166.39
+    },
+    {
+      "ref_month": "Tue Dec 01 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
+      "wallet_source": "VR_VA",
+      "payment_method": "VR_VA",
+      "category": "Laticínios",
+      "is_essential": true,
+      "spending_pillar": "Alimentação Essencial",
       "receipts_count": 3,
       "reconciled_receipts_count": 3,
-      "total_spent": 140.92
+      "total_spent": 56.91
     },
     {
       "ref_month": "Tue Dec 01 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
@@ -15985,17 +16056,6 @@
       "receipts_count": 2,
       "reconciled_receipts_count": 2,
       "total_spent": 30.19
-    },
-    {
-      "ref_month": "Tue Dec 01 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
-      "wallet_source": "VR_VA",
-      "payment_method": "VR_VA",
-      "category": "Laticínios",
-      "is_essential": true,
-      "spending_pillar": "Alimentação Essencial",
-      "receipts_count": 2,
-      "reconciled_receipts_count": 2,
-      "total_spent": 29.94
     },
     {
       "ref_month": "Sun Nov 01 2026 00:00:00 GMT+0000 (Coordinated Universal Time)",
@@ -17219,6 +17279,8 @@
       "LANCHE MINI PRES/QJO": 16.99,
       "LAVA ROUPAS OMO": 18.99,
       "LEIT HERCULES INT": 4.79,
+      "LEITE CONDENSADO MOCA S": 5.99,
+      "LEITE PO ITAMBE INST 40": 14.99,
       "LIMAO KG": 6,
       "MOLHO DE TOMATE QUERO 2": 1.79,
       "MUSSARELA": 55,
@@ -345923,8 +345985,8 @@
           "storeName": "COMERCIAL MATRIZ LTDA",
           "lat": -23.573414,
           "lng": -46.670881,
-          "itemsCount": 426,
-          "subtotalProducts": 311201.01,
+          "itemsCount": 428,
+          "subtotalProducts": 311256.23,
           "items": [
             {
               "productId": "cb4a20bd-de13-4c0e-905d-bd400610a24f",
@@ -346168,8 +346230,8 @@
               "productId": "3ffa5249-9b1a-4c00-adec-41c6f7b2e735",
               "productName": "BACIA MB PLASTICOS C",
               "packages": 2,
-              "packagePrice": 10.94,
-              "lineTotal": 21.88
+              "packagePrice": 5.94,
+              "lineTotal": 11.88
             },
             {
               "productId": "ab329e90-f0ac-4010-a29d-a3565bf0a5c7",
@@ -346329,8 +346391,8 @@
               "productId": "919e3d09-e7a1-41cb-b541-f8c7f4c80765",
               "productName": "BEBIDA MISTA SMIRNOFF",
               "packages": 2,
-              "packagePrice": 7.36,
-              "lineTotal": 14.72
+              "packagePrice": 6.76,
+              "lineTotal": 13.52
             },
             {
               "productId": "65ea6669-d71b-4f4f-b05b-4e970736953d",
@@ -346714,8 +346776,8 @@
               "productId": "a1759b8d-1d14-406a-bd44-6940bde4a57a",
               "productName": "COPO VISTA HOME ISIS",
               "packages": 2,
-              "packagePrice": 3.2,
-              "lineTotal": 6.4
+              "packagePrice": 5.55,
+              "lineTotal": 11.1
             },
             {
               "productId": "cf3d9ba4-eb9d-4ed6-95b9-7306fbff35c1",
@@ -347383,6 +347445,13 @@
               "lineTotal": 20.97
             },
             {
+              "productId": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+              "productName": "LEITE CONDENSADO MOCA S",
+              "packages": 3,
+              "packagePrice": 5.99,
+              "lineTotal": 17.97
+            },
+            {
               "productId": "a0ec019e-638c-4bc6-99fc-315d5cbd6f07",
               "productName": "LEITE GARRAFA JUSÇARA M",
               "packages": 3,
@@ -347451,6 +347520,13 @@
               "packages": 3,
               "packagePrice": 6.19,
               "lineTotal": 18.57
+            },
+            {
+              "productId": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+              "productName": "LEITE PO ITAMBE INST 40",
+              "packages": 3,
+              "packagePrice": 14.99,
+              "lineTotal": 44.97
             },
             {
               "productId": "fa500563-b7d0-4664-b226-eb63eb3082b3",
@@ -347827,8 +347903,8 @@
               "productId": "9a0b3919-fcc3-49e2-b18c-30d17bbbd3f0",
               "productName": "MORTA C/OURO 50",
               "packages": 2,
-              "packagePrice": 2.59,
-              "lineTotal": 5.18
+              "packagePrice": 6.19,
+              "lineTotal": 12.38
             },
             {
               "productId": "28c110e1-6b4c-4788-a7ee-d5c1cd9a4c1f",
@@ -347876,8 +347952,8 @@
               "productId": "cb694a10-0246-4474-a20a-dac634a05dc5",
               "productName": "NOZES C/CASCA KG BJ",
               "packages": 2,
-              "packagePrice": 40.18,
-              "lineTotal": 80.36
+              "packagePrice": 40.02,
+              "lineTotal": 80.04
             },
             {
               "productId": "61089b35-66da-44d2-ae28-fc136de02055",
@@ -348576,8 +348652,8 @@
               "productId": "96372bf3-79e0-4ce9-af41-62ecadf1492b",
               "productName": "SAB. FRANCIS S.856",
               "packages": 2,
-              "packagePrice": 8.21,
-              "lineTotal": 16.42
+              "packagePrice": 3.48,
+              "lineTotal": 6.96
             },
             {
               "productId": "a084aef8-bd8b-4432-b247-5267f6904b8e",
@@ -348702,8 +348778,8 @@
               "productId": "32e5e0f6-cf1f-4ee8-8a69-46d530e33aef",
               "productName": "SELET LEG OLE LT 170",
               "packages": 2,
-              "packagePrice": 3.1,
-              "lineTotal": 6.2
+              "packagePrice": 3.78,
+              "lineTotal": 7.56
             },
             {
               "productId": "0f8c8898-4d89-4c7c-a653-56e184af9d4f",
@@ -348911,13 +348987,13 @@
           ]
         }
       ],
-      "productsCost": 311201.01,
+      "productsCost": 311256.23,
       "totalDistanceKm": 6.7,
       "totalDurationMin": 11,
       "gasCost": 3.76,
       "uberCost": 21.14,
-      "totalWithGas": 311204.77,
-      "totalWithUber": 311222.15,
+      "totalWithGas": 311259.99,
+      "totalWithUber": 311277.37,
       "routeLegs": [
         {
           "fromName": "Minha Casa",
@@ -350458,8 +350534,8 @@
           "storeName": "MERCADO SOUZA",
           "lat": -23.573414,
           "lng": -46.670881,
-          "itemsCount": 113,
-          "subtotalProducts": 8290.17,
+          "itemsCount": 115,
+          "subtotalProducts": 8353.11,
           "items": [
             {
               "productId": "2af2aa86-8003-43a8-b682-12c82a5c07c0",
@@ -350819,6 +350895,13 @@
               "lineTotal": 20.97
             },
             {
+              "productId": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+              "productName": "LEITE CONDENSADO MOCA S",
+              "packages": 3,
+              "packagePrice": 5.99,
+              "lineTotal": 17.97
+            },
+            {
               "productId": "a0ec019e-638c-4bc6-99fc-315d5cbd6f07",
               "productName": "LEITE GARRAFA JUSÇARA M",
               "packages": 3,
@@ -350859,6 +350942,13 @@
               "packages": 3,
               "packagePrice": 6.19,
               "lineTotal": 18.57
+            },
+            {
+              "productId": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+              "productName": "LEITE PO ITAMBE INST 40",
+              "packages": 3,
+              "packagePrice": 14.99,
+              "lineTotal": 44.97
             },
             {
               "productId": "fa500563-b7d0-4664-b226-eb63eb3082b3",
@@ -351255,13 +351345,13 @@
           ]
         }
       ],
-      "productsCost": 311104.45,
+      "productsCost": 311153.91,
       "totalDistanceKm": 6.7,
       "totalDurationMin": 14,
       "gasCost": 3.76,
       "uberCost": 30.04,
-      "totalWithGas": 311108.21,
-      "totalWithUber": 311134.49,
+      "totalWithGas": 311157.67,
+      "totalWithUber": 311183.95,
       "routeLegs": [
         {
           "fromName": "Minha Casa",
@@ -352235,8 +352325,8 @@
             "storeName": "CLUBE SEMAR",
             "lat": -23.571414,
             "lng": -46.665881,
-            "itemsCount": 426,
-            "subtotalProducts": 311216.89,
+            "itemsCount": 428,
+            "subtotalProducts": 311265.55,
             "items": [
               {
                 "productId": "cb4a20bd-de13-4c0e-905d-bd400610a24f",
@@ -352641,8 +352731,8 @@
                 "productId": "919e3d09-e7a1-41cb-b541-f8c7f4c80765",
                 "productName": "BEBIDA MISTA SMIRNOFF",
                 "packages": 2,
-                "packagePrice": 7.36,
-                "lineTotal": 14.72
+                "packagePrice": 6.76,
+                "lineTotal": 13.52
               },
               {
                 "productId": "65ea6669-d71b-4f4f-b05b-4e970736953d",
@@ -353026,8 +353116,8 @@
                 "productId": "a1759b8d-1d14-406a-bd44-6940bde4a57a",
                 "productName": "COPO VISTA HOME ISIS",
                 "packages": 2,
-                "packagePrice": 3.2,
-                "lineTotal": 6.4
+                "packagePrice": 5.55,
+                "lineTotal": 11.1
               },
               {
                 "productId": "cf3d9ba4-eb9d-4ed6-95b9-7306fbff35c1",
@@ -353695,6 +353785,13 @@
                 "lineTotal": 20.97
               },
               {
+                "productId": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+                "productName": "LEITE CONDENSADO MOCA S",
+                "packages": 3,
+                "packagePrice": 5.99,
+                "lineTotal": 17.97
+              },
+              {
                 "productId": "a0ec019e-638c-4bc6-99fc-315d5cbd6f07",
                 "productName": "LEITE GARRAFA JUSÇARA M",
                 "packages": 3,
@@ -353763,6 +353860,13 @@
                 "packages": 3,
                 "packagePrice": 6.19,
                 "lineTotal": 18.57
+              },
+              {
+                "productId": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+                "productName": "LEITE PO ITAMBE INST 40",
+                "packages": 3,
+                "packagePrice": 14.99,
+                "lineTotal": 44.97
               },
               {
                 "productId": "fa500563-b7d0-4664-b226-eb63eb3082b3",
@@ -354139,8 +354243,8 @@
                 "productId": "9a0b3919-fcc3-49e2-b18c-30d17bbbd3f0",
                 "productName": "MORTA C/OURO 50",
                 "packages": 2,
-                "packagePrice": 2.59,
-                "lineTotal": 5.18
+                "packagePrice": 6.19,
+                "lineTotal": 12.38
               },
               {
                 "productId": "28c110e1-6b4c-4788-a7ee-d5c1cd9a4c1f",
@@ -354188,8 +354292,8 @@
                 "productId": "cb694a10-0246-4474-a20a-dac634a05dc5",
                 "productName": "NOZES C/CASCA KG BJ",
                 "packages": 2,
-                "packagePrice": 40.18,
-                "lineTotal": 80.36
+                "packagePrice": 40.02,
+                "lineTotal": 80.04
               },
               {
                 "productId": "61089b35-66da-44d2-ae28-fc136de02055",
@@ -354825,8 +354929,8 @@
                 "productId": "7e5fc137-286f-4f7c-9592-14768a8dc023",
                 "productName": "REFR PO TANG LARANJA",
                 "packages": 2,
-                "packagePrice": 14.29,
-                "lineTotal": 28.58
+                "packagePrice": 6.69,
+                "lineTotal": 13.38
               },
               {
                 "productId": "33532ac8-caa3-44b4-b3fb-16342cc74b7a",
@@ -354888,8 +354992,8 @@
                 "productId": "96372bf3-79e0-4ce9-af41-62ecadf1492b",
                 "productName": "SAB. FRANCIS S.856",
                 "packages": 2,
-                "packagePrice": 8.21,
-                "lineTotal": 16.42
+                "packagePrice": 3.48,
+                "lineTotal": 6.96
               },
               {
                 "productId": "a084aef8-bd8b-4432-b247-5267f6904b8e",
@@ -355223,13 +355327,13 @@
             ]
           }
         ],
-        "productsCost": 311216.89,
+        "productsCost": 311265.55,
         "totalDistanceKm": 5.14,
         "totalDurationMin": 9,
         "gasCost": 2.88,
         "uberCost": 19.77,
-        "totalWithGas": 311219.77,
-        "totalWithUber": 311236.66,
+        "totalWithGas": 311268.43,
+        "totalWithUber": 311285.32,
         "routeLegs": [
           {
             "fromName": "Minha Casa",
@@ -355882,8 +355986,8 @@
             "storeName": "Comercial Melhor",
             "lat": -23.571414,
             "lng": -46.665881,
-            "itemsCount": 426,
-            "subtotalProducts": 311216.89,
+            "itemsCount": 428,
+            "subtotalProducts": 311265.55,
             "items": [
               {
                 "productId": "cb4a20bd-de13-4c0e-905d-bd400610a24f",
@@ -356288,8 +356392,8 @@
                 "productId": "919e3d09-e7a1-41cb-b541-f8c7f4c80765",
                 "productName": "BEBIDA MISTA SMIRNOFF",
                 "packages": 2,
-                "packagePrice": 7.36,
-                "lineTotal": 14.72
+                "packagePrice": 6.76,
+                "lineTotal": 13.52
               },
               {
                 "productId": "65ea6669-d71b-4f4f-b05b-4e970736953d",
@@ -356673,8 +356777,8 @@
                 "productId": "a1759b8d-1d14-406a-bd44-6940bde4a57a",
                 "productName": "COPO VISTA HOME ISIS",
                 "packages": 2,
-                "packagePrice": 3.2,
-                "lineTotal": 6.4
+                "packagePrice": 5.55,
+                "lineTotal": 11.1
               },
               {
                 "productId": "cf3d9ba4-eb9d-4ed6-95b9-7306fbff35c1",
@@ -357342,6 +357446,13 @@
                 "lineTotal": 20.97
               },
               {
+                "productId": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+                "productName": "LEITE CONDENSADO MOCA S",
+                "packages": 3,
+                "packagePrice": 5.99,
+                "lineTotal": 17.97
+              },
+              {
                 "productId": "a0ec019e-638c-4bc6-99fc-315d5cbd6f07",
                 "productName": "LEITE GARRAFA JUSÇARA M",
                 "packages": 3,
@@ -357410,6 +357521,13 @@
                 "packages": 3,
                 "packagePrice": 6.19,
                 "lineTotal": 18.57
+              },
+              {
+                "productId": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+                "productName": "LEITE PO ITAMBE INST 40",
+                "packages": 3,
+                "packagePrice": 14.99,
+                "lineTotal": 44.97
               },
               {
                 "productId": "fa500563-b7d0-4664-b226-eb63eb3082b3",
@@ -357786,8 +357904,8 @@
                 "productId": "9a0b3919-fcc3-49e2-b18c-30d17bbbd3f0",
                 "productName": "MORTA C/OURO 50",
                 "packages": 2,
-                "packagePrice": 2.59,
-                "lineTotal": 5.18
+                "packagePrice": 6.19,
+                "lineTotal": 12.38
               },
               {
                 "productId": "28c110e1-6b4c-4788-a7ee-d5c1cd9a4c1f",
@@ -357835,8 +357953,8 @@
                 "productId": "cb694a10-0246-4474-a20a-dac634a05dc5",
                 "productName": "NOZES C/CASCA KG BJ",
                 "packages": 2,
-                "packagePrice": 40.18,
-                "lineTotal": 80.36
+                "packagePrice": 40.02,
+                "lineTotal": 80.04
               },
               {
                 "productId": "61089b35-66da-44d2-ae28-fc136de02055",
@@ -358472,8 +358590,8 @@
                 "productId": "7e5fc137-286f-4f7c-9592-14768a8dc023",
                 "productName": "REFR PO TANG LARANJA",
                 "packages": 2,
-                "packagePrice": 14.29,
-                "lineTotal": 28.58
+                "packagePrice": 6.69,
+                "lineTotal": 13.38
               },
               {
                 "productId": "33532ac8-caa3-44b4-b3fb-16342cc74b7a",
@@ -358535,8 +358653,8 @@
                 "productId": "96372bf3-79e0-4ce9-af41-62ecadf1492b",
                 "productName": "SAB. FRANCIS S.856",
                 "packages": 2,
-                "packagePrice": 8.21,
-                "lineTotal": 16.42
+                "packagePrice": 3.48,
+                "lineTotal": 6.96
               },
               {
                 "productId": "a084aef8-bd8b-4432-b247-5267f6904b8e",
@@ -358870,13 +358988,13 @@
             ]
           }
         ],
-        "productsCost": 311216.89,
+        "productsCost": 311265.55,
         "totalDistanceKm": 5.14,
         "totalDurationMin": 9,
         "gasCost": 2.88,
         "uberCost": 19.77,
-        "totalWithGas": 311219.77,
-        "totalWithUber": 311236.66,
+        "totalWithGas": 311268.43,
+        "totalWithUber": 311285.32,
         "routeLegs": [
           {
             "fromName": "Minha Casa",
@@ -359529,8 +359647,8 @@
             "storeName": "Desconhecido/Não visível na imagem",
             "lat": -23.571414,
             "lng": -46.665881,
-            "itemsCount": 426,
-            "subtotalProducts": 311216.89,
+            "itemsCount": 428,
+            "subtotalProducts": 311265.55,
             "items": [
               {
                 "productId": "cb4a20bd-de13-4c0e-905d-bd400610a24f",
@@ -359935,8 +360053,8 @@
                 "productId": "919e3d09-e7a1-41cb-b541-f8c7f4c80765",
                 "productName": "BEBIDA MISTA SMIRNOFF",
                 "packages": 2,
-                "packagePrice": 7.36,
-                "lineTotal": 14.72
+                "packagePrice": 6.76,
+                "lineTotal": 13.52
               },
               {
                 "productId": "65ea6669-d71b-4f4f-b05b-4e970736953d",
@@ -360320,8 +360438,8 @@
                 "productId": "a1759b8d-1d14-406a-bd44-6940bde4a57a",
                 "productName": "COPO VISTA HOME ISIS",
                 "packages": 2,
-                "packagePrice": 3.2,
-                "lineTotal": 6.4
+                "packagePrice": 5.55,
+                "lineTotal": 11.1
               },
               {
                 "productId": "cf3d9ba4-eb9d-4ed6-95b9-7306fbff35c1",
@@ -360989,6 +361107,13 @@
                 "lineTotal": 20.97
               },
               {
+                "productId": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+                "productName": "LEITE CONDENSADO MOCA S",
+                "packages": 3,
+                "packagePrice": 5.99,
+                "lineTotal": 17.97
+              },
+              {
                 "productId": "a0ec019e-638c-4bc6-99fc-315d5cbd6f07",
                 "productName": "LEITE GARRAFA JUSÇARA M",
                 "packages": 3,
@@ -361057,6 +361182,13 @@
                 "packages": 3,
                 "packagePrice": 6.19,
                 "lineTotal": 18.57
+              },
+              {
+                "productId": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+                "productName": "LEITE PO ITAMBE INST 40",
+                "packages": 3,
+                "packagePrice": 14.99,
+                "lineTotal": 44.97
               },
               {
                 "productId": "fa500563-b7d0-4664-b226-eb63eb3082b3",
@@ -361433,8 +361565,8 @@
                 "productId": "9a0b3919-fcc3-49e2-b18c-30d17bbbd3f0",
                 "productName": "MORTA C/OURO 50",
                 "packages": 2,
-                "packagePrice": 2.59,
-                "lineTotal": 5.18
+                "packagePrice": 6.19,
+                "lineTotal": 12.38
               },
               {
                 "productId": "28c110e1-6b4c-4788-a7ee-d5c1cd9a4c1f",
@@ -361482,8 +361614,8 @@
                 "productId": "cb694a10-0246-4474-a20a-dac634a05dc5",
                 "productName": "NOZES C/CASCA KG BJ",
                 "packages": 2,
-                "packagePrice": 40.18,
-                "lineTotal": 80.36
+                "packagePrice": 40.02,
+                "lineTotal": 80.04
               },
               {
                 "productId": "61089b35-66da-44d2-ae28-fc136de02055",
@@ -362119,8 +362251,8 @@
                 "productId": "7e5fc137-286f-4f7c-9592-14768a8dc023",
                 "productName": "REFR PO TANG LARANJA",
                 "packages": 2,
-                "packagePrice": 14.29,
-                "lineTotal": 28.58
+                "packagePrice": 6.69,
+                "lineTotal": 13.38
               },
               {
                 "productId": "33532ac8-caa3-44b4-b3fb-16342cc74b7a",
@@ -362182,8 +362314,8 @@
                 "productId": "96372bf3-79e0-4ce9-af41-62ecadf1492b",
                 "productName": "SAB. FRANCIS S.856",
                 "packages": 2,
-                "packagePrice": 8.21,
-                "lineTotal": 16.42
+                "packagePrice": 3.48,
+                "lineTotal": 6.96
               },
               {
                 "productId": "a084aef8-bd8b-4432-b247-5267f6904b8e",
@@ -362517,13 +362649,13 @@
             ]
           }
         ],
-        "productsCost": 311216.89,
+        "productsCost": 311265.55,
         "totalDistanceKm": 5.14,
         "totalDurationMin": 9,
         "gasCost": 2.88,
         "uberCost": 19.77,
-        "totalWithGas": 311219.77,
-        "totalWithUber": 311236.66,
+        "totalWithGas": 311268.43,
+        "totalWithUber": 311285.32,
         "routeLegs": [
           {
             "fromName": "Minha Casa",
@@ -363176,8 +363308,8 @@
             "storeName": "Friboi",
             "lat": -23.571414,
             "lng": -46.665881,
-            "itemsCount": 426,
-            "subtotalProducts": 311216.89,
+            "itemsCount": 428,
+            "subtotalProducts": 311265.55,
             "items": [
               {
                 "productId": "cb4a20bd-de13-4c0e-905d-bd400610a24f",
@@ -363582,8 +363714,8 @@
                 "productId": "919e3d09-e7a1-41cb-b541-f8c7f4c80765",
                 "productName": "BEBIDA MISTA SMIRNOFF",
                 "packages": 2,
-                "packagePrice": 7.36,
-                "lineTotal": 14.72
+                "packagePrice": 6.76,
+                "lineTotal": 13.52
               },
               {
                 "productId": "65ea6669-d71b-4f4f-b05b-4e970736953d",
@@ -363967,8 +364099,8 @@
                 "productId": "a1759b8d-1d14-406a-bd44-6940bde4a57a",
                 "productName": "COPO VISTA HOME ISIS",
                 "packages": 2,
-                "packagePrice": 3.2,
-                "lineTotal": 6.4
+                "packagePrice": 5.55,
+                "lineTotal": 11.1
               },
               {
                 "productId": "cf3d9ba4-eb9d-4ed6-95b9-7306fbff35c1",
@@ -364636,6 +364768,13 @@
                 "lineTotal": 20.97
               },
               {
+                "productId": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+                "productName": "LEITE CONDENSADO MOCA S",
+                "packages": 3,
+                "packagePrice": 5.99,
+                "lineTotal": 17.97
+              },
+              {
                 "productId": "a0ec019e-638c-4bc6-99fc-315d5cbd6f07",
                 "productName": "LEITE GARRAFA JUSÇARA M",
                 "packages": 3,
@@ -364704,6 +364843,13 @@
                 "packages": 3,
                 "packagePrice": 6.19,
                 "lineTotal": 18.57
+              },
+              {
+                "productId": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+                "productName": "LEITE PO ITAMBE INST 40",
+                "packages": 3,
+                "packagePrice": 14.99,
+                "lineTotal": 44.97
               },
               {
                 "productId": "fa500563-b7d0-4664-b226-eb63eb3082b3",
@@ -365080,8 +365226,8 @@
                 "productId": "9a0b3919-fcc3-49e2-b18c-30d17bbbd3f0",
                 "productName": "MORTA C/OURO 50",
                 "packages": 2,
-                "packagePrice": 2.59,
-                "lineTotal": 5.18
+                "packagePrice": 6.19,
+                "lineTotal": 12.38
               },
               {
                 "productId": "28c110e1-6b4c-4788-a7ee-d5c1cd9a4c1f",
@@ -365129,8 +365275,8 @@
                 "productId": "cb694a10-0246-4474-a20a-dac634a05dc5",
                 "productName": "NOZES C/CASCA KG BJ",
                 "packages": 2,
-                "packagePrice": 40.18,
-                "lineTotal": 80.36
+                "packagePrice": 40.02,
+                "lineTotal": 80.04
               },
               {
                 "productId": "61089b35-66da-44d2-ae28-fc136de02055",
@@ -365766,8 +365912,8 @@
                 "productId": "7e5fc137-286f-4f7c-9592-14768a8dc023",
                 "productName": "REFR PO TANG LARANJA",
                 "packages": 2,
-                "packagePrice": 14.29,
-                "lineTotal": 28.58
+                "packagePrice": 6.69,
+                "lineTotal": 13.38
               },
               {
                 "productId": "33532ac8-caa3-44b4-b3fb-16342cc74b7a",
@@ -365829,8 +365975,8 @@
                 "productId": "96372bf3-79e0-4ce9-af41-62ecadf1492b",
                 "productName": "SAB. FRANCIS S.856",
                 "packages": 2,
-                "packagePrice": 8.21,
-                "lineTotal": 16.42
+                "packagePrice": 3.48,
+                "lineTotal": 6.96
               },
               {
                 "productId": "a084aef8-bd8b-4432-b247-5267f6904b8e",
@@ -366164,13 +366310,13 @@
             ]
           }
         ],
-        "productsCost": 311216.89,
+        "productsCost": 311265.55,
         "totalDistanceKm": 5.14,
         "totalDurationMin": 9,
         "gasCost": 2.88,
         "uberCost": 19.77,
-        "totalWithGas": 311219.77,
-        "totalWithUber": 311236.66,
+        "totalWithGas": 311268.43,
+        "totalWithUber": 311285.32,
         "routeLegs": [
           {
             "fromName": "Minha Casa",
@@ -366823,8 +366969,8 @@
             "storeName": "LJ-36 (Rede Desconhecida)",
             "lat": -23.571414,
             "lng": -46.665881,
-            "itemsCount": 426,
-            "subtotalProducts": 311216.89,
+            "itemsCount": 428,
+            "subtotalProducts": 311265.55,
             "items": [
               {
                 "productId": "cb4a20bd-de13-4c0e-905d-bd400610a24f",
@@ -367229,8 +367375,8 @@
                 "productId": "919e3d09-e7a1-41cb-b541-f8c7f4c80765",
                 "productName": "BEBIDA MISTA SMIRNOFF",
                 "packages": 2,
-                "packagePrice": 7.36,
-                "lineTotal": 14.72
+                "packagePrice": 6.76,
+                "lineTotal": 13.52
               },
               {
                 "productId": "65ea6669-d71b-4f4f-b05b-4e970736953d",
@@ -367614,8 +367760,8 @@
                 "productId": "a1759b8d-1d14-406a-bd44-6940bde4a57a",
                 "productName": "COPO VISTA HOME ISIS",
                 "packages": 2,
-                "packagePrice": 3.2,
-                "lineTotal": 6.4
+                "packagePrice": 5.55,
+                "lineTotal": 11.1
               },
               {
                 "productId": "cf3d9ba4-eb9d-4ed6-95b9-7306fbff35c1",
@@ -368283,6 +368429,13 @@
                 "lineTotal": 20.97
               },
               {
+                "productId": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+                "productName": "LEITE CONDENSADO MOCA S",
+                "packages": 3,
+                "packagePrice": 5.99,
+                "lineTotal": 17.97
+              },
+              {
                 "productId": "a0ec019e-638c-4bc6-99fc-315d5cbd6f07",
                 "productName": "LEITE GARRAFA JUSÇARA M",
                 "packages": 3,
@@ -368351,6 +368504,13 @@
                 "packages": 3,
                 "packagePrice": 6.19,
                 "lineTotal": 18.57
+              },
+              {
+                "productId": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+                "productName": "LEITE PO ITAMBE INST 40",
+                "packages": 3,
+                "packagePrice": 14.99,
+                "lineTotal": 44.97
               },
               {
                 "productId": "fa500563-b7d0-4664-b226-eb63eb3082b3",
@@ -368727,8 +368887,8 @@
                 "productId": "9a0b3919-fcc3-49e2-b18c-30d17bbbd3f0",
                 "productName": "MORTA C/OURO 50",
                 "packages": 2,
-                "packagePrice": 2.59,
-                "lineTotal": 5.18
+                "packagePrice": 6.19,
+                "lineTotal": 12.38
               },
               {
                 "productId": "28c110e1-6b4c-4788-a7ee-d5c1cd9a4c1f",
@@ -368776,8 +368936,8 @@
                 "productId": "cb694a10-0246-4474-a20a-dac634a05dc5",
                 "productName": "NOZES C/CASCA KG BJ",
                 "packages": 2,
-                "packagePrice": 40.18,
-                "lineTotal": 80.36
+                "packagePrice": 40.02,
+                "lineTotal": 80.04
               },
               {
                 "productId": "61089b35-66da-44d2-ae28-fc136de02055",
@@ -369413,8 +369573,8 @@
                 "productId": "7e5fc137-286f-4f7c-9592-14768a8dc023",
                 "productName": "REFR PO TANG LARANJA",
                 "packages": 2,
-                "packagePrice": 14.29,
-                "lineTotal": 28.58
+                "packagePrice": 6.69,
+                "lineTotal": 13.38
               },
               {
                 "productId": "33532ac8-caa3-44b4-b3fb-16342cc74b7a",
@@ -369476,8 +369636,8 @@
                 "productId": "96372bf3-79e0-4ce9-af41-62ecadf1492b",
                 "productName": "SAB. FRANCIS S.856",
                 "packages": 2,
-                "packagePrice": 8.21,
-                "lineTotal": 16.42
+                "packagePrice": 3.48,
+                "lineTotal": 6.96
               },
               {
                 "productId": "a084aef8-bd8b-4432-b247-5267f6904b8e",
@@ -369811,13 +369971,13 @@
             ]
           }
         ],
-        "productsCost": 311216.89,
+        "productsCost": 311265.55,
         "totalDistanceKm": 5.14,
         "totalDurationMin": 9,
         "gasCost": 2.88,
         "uberCost": 19.77,
-        "totalWithGas": 311219.77,
-        "totalWithUber": 311236.66,
+        "totalWithGas": 311268.43,
+        "totalWithUber": 311285.32,
         "routeLegs": [
           {
             "fromName": "Minha Casa",
@@ -370470,8 +370630,8 @@
             "storeName": "Semar",
             "lat": -23.571414,
             "lng": -46.665881,
-            "itemsCount": 426,
-            "subtotalProducts": 311216.89,
+            "itemsCount": 428,
+            "subtotalProducts": 311265.55,
             "items": [
               {
                 "productId": "cb4a20bd-de13-4c0e-905d-bd400610a24f",
@@ -370876,8 +371036,8 @@
                 "productId": "919e3d09-e7a1-41cb-b541-f8c7f4c80765",
                 "productName": "BEBIDA MISTA SMIRNOFF",
                 "packages": 2,
-                "packagePrice": 7.36,
-                "lineTotal": 14.72
+                "packagePrice": 6.76,
+                "lineTotal": 13.52
               },
               {
                 "productId": "65ea6669-d71b-4f4f-b05b-4e970736953d",
@@ -371261,8 +371421,8 @@
                 "productId": "a1759b8d-1d14-406a-bd44-6940bde4a57a",
                 "productName": "COPO VISTA HOME ISIS",
                 "packages": 2,
-                "packagePrice": 3.2,
-                "lineTotal": 6.4
+                "packagePrice": 5.55,
+                "lineTotal": 11.1
               },
               {
                 "productId": "cf3d9ba4-eb9d-4ed6-95b9-7306fbff35c1",
@@ -371930,6 +372090,13 @@
                 "lineTotal": 20.97
               },
               {
+                "productId": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+                "productName": "LEITE CONDENSADO MOCA S",
+                "packages": 3,
+                "packagePrice": 5.99,
+                "lineTotal": 17.97
+              },
+              {
                 "productId": "a0ec019e-638c-4bc6-99fc-315d5cbd6f07",
                 "productName": "LEITE GARRAFA JUSÇARA M",
                 "packages": 3,
@@ -371998,6 +372165,13 @@
                 "packages": 3,
                 "packagePrice": 6.19,
                 "lineTotal": 18.57
+              },
+              {
+                "productId": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+                "productName": "LEITE PO ITAMBE INST 40",
+                "packages": 3,
+                "packagePrice": 14.99,
+                "lineTotal": 44.97
               },
               {
                 "productId": "fa500563-b7d0-4664-b226-eb63eb3082b3",
@@ -372374,8 +372548,8 @@
                 "productId": "9a0b3919-fcc3-49e2-b18c-30d17bbbd3f0",
                 "productName": "MORTA C/OURO 50",
                 "packages": 2,
-                "packagePrice": 2.59,
-                "lineTotal": 5.18
+                "packagePrice": 6.19,
+                "lineTotal": 12.38
               },
               {
                 "productId": "28c110e1-6b4c-4788-a7ee-d5c1cd9a4c1f",
@@ -372423,8 +372597,8 @@
                 "productId": "cb694a10-0246-4474-a20a-dac634a05dc5",
                 "productName": "NOZES C/CASCA KG BJ",
                 "packages": 2,
-                "packagePrice": 40.18,
-                "lineTotal": 80.36
+                "packagePrice": 40.02,
+                "lineTotal": 80.04
               },
               {
                 "productId": "61089b35-66da-44d2-ae28-fc136de02055",
@@ -373060,8 +373234,8 @@
                 "productId": "7e5fc137-286f-4f7c-9592-14768a8dc023",
                 "productName": "REFR PO TANG LARANJA",
                 "packages": 2,
-                "packagePrice": 14.29,
-                "lineTotal": 28.58
+                "packagePrice": 6.69,
+                "lineTotal": 13.38
               },
               {
                 "productId": "33532ac8-caa3-44b4-b3fb-16342cc74b7a",
@@ -373123,8 +373297,8 @@
                 "productId": "96372bf3-79e0-4ce9-af41-62ecadf1492b",
                 "productName": "SAB. FRANCIS S.856",
                 "packages": 2,
-                "packagePrice": 8.21,
-                "lineTotal": 16.42
+                "packagePrice": 3.48,
+                "lineTotal": 6.96
               },
               {
                 "productId": "a084aef8-bd8b-4432-b247-5267f6904b8e",
@@ -373458,13 +373632,13 @@
             ]
           }
         ],
-        "productsCost": 311216.89,
+        "productsCost": 311265.55,
         "totalDistanceKm": 5.14,
         "totalDurationMin": 9,
         "gasCost": 2.88,
         "uberCost": 19.77,
-        "totalWithGas": 311219.77,
-        "totalWithUber": 311236.66,
+        "totalWithGas": 311268.43,
+        "totalWithUber": 311285.32,
         "routeLegs": [
           {
             "fromName": "Minha Casa",
@@ -374117,8 +374291,8 @@
             "storeName": "Semar Supermercados",
             "lat": -23.571414,
             "lng": -46.665881,
-            "itemsCount": 426,
-            "subtotalProducts": 311216.89,
+            "itemsCount": 428,
+            "subtotalProducts": 311265.55,
             "items": [
               {
                 "productId": "cb4a20bd-de13-4c0e-905d-bd400610a24f",
@@ -374523,8 +374697,8 @@
                 "productId": "919e3d09-e7a1-41cb-b541-f8c7f4c80765",
                 "productName": "BEBIDA MISTA SMIRNOFF",
                 "packages": 2,
-                "packagePrice": 7.36,
-                "lineTotal": 14.72
+                "packagePrice": 6.76,
+                "lineTotal": 13.52
               },
               {
                 "productId": "65ea6669-d71b-4f4f-b05b-4e970736953d",
@@ -374908,8 +375082,8 @@
                 "productId": "a1759b8d-1d14-406a-bd44-6940bde4a57a",
                 "productName": "COPO VISTA HOME ISIS",
                 "packages": 2,
-                "packagePrice": 3.2,
-                "lineTotal": 6.4
+                "packagePrice": 5.55,
+                "lineTotal": 11.1
               },
               {
                 "productId": "cf3d9ba4-eb9d-4ed6-95b9-7306fbff35c1",
@@ -375577,6 +375751,13 @@
                 "lineTotal": 20.97
               },
               {
+                "productId": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+                "productName": "LEITE CONDENSADO MOCA S",
+                "packages": 3,
+                "packagePrice": 5.99,
+                "lineTotal": 17.97
+              },
+              {
                 "productId": "a0ec019e-638c-4bc6-99fc-315d5cbd6f07",
                 "productName": "LEITE GARRAFA JUSÇARA M",
                 "packages": 3,
@@ -375645,6 +375826,13 @@
                 "packages": 3,
                 "packagePrice": 6.19,
                 "lineTotal": 18.57
+              },
+              {
+                "productId": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+                "productName": "LEITE PO ITAMBE INST 40",
+                "packages": 3,
+                "packagePrice": 14.99,
+                "lineTotal": 44.97
               },
               {
                 "productId": "fa500563-b7d0-4664-b226-eb63eb3082b3",
@@ -376021,8 +376209,8 @@
                 "productId": "9a0b3919-fcc3-49e2-b18c-30d17bbbd3f0",
                 "productName": "MORTA C/OURO 50",
                 "packages": 2,
-                "packagePrice": 2.59,
-                "lineTotal": 5.18
+                "packagePrice": 6.19,
+                "lineTotal": 12.38
               },
               {
                 "productId": "28c110e1-6b4c-4788-a7ee-d5c1cd9a4c1f",
@@ -376070,8 +376258,8 @@
                 "productId": "cb694a10-0246-4474-a20a-dac634a05dc5",
                 "productName": "NOZES C/CASCA KG BJ",
                 "packages": 2,
-                "packagePrice": 40.18,
-                "lineTotal": 80.36
+                "packagePrice": 40.02,
+                "lineTotal": 80.04
               },
               {
                 "productId": "61089b35-66da-44d2-ae28-fc136de02055",
@@ -376707,8 +376895,8 @@
                 "productId": "7e5fc137-286f-4f7c-9592-14768a8dc023",
                 "productName": "REFR PO TANG LARANJA",
                 "packages": 2,
-                "packagePrice": 14.29,
-                "lineTotal": 28.58
+                "packagePrice": 6.69,
+                "lineTotal": 13.38
               },
               {
                 "productId": "33532ac8-caa3-44b4-b3fb-16342cc74b7a",
@@ -376770,8 +376958,8 @@
                 "productId": "96372bf3-79e0-4ce9-af41-62ecadf1492b",
                 "productName": "SAB. FRANCIS S.856",
                 "packages": 2,
-                "packagePrice": 8.21,
-                "lineTotal": 16.42
+                "packagePrice": 3.48,
+                "lineTotal": 6.96
               },
               {
                 "productId": "a084aef8-bd8b-4432-b247-5267f6904b8e",
@@ -377105,13 +377293,13 @@
             ]
           }
         ],
-        "productsCost": 311216.89,
+        "productsCost": 311265.55,
         "totalDistanceKm": 5.14,
         "totalDurationMin": 9,
         "gasCost": 2.88,
         "uberCost": 19.77,
-        "totalWithGas": 311219.77,
-        "totalWithUber": 311236.66,
+        "totalWithGas": 311268.43,
+        "totalWithUber": 311285.32,
         "routeLegs": [
           {
             "fromName": "Minha Casa",
@@ -377764,8 +377952,8 @@
             "storeName": "COMERCIAL",
             "lat": -23.573414,
             "lng": -46.670881,
-            "itemsCount": 426,
-            "subtotalProducts": 311216.89,
+            "itemsCount": 428,
+            "subtotalProducts": 311265.55,
             "items": [
               {
                 "productId": "cb4a20bd-de13-4c0e-905d-bd400610a24f",
@@ -378170,8 +378358,8 @@
                 "productId": "919e3d09-e7a1-41cb-b541-f8c7f4c80765",
                 "productName": "BEBIDA MISTA SMIRNOFF",
                 "packages": 2,
-                "packagePrice": 7.36,
-                "lineTotal": 14.72
+                "packagePrice": 6.76,
+                "lineTotal": 13.52
               },
               {
                 "productId": "65ea6669-d71b-4f4f-b05b-4e970736953d",
@@ -378555,8 +378743,8 @@
                 "productId": "a1759b8d-1d14-406a-bd44-6940bde4a57a",
                 "productName": "COPO VISTA HOME ISIS",
                 "packages": 2,
-                "packagePrice": 3.2,
-                "lineTotal": 6.4
+                "packagePrice": 5.55,
+                "lineTotal": 11.1
               },
               {
                 "productId": "cf3d9ba4-eb9d-4ed6-95b9-7306fbff35c1",
@@ -379224,6 +379412,13 @@
                 "lineTotal": 20.97
               },
               {
+                "productId": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+                "productName": "LEITE CONDENSADO MOCA S",
+                "packages": 3,
+                "packagePrice": 5.99,
+                "lineTotal": 17.97
+              },
+              {
                 "productId": "a0ec019e-638c-4bc6-99fc-315d5cbd6f07",
                 "productName": "LEITE GARRAFA JUSÇARA M",
                 "packages": 3,
@@ -379292,6 +379487,13 @@
                 "packages": 3,
                 "packagePrice": 6.19,
                 "lineTotal": 18.57
+              },
+              {
+                "productId": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+                "productName": "LEITE PO ITAMBE INST 40",
+                "packages": 3,
+                "packagePrice": 14.99,
+                "lineTotal": 44.97
               },
               {
                 "productId": "fa500563-b7d0-4664-b226-eb63eb3082b3",
@@ -379668,8 +379870,8 @@
                 "productId": "9a0b3919-fcc3-49e2-b18c-30d17bbbd3f0",
                 "productName": "MORTA C/OURO 50",
                 "packages": 2,
-                "packagePrice": 2.59,
-                "lineTotal": 5.18
+                "packagePrice": 6.19,
+                "lineTotal": 12.38
               },
               {
                 "productId": "28c110e1-6b4c-4788-a7ee-d5c1cd9a4c1f",
@@ -379717,8 +379919,8 @@
                 "productId": "cb694a10-0246-4474-a20a-dac634a05dc5",
                 "productName": "NOZES C/CASCA KG BJ",
                 "packages": 2,
-                "packagePrice": 40.18,
-                "lineTotal": 80.36
+                "packagePrice": 40.02,
+                "lineTotal": 80.04
               },
               {
                 "productId": "61089b35-66da-44d2-ae28-fc136de02055",
@@ -380354,8 +380556,8 @@
                 "productId": "7e5fc137-286f-4f7c-9592-14768a8dc023",
                 "productName": "REFR PO TANG LARANJA",
                 "packages": 2,
-                "packagePrice": 14.29,
-                "lineTotal": 28.58
+                "packagePrice": 6.69,
+                "lineTotal": 13.38
               },
               {
                 "productId": "33532ac8-caa3-44b4-b3fb-16342cc74b7a",
@@ -380417,8 +380619,8 @@
                 "productId": "96372bf3-79e0-4ce9-af41-62ecadf1492b",
                 "productName": "SAB. FRANCIS S.856",
                 "packages": 2,
-                "packagePrice": 8.21,
-                "lineTotal": 16.42
+                "packagePrice": 3.48,
+                "lineTotal": 6.96
               },
               {
                 "productId": "a084aef8-bd8b-4432-b247-5267f6904b8e",
@@ -380752,13 +380954,13 @@
             ]
           }
         ],
-        "productsCost": 311216.89,
+        "productsCost": 311265.55,
         "totalDistanceKm": 6.7,
         "totalDurationMin": 11,
         "gasCost": 3.76,
         "uberCost": 21.14,
-        "totalWithGas": 311220.65,
-        "totalWithUber": 311238.03,
+        "totalWithGas": 311269.31,
+        "totalWithUber": 311286.69,
         "routeLegs": [
           {
             "fromName": "Minha Casa",
@@ -381715,8 +381917,8 @@
             "storeName": "COMERCIAL MATRIZ",
             "lat": -23.573414,
             "lng": -46.670881,
-            "itemsCount": 426,
-            "subtotalProducts": 311216.89,
+            "itemsCount": 428,
+            "subtotalProducts": 311265.55,
             "items": [
               {
                 "productId": "cb4a20bd-de13-4c0e-905d-bd400610a24f",
@@ -382121,8 +382323,8 @@
                 "productId": "919e3d09-e7a1-41cb-b541-f8c7f4c80765",
                 "productName": "BEBIDA MISTA SMIRNOFF",
                 "packages": 2,
-                "packagePrice": 7.36,
-                "lineTotal": 14.72
+                "packagePrice": 6.76,
+                "lineTotal": 13.52
               },
               {
                 "productId": "65ea6669-d71b-4f4f-b05b-4e970736953d",
@@ -382506,8 +382708,8 @@
                 "productId": "a1759b8d-1d14-406a-bd44-6940bde4a57a",
                 "productName": "COPO VISTA HOME ISIS",
                 "packages": 2,
-                "packagePrice": 3.2,
-                "lineTotal": 6.4
+                "packagePrice": 5.55,
+                "lineTotal": 11.1
               },
               {
                 "productId": "cf3d9ba4-eb9d-4ed6-95b9-7306fbff35c1",
@@ -383175,6 +383377,13 @@
                 "lineTotal": 20.97
               },
               {
+                "productId": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+                "productName": "LEITE CONDENSADO MOCA S",
+                "packages": 3,
+                "packagePrice": 5.99,
+                "lineTotal": 17.97
+              },
+              {
                 "productId": "a0ec019e-638c-4bc6-99fc-315d5cbd6f07",
                 "productName": "LEITE GARRAFA JUSÇARA M",
                 "packages": 3,
@@ -383243,6 +383452,13 @@
                 "packages": 3,
                 "packagePrice": 6.19,
                 "lineTotal": 18.57
+              },
+              {
+                "productId": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+                "productName": "LEITE PO ITAMBE INST 40",
+                "packages": 3,
+                "packagePrice": 14.99,
+                "lineTotal": 44.97
               },
               {
                 "productId": "fa500563-b7d0-4664-b226-eb63eb3082b3",
@@ -383619,8 +383835,8 @@
                 "productId": "9a0b3919-fcc3-49e2-b18c-30d17bbbd3f0",
                 "productName": "MORTA C/OURO 50",
                 "packages": 2,
-                "packagePrice": 2.59,
-                "lineTotal": 5.18
+                "packagePrice": 6.19,
+                "lineTotal": 12.38
               },
               {
                 "productId": "28c110e1-6b4c-4788-a7ee-d5c1cd9a4c1f",
@@ -383668,8 +383884,8 @@
                 "productId": "cb694a10-0246-4474-a20a-dac634a05dc5",
                 "productName": "NOZES C/CASCA KG BJ",
                 "packages": 2,
-                "packagePrice": 40.18,
-                "lineTotal": 80.36
+                "packagePrice": 40.02,
+                "lineTotal": 80.04
               },
               {
                 "productId": "61089b35-66da-44d2-ae28-fc136de02055",
@@ -384305,8 +384521,8 @@
                 "productId": "7e5fc137-286f-4f7c-9592-14768a8dc023",
                 "productName": "REFR PO TANG LARANJA",
                 "packages": 2,
-                "packagePrice": 14.29,
-                "lineTotal": 28.58
+                "packagePrice": 6.69,
+                "lineTotal": 13.38
               },
               {
                 "productId": "33532ac8-caa3-44b4-b3fb-16342cc74b7a",
@@ -384368,8 +384584,8 @@
                 "productId": "96372bf3-79e0-4ce9-af41-62ecadf1492b",
                 "productName": "SAB. FRANCIS S.856",
                 "packages": 2,
-                "packagePrice": 8.21,
-                "lineTotal": 16.42
+                "packagePrice": 3.48,
+                "lineTotal": 6.96
               },
               {
                 "productId": "a084aef8-bd8b-4432-b247-5267f6904b8e",
@@ -384703,13 +384919,13 @@
             ]
           }
         ],
-        "productsCost": 311216.89,
+        "productsCost": 311265.55,
         "totalDistanceKm": 6.7,
         "totalDurationMin": 11,
         "gasCost": 3.76,
         "uberCost": 21.14,
-        "totalWithGas": 311220.65,
-        "totalWithUber": 311238.03,
+        "totalWithGas": 311269.31,
+        "totalWithUber": 311286.69,
         "routeLegs": [
           {
             "fromName": "Minha Casa",
@@ -385666,8 +385882,8 @@
             "storeName": "COMERCIAL WATT LTDA",
             "lat": -23.573414,
             "lng": -46.670881,
-            "itemsCount": 426,
-            "subtotalProducts": 311216.89,
+            "itemsCount": 428,
+            "subtotalProducts": 311265.55,
             "items": [
               {
                 "productId": "cb4a20bd-de13-4c0e-905d-bd400610a24f",
@@ -386072,8 +386288,8 @@
                 "productId": "919e3d09-e7a1-41cb-b541-f8c7f4c80765",
                 "productName": "BEBIDA MISTA SMIRNOFF",
                 "packages": 2,
-                "packagePrice": 7.36,
-                "lineTotal": 14.72
+                "packagePrice": 6.76,
+                "lineTotal": 13.52
               },
               {
                 "productId": "65ea6669-d71b-4f4f-b05b-4e970736953d",
@@ -386457,8 +386673,8 @@
                 "productId": "a1759b8d-1d14-406a-bd44-6940bde4a57a",
                 "productName": "COPO VISTA HOME ISIS",
                 "packages": 2,
-                "packagePrice": 3.2,
-                "lineTotal": 6.4
+                "packagePrice": 5.55,
+                "lineTotal": 11.1
               },
               {
                 "productId": "cf3d9ba4-eb9d-4ed6-95b9-7306fbff35c1",
@@ -387126,6 +387342,13 @@
                 "lineTotal": 20.97
               },
               {
+                "productId": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+                "productName": "LEITE CONDENSADO MOCA S",
+                "packages": 3,
+                "packagePrice": 5.99,
+                "lineTotal": 17.97
+              },
+              {
                 "productId": "a0ec019e-638c-4bc6-99fc-315d5cbd6f07",
                 "productName": "LEITE GARRAFA JUSÇARA M",
                 "packages": 3,
@@ -387194,6 +387417,13 @@
                 "packages": 3,
                 "packagePrice": 6.19,
                 "lineTotal": 18.57
+              },
+              {
+                "productId": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+                "productName": "LEITE PO ITAMBE INST 40",
+                "packages": 3,
+                "packagePrice": 14.99,
+                "lineTotal": 44.97
               },
               {
                 "productId": "fa500563-b7d0-4664-b226-eb63eb3082b3",
@@ -387570,8 +387800,8 @@
                 "productId": "9a0b3919-fcc3-49e2-b18c-30d17bbbd3f0",
                 "productName": "MORTA C/OURO 50",
                 "packages": 2,
-                "packagePrice": 2.59,
-                "lineTotal": 5.18
+                "packagePrice": 6.19,
+                "lineTotal": 12.38
               },
               {
                 "productId": "28c110e1-6b4c-4788-a7ee-d5c1cd9a4c1f",
@@ -387619,8 +387849,8 @@
                 "productId": "cb694a10-0246-4474-a20a-dac634a05dc5",
                 "productName": "NOZES C/CASCA KG BJ",
                 "packages": 2,
-                "packagePrice": 40.18,
-                "lineTotal": 80.36
+                "packagePrice": 40.02,
+                "lineTotal": 80.04
               },
               {
                 "productId": "61089b35-66da-44d2-ae28-fc136de02055",
@@ -388256,8 +388486,8 @@
                 "productId": "7e5fc137-286f-4f7c-9592-14768a8dc023",
                 "productName": "REFR PO TANG LARANJA",
                 "packages": 2,
-                "packagePrice": 14.29,
-                "lineTotal": 28.58
+                "packagePrice": 6.69,
+                "lineTotal": 13.38
               },
               {
                 "productId": "33532ac8-caa3-44b4-b3fb-16342cc74b7a",
@@ -388319,8 +388549,8 @@
                 "productId": "96372bf3-79e0-4ce9-af41-62ecadf1492b",
                 "productName": "SAB. FRANCIS S.856",
                 "packages": 2,
-                "packagePrice": 8.21,
-                "lineTotal": 16.42
+                "packagePrice": 3.48,
+                "lineTotal": 6.96
               },
               {
                 "productId": "a084aef8-bd8b-4432-b247-5267f6904b8e",
@@ -388654,13 +388884,13 @@
             ]
           }
         ],
-        "productsCost": 311216.89,
+        "productsCost": 311265.55,
         "totalDistanceKm": 6.7,
         "totalDurationMin": 11,
         "gasCost": 3.76,
         "uberCost": 21.14,
-        "totalWithGas": 311220.65,
-        "totalWithUber": 311238.03,
+        "totalWithGas": 311269.31,
+        "totalWithUber": 311286.69,
         "routeLegs": [
           {
             "fromName": "Minha Casa",
@@ -389617,8 +389847,8 @@
             "storeName": "COMERCIAL WHITTIT LTDA",
             "lat": -23.573414,
             "lng": -46.670881,
-            "itemsCount": 426,
-            "subtotalProducts": 311216.89,
+            "itemsCount": 428,
+            "subtotalProducts": 311265.55,
             "items": [
               {
                 "productId": "cb4a20bd-de13-4c0e-905d-bd400610a24f",
@@ -390023,8 +390253,8 @@
                 "productId": "919e3d09-e7a1-41cb-b541-f8c7f4c80765",
                 "productName": "BEBIDA MISTA SMIRNOFF",
                 "packages": 2,
-                "packagePrice": 7.36,
-                "lineTotal": 14.72
+                "packagePrice": 6.76,
+                "lineTotal": 13.52
               },
               {
                 "productId": "65ea6669-d71b-4f4f-b05b-4e970736953d",
@@ -390408,8 +390638,8 @@
                 "productId": "a1759b8d-1d14-406a-bd44-6940bde4a57a",
                 "productName": "COPO VISTA HOME ISIS",
                 "packages": 2,
-                "packagePrice": 3.2,
-                "lineTotal": 6.4
+                "packagePrice": 5.55,
+                "lineTotal": 11.1
               },
               {
                 "productId": "cf3d9ba4-eb9d-4ed6-95b9-7306fbff35c1",
@@ -391077,6 +391307,13 @@
                 "lineTotal": 20.97
               },
               {
+                "productId": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+                "productName": "LEITE CONDENSADO MOCA S",
+                "packages": 3,
+                "packagePrice": 5.99,
+                "lineTotal": 17.97
+              },
+              {
                 "productId": "a0ec019e-638c-4bc6-99fc-315d5cbd6f07",
                 "productName": "LEITE GARRAFA JUSÇARA M",
                 "packages": 3,
@@ -391145,6 +391382,13 @@
                 "packages": 3,
                 "packagePrice": 6.19,
                 "lineTotal": 18.57
+              },
+              {
+                "productId": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+                "productName": "LEITE PO ITAMBE INST 40",
+                "packages": 3,
+                "packagePrice": 14.99,
+                "lineTotal": 44.97
               },
               {
                 "productId": "fa500563-b7d0-4664-b226-eb63eb3082b3",
@@ -391521,8 +391765,8 @@
                 "productId": "9a0b3919-fcc3-49e2-b18c-30d17bbbd3f0",
                 "productName": "MORTA C/OURO 50",
                 "packages": 2,
-                "packagePrice": 2.59,
-                "lineTotal": 5.18
+                "packagePrice": 6.19,
+                "lineTotal": 12.38
               },
               {
                 "productId": "28c110e1-6b4c-4788-a7ee-d5c1cd9a4c1f",
@@ -391570,8 +391814,8 @@
                 "productId": "cb694a10-0246-4474-a20a-dac634a05dc5",
                 "productName": "NOZES C/CASCA KG BJ",
                 "packages": 2,
-                "packagePrice": 40.18,
-                "lineTotal": 80.36
+                "packagePrice": 40.02,
+                "lineTotal": 80.04
               },
               {
                 "productId": "61089b35-66da-44d2-ae28-fc136de02055",
@@ -392207,8 +392451,8 @@
                 "productId": "7e5fc137-286f-4f7c-9592-14768a8dc023",
                 "productName": "REFR PO TANG LARANJA",
                 "packages": 2,
-                "packagePrice": 14.29,
-                "lineTotal": 28.58
+                "packagePrice": 6.69,
+                "lineTotal": 13.38
               },
               {
                 "productId": "33532ac8-caa3-44b4-b3fb-16342cc74b7a",
@@ -392270,8 +392514,8 @@
                 "productId": "96372bf3-79e0-4ce9-af41-62ecadf1492b",
                 "productName": "SAB. FRANCIS S.856",
                 "packages": 2,
-                "packagePrice": 8.21,
-                "lineTotal": 16.42
+                "packagePrice": 3.48,
+                "lineTotal": 6.96
               },
               {
                 "productId": "a084aef8-bd8b-4432-b247-5267f6904b8e",
@@ -392605,13 +392849,13 @@
             ]
           }
         ],
-        "productsCost": 311216.89,
+        "productsCost": 311265.55,
         "totalDistanceKm": 6.7,
         "totalDurationMin": 11,
         "gasCost": 3.76,
         "uberCost": 21.14,
-        "totalWithGas": 311220.65,
-        "totalWithUber": 311238.03,
+        "totalWithGas": 311269.31,
+        "totalWithUber": 311286.69,
         "routeLegs": [
           {
             "fromName": "Minha Casa",
@@ -393568,8 +393812,8 @@
             "storeName": "MANDARIN",
             "lat": -23.573414,
             "lng": -46.670881,
-            "itemsCount": 426,
-            "subtotalProducts": 311216.89,
+            "itemsCount": 428,
+            "subtotalProducts": 311265.55,
             "items": [
               {
                 "productId": "cb4a20bd-de13-4c0e-905d-bd400610a24f",
@@ -393974,8 +394218,8 @@
                 "productId": "919e3d09-e7a1-41cb-b541-f8c7f4c80765",
                 "productName": "BEBIDA MISTA SMIRNOFF",
                 "packages": 2,
-                "packagePrice": 7.36,
-                "lineTotal": 14.72
+                "packagePrice": 6.76,
+                "lineTotal": 13.52
               },
               {
                 "productId": "65ea6669-d71b-4f4f-b05b-4e970736953d",
@@ -394359,8 +394603,8 @@
                 "productId": "a1759b8d-1d14-406a-bd44-6940bde4a57a",
                 "productName": "COPO VISTA HOME ISIS",
                 "packages": 2,
-                "packagePrice": 3.2,
-                "lineTotal": 6.4
+                "packagePrice": 5.55,
+                "lineTotal": 11.1
               },
               {
                 "productId": "cf3d9ba4-eb9d-4ed6-95b9-7306fbff35c1",
@@ -395028,6 +395272,13 @@
                 "lineTotal": 20.97
               },
               {
+                "productId": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+                "productName": "LEITE CONDENSADO MOCA S",
+                "packages": 3,
+                "packagePrice": 5.99,
+                "lineTotal": 17.97
+              },
+              {
                 "productId": "a0ec019e-638c-4bc6-99fc-315d5cbd6f07",
                 "productName": "LEITE GARRAFA JUSÇARA M",
                 "packages": 3,
@@ -395096,6 +395347,13 @@
                 "packages": 3,
                 "packagePrice": 6.19,
                 "lineTotal": 18.57
+              },
+              {
+                "productId": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+                "productName": "LEITE PO ITAMBE INST 40",
+                "packages": 3,
+                "packagePrice": 14.99,
+                "lineTotal": 44.97
               },
               {
                 "productId": "fa500563-b7d0-4664-b226-eb63eb3082b3",
@@ -395472,8 +395730,8 @@
                 "productId": "9a0b3919-fcc3-49e2-b18c-30d17bbbd3f0",
                 "productName": "MORTA C/OURO 50",
                 "packages": 2,
-                "packagePrice": 2.59,
-                "lineTotal": 5.18
+                "packagePrice": 6.19,
+                "lineTotal": 12.38
               },
               {
                 "productId": "28c110e1-6b4c-4788-a7ee-d5c1cd9a4c1f",
@@ -395521,8 +395779,8 @@
                 "productId": "cb694a10-0246-4474-a20a-dac634a05dc5",
                 "productName": "NOZES C/CASCA KG BJ",
                 "packages": 2,
-                "packagePrice": 40.18,
-                "lineTotal": 80.36
+                "packagePrice": 40.02,
+                "lineTotal": 80.04
               },
               {
                 "productId": "61089b35-66da-44d2-ae28-fc136de02055",
@@ -396158,8 +396416,8 @@
                 "productId": "7e5fc137-286f-4f7c-9592-14768a8dc023",
                 "productName": "REFR PO TANG LARANJA",
                 "packages": 2,
-                "packagePrice": 14.29,
-                "lineTotal": 28.58
+                "packagePrice": 6.69,
+                "lineTotal": 13.38
               },
               {
                 "productId": "33532ac8-caa3-44b4-b3fb-16342cc74b7a",
@@ -396221,8 +396479,8 @@
                 "productId": "96372bf3-79e0-4ce9-af41-62ecadf1492b",
                 "productName": "SAB. FRANCIS S.856",
                 "packages": 2,
-                "packagePrice": 8.21,
-                "lineTotal": 16.42
+                "packagePrice": 3.48,
+                "lineTotal": 6.96
               },
               {
                 "productId": "a084aef8-bd8b-4432-b247-5267f6904b8e",
@@ -396556,13 +396814,13 @@
             ]
           }
         ],
-        "productsCost": 311216.89,
+        "productsCost": 311265.55,
         "totalDistanceKm": 6.7,
         "totalDurationMin": 11,
         "gasCost": 3.76,
         "uberCost": 21.14,
-        "totalWithGas": 311220.65,
-        "totalWithUber": 311238.03,
+        "totalWithGas": 311269.31,
+        "totalWithUber": 311286.69,
         "routeLegs": [
           {
             "fromName": "Minha Casa",
@@ -397519,8 +397777,8 @@
             "storeName": "MERCADO",
             "lat": -23.573414,
             "lng": -46.670881,
-            "itemsCount": 426,
-            "subtotalProducts": 311216.89,
+            "itemsCount": 428,
+            "subtotalProducts": 311265.55,
             "items": [
               {
                 "productId": "cb4a20bd-de13-4c0e-905d-bd400610a24f",
@@ -397925,8 +398183,8 @@
                 "productId": "919e3d09-e7a1-41cb-b541-f8c7f4c80765",
                 "productName": "BEBIDA MISTA SMIRNOFF",
                 "packages": 2,
-                "packagePrice": 7.36,
-                "lineTotal": 14.72
+                "packagePrice": 6.76,
+                "lineTotal": 13.52
               },
               {
                 "productId": "65ea6669-d71b-4f4f-b05b-4e970736953d",
@@ -398310,8 +398568,8 @@
                 "productId": "a1759b8d-1d14-406a-bd44-6940bde4a57a",
                 "productName": "COPO VISTA HOME ISIS",
                 "packages": 2,
-                "packagePrice": 3.2,
-                "lineTotal": 6.4
+                "packagePrice": 5.55,
+                "lineTotal": 11.1
               },
               {
                 "productId": "cf3d9ba4-eb9d-4ed6-95b9-7306fbff35c1",
@@ -398979,6 +399237,13 @@
                 "lineTotal": 20.97
               },
               {
+                "productId": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+                "productName": "LEITE CONDENSADO MOCA S",
+                "packages": 3,
+                "packagePrice": 5.99,
+                "lineTotal": 17.97
+              },
+              {
                 "productId": "a0ec019e-638c-4bc6-99fc-315d5cbd6f07",
                 "productName": "LEITE GARRAFA JUSÇARA M",
                 "packages": 3,
@@ -399047,6 +399312,13 @@
                 "packages": 3,
                 "packagePrice": 6.19,
                 "lineTotal": 18.57
+              },
+              {
+                "productId": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+                "productName": "LEITE PO ITAMBE INST 40",
+                "packages": 3,
+                "packagePrice": 14.99,
+                "lineTotal": 44.97
               },
               {
                 "productId": "fa500563-b7d0-4664-b226-eb63eb3082b3",
@@ -399423,8 +399695,8 @@
                 "productId": "9a0b3919-fcc3-49e2-b18c-30d17bbbd3f0",
                 "productName": "MORTA C/OURO 50",
                 "packages": 2,
-                "packagePrice": 2.59,
-                "lineTotal": 5.18
+                "packagePrice": 6.19,
+                "lineTotal": 12.38
               },
               {
                 "productId": "28c110e1-6b4c-4788-a7ee-d5c1cd9a4c1f",
@@ -399472,8 +399744,8 @@
                 "productId": "cb694a10-0246-4474-a20a-dac634a05dc5",
                 "productName": "NOZES C/CASCA KG BJ",
                 "packages": 2,
-                "packagePrice": 40.18,
-                "lineTotal": 80.36
+                "packagePrice": 40.02,
+                "lineTotal": 80.04
               },
               {
                 "productId": "61089b35-66da-44d2-ae28-fc136de02055",
@@ -400109,8 +400381,8 @@
                 "productId": "7e5fc137-286f-4f7c-9592-14768a8dc023",
                 "productName": "REFR PO TANG LARANJA",
                 "packages": 2,
-                "packagePrice": 14.29,
-                "lineTotal": 28.58
+                "packagePrice": 6.69,
+                "lineTotal": 13.38
               },
               {
                 "productId": "33532ac8-caa3-44b4-b3fb-16342cc74b7a",
@@ -400172,8 +400444,8 @@
                 "productId": "96372bf3-79e0-4ce9-af41-62ecadf1492b",
                 "productName": "SAB. FRANCIS S.856",
                 "packages": 2,
-                "packagePrice": 8.21,
-                "lineTotal": 16.42
+                "packagePrice": 3.48,
+                "lineTotal": 6.96
               },
               {
                 "productId": "a084aef8-bd8b-4432-b247-5267f6904b8e",
@@ -400507,13 +400779,13 @@
             ]
           }
         ],
-        "productsCost": 311216.89,
+        "productsCost": 311265.55,
         "totalDistanceKm": 6.7,
         "totalDurationMin": 11,
         "gasCost": 3.76,
         "uberCost": 21.14,
-        "totalWithGas": 311220.65,
-        "totalWithUber": 311238.03,
+        "totalWithGas": 311269.31,
+        "totalWithUber": 311286.69,
         "routeLegs": [
           {
             "fromName": "Minha Casa",
@@ -401470,8 +401742,8 @@
             "storeName": "MERCED",
             "lat": -23.573414,
             "lng": -46.670881,
-            "itemsCount": 426,
-            "subtotalProducts": 311216.89,
+            "itemsCount": 428,
+            "subtotalProducts": 311265.55,
             "items": [
               {
                 "productId": "cb4a20bd-de13-4c0e-905d-bd400610a24f",
@@ -401876,8 +402148,8 @@
                 "productId": "919e3d09-e7a1-41cb-b541-f8c7f4c80765",
                 "productName": "BEBIDA MISTA SMIRNOFF",
                 "packages": 2,
-                "packagePrice": 7.36,
-                "lineTotal": 14.72
+                "packagePrice": 6.76,
+                "lineTotal": 13.52
               },
               {
                 "productId": "65ea6669-d71b-4f4f-b05b-4e970736953d",
@@ -402261,8 +402533,8 @@
                 "productId": "a1759b8d-1d14-406a-bd44-6940bde4a57a",
                 "productName": "COPO VISTA HOME ISIS",
                 "packages": 2,
-                "packagePrice": 3.2,
-                "lineTotal": 6.4
+                "packagePrice": 5.55,
+                "lineTotal": 11.1
               },
               {
                 "productId": "cf3d9ba4-eb9d-4ed6-95b9-7306fbff35c1",
@@ -402930,6 +403202,13 @@
                 "lineTotal": 20.97
               },
               {
+                "productId": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+                "productName": "LEITE CONDENSADO MOCA S",
+                "packages": 3,
+                "packagePrice": 5.99,
+                "lineTotal": 17.97
+              },
+              {
                 "productId": "a0ec019e-638c-4bc6-99fc-315d5cbd6f07",
                 "productName": "LEITE GARRAFA JUSÇARA M",
                 "packages": 3,
@@ -402998,6 +403277,13 @@
                 "packages": 3,
                 "packagePrice": 6.19,
                 "lineTotal": 18.57
+              },
+              {
+                "productId": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+                "productName": "LEITE PO ITAMBE INST 40",
+                "packages": 3,
+                "packagePrice": 14.99,
+                "lineTotal": 44.97
               },
               {
                 "productId": "fa500563-b7d0-4664-b226-eb63eb3082b3",
@@ -403374,8 +403660,8 @@
                 "productId": "9a0b3919-fcc3-49e2-b18c-30d17bbbd3f0",
                 "productName": "MORTA C/OURO 50",
                 "packages": 2,
-                "packagePrice": 2.59,
-                "lineTotal": 5.18
+                "packagePrice": 6.19,
+                "lineTotal": 12.38
               },
               {
                 "productId": "28c110e1-6b4c-4788-a7ee-d5c1cd9a4c1f",
@@ -403423,8 +403709,8 @@
                 "productId": "cb694a10-0246-4474-a20a-dac634a05dc5",
                 "productName": "NOZES C/CASCA KG BJ",
                 "packages": 2,
-                "packagePrice": 40.18,
-                "lineTotal": 80.36
+                "packagePrice": 40.02,
+                "lineTotal": 80.04
               },
               {
                 "productId": "61089b35-66da-44d2-ae28-fc136de02055",
@@ -404060,8 +404346,8 @@
                 "productId": "7e5fc137-286f-4f7c-9592-14768a8dc023",
                 "productName": "REFR PO TANG LARANJA",
                 "packages": 2,
-                "packagePrice": 14.29,
-                "lineTotal": 28.58
+                "packagePrice": 6.69,
+                "lineTotal": 13.38
               },
               {
                 "productId": "33532ac8-caa3-44b4-b3fb-16342cc74b7a",
@@ -404123,8 +404409,8 @@
                 "productId": "96372bf3-79e0-4ce9-af41-62ecadf1492b",
                 "productName": "SAB. FRANCIS S.856",
                 "packages": 2,
-                "packagePrice": 8.21,
-                "lineTotal": 16.42
+                "packagePrice": 3.48,
+                "lineTotal": 6.96
               },
               {
                 "productId": "a084aef8-bd8b-4432-b247-5267f6904b8e",
@@ -404458,13 +404744,13 @@
             ]
           }
         ],
-        "productsCost": 311216.89,
+        "productsCost": 311265.55,
         "totalDistanceKm": 6.7,
         "totalDurationMin": 11,
         "gasCost": 3.76,
         "uberCost": 21.14,
-        "totalWithGas": 311220.65,
-        "totalWithUber": 311238.03,
+        "totalWithGas": 311269.31,
+        "totalWithUber": 311286.69,
         "routeLegs": [
           {
             "fromName": "Minha Casa",
@@ -405421,8 +405707,8 @@
             "storeName": "NE SUPERMERCADO",
             "lat": -23.573414,
             "lng": -46.670881,
-            "itemsCount": 426,
-            "subtotalProducts": 311216.89,
+            "itemsCount": 428,
+            "subtotalProducts": 311265.55,
             "items": [
               {
                 "productId": "cb4a20bd-de13-4c0e-905d-bd400610a24f",
@@ -405827,8 +406113,8 @@
                 "productId": "919e3d09-e7a1-41cb-b541-f8c7f4c80765",
                 "productName": "BEBIDA MISTA SMIRNOFF",
                 "packages": 2,
-                "packagePrice": 7.36,
-                "lineTotal": 14.72
+                "packagePrice": 6.76,
+                "lineTotal": 13.52
               },
               {
                 "productId": "65ea6669-d71b-4f4f-b05b-4e970736953d",
@@ -406212,8 +406498,8 @@
                 "productId": "a1759b8d-1d14-406a-bd44-6940bde4a57a",
                 "productName": "COPO VISTA HOME ISIS",
                 "packages": 2,
-                "packagePrice": 3.2,
-                "lineTotal": 6.4
+                "packagePrice": 5.55,
+                "lineTotal": 11.1
               },
               {
                 "productId": "cf3d9ba4-eb9d-4ed6-95b9-7306fbff35c1",
@@ -406881,6 +407167,13 @@
                 "lineTotal": 20.97
               },
               {
+                "productId": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+                "productName": "LEITE CONDENSADO MOCA S",
+                "packages": 3,
+                "packagePrice": 5.99,
+                "lineTotal": 17.97
+              },
+              {
                 "productId": "a0ec019e-638c-4bc6-99fc-315d5cbd6f07",
                 "productName": "LEITE GARRAFA JUSÇARA M",
                 "packages": 3,
@@ -406949,6 +407242,13 @@
                 "packages": 3,
                 "packagePrice": 6.19,
                 "lineTotal": 18.57
+              },
+              {
+                "productId": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+                "productName": "LEITE PO ITAMBE INST 40",
+                "packages": 3,
+                "packagePrice": 14.99,
+                "lineTotal": 44.97
               },
               {
                 "productId": "fa500563-b7d0-4664-b226-eb63eb3082b3",
@@ -407325,8 +407625,8 @@
                 "productId": "9a0b3919-fcc3-49e2-b18c-30d17bbbd3f0",
                 "productName": "MORTA C/OURO 50",
                 "packages": 2,
-                "packagePrice": 2.59,
-                "lineTotal": 5.18
+                "packagePrice": 6.19,
+                "lineTotal": 12.38
               },
               {
                 "productId": "28c110e1-6b4c-4788-a7ee-d5c1cd9a4c1f",
@@ -407374,8 +407674,8 @@
                 "productId": "cb694a10-0246-4474-a20a-dac634a05dc5",
                 "productName": "NOZES C/CASCA KG BJ",
                 "packages": 2,
-                "packagePrice": 40.18,
-                "lineTotal": 80.36
+                "packagePrice": 40.02,
+                "lineTotal": 80.04
               },
               {
                 "productId": "61089b35-66da-44d2-ae28-fc136de02055",
@@ -408011,8 +408311,8 @@
                 "productId": "7e5fc137-286f-4f7c-9592-14768a8dc023",
                 "productName": "REFR PO TANG LARANJA",
                 "packages": 2,
-                "packagePrice": 14.29,
-                "lineTotal": 28.58
+                "packagePrice": 6.69,
+                "lineTotal": 13.38
               },
               {
                 "productId": "33532ac8-caa3-44b4-b3fb-16342cc74b7a",
@@ -408074,8 +408374,8 @@
                 "productId": "96372bf3-79e0-4ce9-af41-62ecadf1492b",
                 "productName": "SAB. FRANCIS S.856",
                 "packages": 2,
-                "packagePrice": 8.21,
-                "lineTotal": 16.42
+                "packagePrice": 3.48,
+                "lineTotal": 6.96
               },
               {
                 "productId": "a084aef8-bd8b-4432-b247-5267f6904b8e",
@@ -408409,13 +408709,13 @@
             ]
           }
         ],
-        "productsCost": 311216.89,
+        "productsCost": 311265.55,
         "totalDistanceKm": 6.7,
         "totalDurationMin": 11,
         "gasCost": 3.76,
         "uberCost": 21.14,
-        "totalWithGas": 311220.65,
-        "totalWithUber": 311238.03,
+        "totalWithGas": 311269.31,
+        "totalWithUber": 311286.69,
         "routeLegs": [
           {
             "fromName": "Minha Casa",
@@ -409372,8 +409672,8 @@
             "storeName": "PEDIDO",
             "lat": -23.573414,
             "lng": -46.670881,
-            "itemsCount": 426,
-            "subtotalProducts": 311216.89,
+            "itemsCount": 428,
+            "subtotalProducts": 311265.55,
             "items": [
               {
                 "productId": "cb4a20bd-de13-4c0e-905d-bd400610a24f",
@@ -409778,8 +410078,8 @@
                 "productId": "919e3d09-e7a1-41cb-b541-f8c7f4c80765",
                 "productName": "BEBIDA MISTA SMIRNOFF",
                 "packages": 2,
-                "packagePrice": 7.36,
-                "lineTotal": 14.72
+                "packagePrice": 6.76,
+                "lineTotal": 13.52
               },
               {
                 "productId": "65ea6669-d71b-4f4f-b05b-4e970736953d",
@@ -410163,8 +410463,8 @@
                 "productId": "a1759b8d-1d14-406a-bd44-6940bde4a57a",
                 "productName": "COPO VISTA HOME ISIS",
                 "packages": 2,
-                "packagePrice": 3.2,
-                "lineTotal": 6.4
+                "packagePrice": 5.55,
+                "lineTotal": 11.1
               },
               {
                 "productId": "cf3d9ba4-eb9d-4ed6-95b9-7306fbff35c1",
@@ -410832,6 +411132,13 @@
                 "lineTotal": 20.97
               },
               {
+                "productId": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+                "productName": "LEITE CONDENSADO MOCA S",
+                "packages": 3,
+                "packagePrice": 5.99,
+                "lineTotal": 17.97
+              },
+              {
                 "productId": "a0ec019e-638c-4bc6-99fc-315d5cbd6f07",
                 "productName": "LEITE GARRAFA JUSÇARA M",
                 "packages": 3,
@@ -410900,6 +411207,13 @@
                 "packages": 3,
                 "packagePrice": 6.19,
                 "lineTotal": 18.57
+              },
+              {
+                "productId": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+                "productName": "LEITE PO ITAMBE INST 40",
+                "packages": 3,
+                "packagePrice": 14.99,
+                "lineTotal": 44.97
               },
               {
                 "productId": "fa500563-b7d0-4664-b226-eb63eb3082b3",
@@ -411276,8 +411590,8 @@
                 "productId": "9a0b3919-fcc3-49e2-b18c-30d17bbbd3f0",
                 "productName": "MORTA C/OURO 50",
                 "packages": 2,
-                "packagePrice": 2.59,
-                "lineTotal": 5.18
+                "packagePrice": 6.19,
+                "lineTotal": 12.38
               },
               {
                 "productId": "28c110e1-6b4c-4788-a7ee-d5c1cd9a4c1f",
@@ -411325,8 +411639,8 @@
                 "productId": "cb694a10-0246-4474-a20a-dac634a05dc5",
                 "productName": "NOZES C/CASCA KG BJ",
                 "packages": 2,
-                "packagePrice": 40.18,
-                "lineTotal": 80.36
+                "packagePrice": 40.02,
+                "lineTotal": 80.04
               },
               {
                 "productId": "61089b35-66da-44d2-ae28-fc136de02055",
@@ -411962,8 +412276,8 @@
                 "productId": "7e5fc137-286f-4f7c-9592-14768a8dc023",
                 "productName": "REFR PO TANG LARANJA",
                 "packages": 2,
-                "packagePrice": 14.29,
-                "lineTotal": 28.58
+                "packagePrice": 6.69,
+                "lineTotal": 13.38
               },
               {
                 "productId": "33532ac8-caa3-44b4-b3fb-16342cc74b7a",
@@ -412025,8 +412339,8 @@
                 "productId": "96372bf3-79e0-4ce9-af41-62ecadf1492b",
                 "productName": "SAB. FRANCIS S.856",
                 "packages": 2,
-                "packagePrice": 8.21,
-                "lineTotal": 16.42
+                "packagePrice": 3.48,
+                "lineTotal": 6.96
               },
               {
                 "productId": "a084aef8-bd8b-4432-b247-5267f6904b8e",
@@ -412360,13 +412674,13 @@
             ]
           }
         ],
-        "productsCost": 311216.89,
+        "productsCost": 311265.55,
         "totalDistanceKm": 6.7,
         "totalDurationMin": 11,
         "gasCost": 3.76,
         "uberCost": 21.14,
-        "totalWithGas": 311220.65,
-        "totalWithUber": 311238.03,
+        "totalWithGas": 311269.31,
+        "totalWithUber": 311286.69,
         "routeLegs": [
           {
             "fromName": "Minha Casa",
@@ -413323,8 +413637,8 @@
             "storeName": "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA",
             "lat": -23.573414,
             "lng": -46.670881,
-            "itemsCount": 426,
-            "subtotalProducts": 311216.89,
+            "itemsCount": 428,
+            "subtotalProducts": 311265.55,
             "items": [
               {
                 "productId": "cb4a20bd-de13-4c0e-905d-bd400610a24f",
@@ -413729,8 +414043,8 @@
                 "productId": "919e3d09-e7a1-41cb-b541-f8c7f4c80765",
                 "productName": "BEBIDA MISTA SMIRNOFF",
                 "packages": 2,
-                "packagePrice": 7.36,
-                "lineTotal": 14.72
+                "packagePrice": 6.76,
+                "lineTotal": 13.52
               },
               {
                 "productId": "65ea6669-d71b-4f4f-b05b-4e970736953d",
@@ -414114,8 +414428,8 @@
                 "productId": "a1759b8d-1d14-406a-bd44-6940bde4a57a",
                 "productName": "COPO VISTA HOME ISIS",
                 "packages": 2,
-                "packagePrice": 3.2,
-                "lineTotal": 6.4
+                "packagePrice": 5.55,
+                "lineTotal": 11.1
               },
               {
                 "productId": "cf3d9ba4-eb9d-4ed6-95b9-7306fbff35c1",
@@ -414783,6 +415097,13 @@
                 "lineTotal": 20.97
               },
               {
+                "productId": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+                "productName": "LEITE CONDENSADO MOCA S",
+                "packages": 3,
+                "packagePrice": 5.99,
+                "lineTotal": 17.97
+              },
+              {
                 "productId": "a0ec019e-638c-4bc6-99fc-315d5cbd6f07",
                 "productName": "LEITE GARRAFA JUSÇARA M",
                 "packages": 3,
@@ -414851,6 +415172,13 @@
                 "packages": 3,
                 "packagePrice": 6.19,
                 "lineTotal": 18.57
+              },
+              {
+                "productId": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+                "productName": "LEITE PO ITAMBE INST 40",
+                "packages": 3,
+                "packagePrice": 14.99,
+                "lineTotal": 44.97
               },
               {
                 "productId": "fa500563-b7d0-4664-b226-eb63eb3082b3",
@@ -415227,8 +415555,8 @@
                 "productId": "9a0b3919-fcc3-49e2-b18c-30d17bbbd3f0",
                 "productName": "MORTA C/OURO 50",
                 "packages": 2,
-                "packagePrice": 2.59,
-                "lineTotal": 5.18
+                "packagePrice": 6.19,
+                "lineTotal": 12.38
               },
               {
                 "productId": "28c110e1-6b4c-4788-a7ee-d5c1cd9a4c1f",
@@ -415276,8 +415604,8 @@
                 "productId": "cb694a10-0246-4474-a20a-dac634a05dc5",
                 "productName": "NOZES C/CASCA KG BJ",
                 "packages": 2,
-                "packagePrice": 40.18,
-                "lineTotal": 80.36
+                "packagePrice": 40.02,
+                "lineTotal": 80.04
               },
               {
                 "productId": "61089b35-66da-44d2-ae28-fc136de02055",
@@ -415913,8 +416241,8 @@
                 "productId": "7e5fc137-286f-4f7c-9592-14768a8dc023",
                 "productName": "REFR PO TANG LARANJA",
                 "packages": 2,
-                "packagePrice": 14.29,
-                "lineTotal": 28.58
+                "packagePrice": 6.69,
+                "lineTotal": 13.38
               },
               {
                 "productId": "33532ac8-caa3-44b4-b3fb-16342cc74b7a",
@@ -415976,8 +416304,8 @@
                 "productId": "96372bf3-79e0-4ce9-af41-62ecadf1492b",
                 "productName": "SAB. FRANCIS S.856",
                 "packages": 2,
-                "packagePrice": 8.21,
-                "lineTotal": 16.42
+                "packagePrice": 3.48,
+                "lineTotal": 6.96
               },
               {
                 "productId": "a084aef8-bd8b-4432-b247-5267f6904b8e",
@@ -416311,13 +416639,13 @@
             ]
           }
         ],
-        "productsCost": 311216.89,
+        "productsCost": 311265.55,
         "totalDistanceKm": 6.7,
         "totalDurationMin": 11,
         "gasCost": 3.76,
         "uberCost": 21.14,
-        "totalWithGas": 311220.65,
-        "totalWithUber": 311238.03,
+        "totalWithGas": 311269.31,
+        "totalWithUber": 311286.69,
         "routeLegs": [
           {
             "fromName": "Minha Casa",
@@ -417274,8 +417602,8 @@
             "storeName": "MERCADO SOUZA",
             "lat": -23.573414,
             "lng": -46.670881,
-            "itemsCount": 426,
-            "subtotalProducts": 311222.63,
+            "itemsCount": 428,
+            "subtotalProducts": 311271.29,
             "items": [
               {
                 "productId": "cb4a20bd-de13-4c0e-905d-bd400610a24f",
@@ -417680,8 +418008,8 @@
                 "productId": "919e3d09-e7a1-41cb-b541-f8c7f4c80765",
                 "productName": "BEBIDA MISTA SMIRNOFF",
                 "packages": 2,
-                "packagePrice": 7.36,
-                "lineTotal": 14.72
+                "packagePrice": 6.76,
+                "lineTotal": 13.52
               },
               {
                 "productId": "65ea6669-d71b-4f4f-b05b-4e970736953d",
@@ -418065,8 +418393,8 @@
                 "productId": "a1759b8d-1d14-406a-bd44-6940bde4a57a",
                 "productName": "COPO VISTA HOME ISIS",
                 "packages": 2,
-                "packagePrice": 3.2,
-                "lineTotal": 6.4
+                "packagePrice": 5.55,
+                "lineTotal": 11.1
               },
               {
                 "productId": "cf3d9ba4-eb9d-4ed6-95b9-7306fbff35c1",
@@ -418734,6 +419062,13 @@
                 "lineTotal": 20.97
               },
               {
+                "productId": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+                "productName": "LEITE CONDENSADO MOCA S",
+                "packages": 3,
+                "packagePrice": 5.99,
+                "lineTotal": 17.97
+              },
+              {
                 "productId": "a0ec019e-638c-4bc6-99fc-315d5cbd6f07",
                 "productName": "LEITE GARRAFA JUSÇARA M",
                 "packages": 3,
@@ -418802,6 +419137,13 @@
                 "packages": 3,
                 "packagePrice": 6.19,
                 "lineTotal": 18.57
+              },
+              {
+                "productId": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+                "productName": "LEITE PO ITAMBE INST 40",
+                "packages": 3,
+                "packagePrice": 14.99,
+                "lineTotal": 44.97
               },
               {
                 "productId": "fa500563-b7d0-4664-b226-eb63eb3082b3",
@@ -419178,8 +419520,8 @@
                 "productId": "9a0b3919-fcc3-49e2-b18c-30d17bbbd3f0",
                 "productName": "MORTA C/OURO 50",
                 "packages": 2,
-                "packagePrice": 2.59,
-                "lineTotal": 5.18
+                "packagePrice": 6.19,
+                "lineTotal": 12.38
               },
               {
                 "productId": "28c110e1-6b4c-4788-a7ee-d5c1cd9a4c1f",
@@ -419227,8 +419569,8 @@
                 "productId": "cb694a10-0246-4474-a20a-dac634a05dc5",
                 "productName": "NOZES C/CASCA KG BJ",
                 "packages": 2,
-                "packagePrice": 40.18,
-                "lineTotal": 80.36
+                "packagePrice": 40.02,
+                "lineTotal": 80.04
               },
               {
                 "productId": "61089b35-66da-44d2-ae28-fc136de02055",
@@ -419864,8 +420206,8 @@
                 "productId": "7e5fc137-286f-4f7c-9592-14768a8dc023",
                 "productName": "REFR PO TANG LARANJA",
                 "packages": 2,
-                "packagePrice": 14.29,
-                "lineTotal": 28.58
+                "packagePrice": 6.69,
+                "lineTotal": 13.38
               },
               {
                 "productId": "33532ac8-caa3-44b4-b3fb-16342cc74b7a",
@@ -419927,8 +420269,8 @@
                 "productId": "96372bf3-79e0-4ce9-af41-62ecadf1492b",
                 "productName": "SAB. FRANCIS S.856",
                 "packages": 2,
-                "packagePrice": 8.21,
-                "lineTotal": 16.42
+                "packagePrice": 3.48,
+                "lineTotal": 6.96
               },
               {
                 "productId": "a084aef8-bd8b-4432-b247-5267f6904b8e",
@@ -420262,13 +420604,13 @@
             ]
           }
         ],
-        "productsCost": 311222.63,
+        "productsCost": 311271.29,
         "totalDistanceKm": 6.7,
         "totalDurationMin": 11,
         "gasCost": 3.76,
         "uberCost": 21.14,
-        "totalWithGas": 311226.39,
-        "totalWithUber": 311243.77,
+        "totalWithGas": 311275.05,
+        "totalWithUber": 311292.43,
         "routeLegs": [
           {
             "fromName": "Minha Casa",
@@ -421225,8 +421567,8 @@
             "storeName": "COMERCIAL MATRIT",
             "lat": -23.573414,
             "lng": -46.670881,
-            "itemsCount": 426,
-            "subtotalProducts": 311239.87,
+            "itemsCount": 428,
+            "subtotalProducts": 311288.53,
             "items": [
               {
                 "productId": "cb4a20bd-de13-4c0e-905d-bd400610a24f",
@@ -421631,8 +421973,8 @@
                 "productId": "919e3d09-e7a1-41cb-b541-f8c7f4c80765",
                 "productName": "BEBIDA MISTA SMIRNOFF",
                 "packages": 2,
-                "packagePrice": 7.36,
-                "lineTotal": 14.72
+                "packagePrice": 6.76,
+                "lineTotal": 13.52
               },
               {
                 "productId": "65ea6669-d71b-4f4f-b05b-4e970736953d",
@@ -422016,8 +422358,8 @@
                 "productId": "a1759b8d-1d14-406a-bd44-6940bde4a57a",
                 "productName": "COPO VISTA HOME ISIS",
                 "packages": 2,
-                "packagePrice": 3.2,
-                "lineTotal": 6.4
+                "packagePrice": 5.55,
+                "lineTotal": 11.1
               },
               {
                 "productId": "cf3d9ba4-eb9d-4ed6-95b9-7306fbff35c1",
@@ -422685,6 +423027,13 @@
                 "lineTotal": 20.97
               },
               {
+                "productId": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+                "productName": "LEITE CONDENSADO MOCA S",
+                "packages": 3,
+                "packagePrice": 5.99,
+                "lineTotal": 17.97
+              },
+              {
                 "productId": "a0ec019e-638c-4bc6-99fc-315d5cbd6f07",
                 "productName": "LEITE GARRAFA JUSÇARA M",
                 "packages": 3,
@@ -422753,6 +423102,13 @@
                 "packages": 3,
                 "packagePrice": 6.19,
                 "lineTotal": 18.57
+              },
+              {
+                "productId": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+                "productName": "LEITE PO ITAMBE INST 40",
+                "packages": 3,
+                "packagePrice": 14.99,
+                "lineTotal": 44.97
               },
               {
                 "productId": "fa500563-b7d0-4664-b226-eb63eb3082b3",
@@ -423129,8 +423485,8 @@
                 "productId": "9a0b3919-fcc3-49e2-b18c-30d17bbbd3f0",
                 "productName": "MORTA C/OURO 50",
                 "packages": 2,
-                "packagePrice": 2.59,
-                "lineTotal": 5.18
+                "packagePrice": 6.19,
+                "lineTotal": 12.38
               },
               {
                 "productId": "28c110e1-6b4c-4788-a7ee-d5c1cd9a4c1f",
@@ -423178,8 +423534,8 @@
                 "productId": "cb694a10-0246-4474-a20a-dac634a05dc5",
                 "productName": "NOZES C/CASCA KG BJ",
                 "packages": 2,
-                "packagePrice": 40.18,
-                "lineTotal": 80.36
+                "packagePrice": 40.02,
+                "lineTotal": 80.04
               },
               {
                 "productId": "61089b35-66da-44d2-ae28-fc136de02055",
@@ -423815,8 +424171,8 @@
                 "productId": "7e5fc137-286f-4f7c-9592-14768a8dc023",
                 "productName": "REFR PO TANG LARANJA",
                 "packages": 2,
-                "packagePrice": 14.29,
-                "lineTotal": 28.58
+                "packagePrice": 6.69,
+                "lineTotal": 13.38
               },
               {
                 "productId": "33532ac8-caa3-44b4-b3fb-16342cc74b7a",
@@ -423878,8 +424234,8 @@
                 "productId": "96372bf3-79e0-4ce9-af41-62ecadf1492b",
                 "productName": "SAB. FRANCIS S.856",
                 "packages": 2,
-                "packagePrice": 8.21,
-                "lineTotal": 16.42
+                "packagePrice": 3.48,
+                "lineTotal": 6.96
               },
               {
                 "productId": "a084aef8-bd8b-4432-b247-5267f6904b8e",
@@ -424213,13 +424569,13 @@
             ]
           }
         ],
-        "productsCost": 311239.87,
+        "productsCost": 311288.53,
         "totalDistanceKm": 6.7,
         "totalDurationMin": 11,
         "gasCost": 3.76,
         "uberCost": 21.14,
-        "totalWithGas": 311243.63,
-        "totalWithUber": 311261.01,
+        "totalWithGas": 311292.29,
+        "totalWithUber": 311309.67,
         "routeLegs": [
           {
             "fromName": "Minha Casa",
@@ -425176,8 +425532,8 @@
             "storeName": "COMERCIAL NUTRI T LTDA",
             "lat": -23.573414,
             "lng": -46.670881,
-            "itemsCount": 426,
-            "subtotalProducts": 311248.73,
+            "itemsCount": 428,
+            "subtotalProducts": 311297.39,
             "items": [
               {
                 "productId": "cb4a20bd-de13-4c0e-905d-bd400610a24f",
@@ -425582,8 +425938,8 @@
                 "productId": "919e3d09-e7a1-41cb-b541-f8c7f4c80765",
                 "productName": "BEBIDA MISTA SMIRNOFF",
                 "packages": 2,
-                "packagePrice": 7.36,
-                "lineTotal": 14.72
+                "packagePrice": 6.76,
+                "lineTotal": 13.52
               },
               {
                 "productId": "65ea6669-d71b-4f4f-b05b-4e970736953d",
@@ -425967,8 +426323,8 @@
                 "productId": "a1759b8d-1d14-406a-bd44-6940bde4a57a",
                 "productName": "COPO VISTA HOME ISIS",
                 "packages": 2,
-                "packagePrice": 3.2,
-                "lineTotal": 6.4
+                "packagePrice": 5.55,
+                "lineTotal": 11.1
               },
               {
                 "productId": "cf3d9ba4-eb9d-4ed6-95b9-7306fbff35c1",
@@ -426636,6 +426992,13 @@
                 "lineTotal": 20.97
               },
               {
+                "productId": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+                "productName": "LEITE CONDENSADO MOCA S",
+                "packages": 3,
+                "packagePrice": 5.99,
+                "lineTotal": 17.97
+              },
+              {
                 "productId": "a0ec019e-638c-4bc6-99fc-315d5cbd6f07",
                 "productName": "LEITE GARRAFA JUSÇARA M",
                 "packages": 3,
@@ -426704,6 +427067,13 @@
                 "packages": 3,
                 "packagePrice": 6.19,
                 "lineTotal": 18.57
+              },
+              {
+                "productId": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+                "productName": "LEITE PO ITAMBE INST 40",
+                "packages": 3,
+                "packagePrice": 14.99,
+                "lineTotal": 44.97
               },
               {
                 "productId": "fa500563-b7d0-4664-b226-eb63eb3082b3",
@@ -427080,8 +427450,8 @@
                 "productId": "9a0b3919-fcc3-49e2-b18c-30d17bbbd3f0",
                 "productName": "MORTA C/OURO 50",
                 "packages": 2,
-                "packagePrice": 2.59,
-                "lineTotal": 5.18
+                "packagePrice": 6.19,
+                "lineTotal": 12.38
               },
               {
                 "productId": "28c110e1-6b4c-4788-a7ee-d5c1cd9a4c1f",
@@ -427129,8 +427499,8 @@
                 "productId": "cb694a10-0246-4474-a20a-dac634a05dc5",
                 "productName": "NOZES C/CASCA KG BJ",
                 "packages": 2,
-                "packagePrice": 40.18,
-                "lineTotal": 80.36
+                "packagePrice": 40.02,
+                "lineTotal": 80.04
               },
               {
                 "productId": "61089b35-66da-44d2-ae28-fc136de02055",
@@ -427766,8 +428136,8 @@
                 "productId": "7e5fc137-286f-4f7c-9592-14768a8dc023",
                 "productName": "REFR PO TANG LARANJA",
                 "packages": 2,
-                "packagePrice": 14.29,
-                "lineTotal": 28.58
+                "packagePrice": 6.69,
+                "lineTotal": 13.38
               },
               {
                 "productId": "33532ac8-caa3-44b4-b3fb-16342cc74b7a",
@@ -427829,8 +428199,8 @@
                 "productId": "96372bf3-79e0-4ce9-af41-62ecadf1492b",
                 "productName": "SAB. FRANCIS S.856",
                 "packages": 2,
-                "packagePrice": 8.21,
-                "lineTotal": 16.42
+                "packagePrice": 3.48,
+                "lineTotal": 6.96
               },
               {
                 "productId": "a084aef8-bd8b-4432-b247-5267f6904b8e",
@@ -428164,13 +428534,13 @@
             ]
           }
         ],
-        "productsCost": 311248.73,
+        "productsCost": 311297.39,
         "totalDistanceKm": 6.7,
         "totalDurationMin": 11,
         "gasCost": 3.76,
         "uberCost": 21.14,
-        "totalWithGas": 311252.49,
-        "totalWithUber": 311269.87,
+        "totalWithGas": 311301.15,
+        "totalWithUber": 311318.53,
         "routeLegs": [
           {
             "fromName": "Minha Casa",
@@ -429127,8 +429497,8 @@
             "storeName": "Mercado Identificado",
             "lat": -23.573414,
             "lng": -46.670881,
-            "itemsCount": 426,
-            "subtotalProducts": 311272.14,
+            "itemsCount": 428,
+            "subtotalProducts": 311306.32,
             "items": [
               {
                 "productId": "cb4a20bd-de13-4c0e-905d-bd400610a24f",
@@ -429533,8 +429903,8 @@
                 "productId": "919e3d09-e7a1-41cb-b541-f8c7f4c80765",
                 "productName": "BEBIDA MISTA SMIRNOFF",
                 "packages": 2,
-                "packagePrice": 7.36,
-                "lineTotal": 14.72
+                "packagePrice": 6.76,
+                "lineTotal": 13.52
               },
               {
                 "productId": "65ea6669-d71b-4f4f-b05b-4e970736953d",
@@ -429918,8 +430288,8 @@
                 "productId": "a1759b8d-1d14-406a-bd44-6940bde4a57a",
                 "productName": "COPO VISTA HOME ISIS",
                 "packages": 2,
-                "packagePrice": 3.2,
-                "lineTotal": 6.4
+                "packagePrice": 5.55,
+                "lineTotal": 11.1
               },
               {
                 "productId": "cf3d9ba4-eb9d-4ed6-95b9-7306fbff35c1",
@@ -430587,6 +430957,13 @@
                 "lineTotal": 20.97
               },
               {
+                "productId": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+                "productName": "LEITE CONDENSADO MOCA S",
+                "packages": 3,
+                "packagePrice": 5.99,
+                "lineTotal": 17.97
+              },
+              {
                 "productId": "a0ec019e-638c-4bc6-99fc-315d5cbd6f07",
                 "productName": "LEITE GARRAFA JUSÇARA M",
                 "packages": 3,
@@ -430655,6 +431032,13 @@
                 "packages": 3,
                 "packagePrice": 6.19,
                 "lineTotal": 18.57
+              },
+              {
+                "productId": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+                "productName": "LEITE PO ITAMBE INST 40",
+                "packages": 3,
+                "packagePrice": 14.99,
+                "lineTotal": 44.97
               },
               {
                 "productId": "fa500563-b7d0-4664-b226-eb63eb3082b3",
@@ -430975,8 +431359,8 @@
                 "productId": "0eb4b92d-faf0-4a9e-9793-8a40c5e4cb0b",
                 "productName": "MOLHO BOMBAY SWEET",
                 "packages": 2,
-                "packagePrice": 20.16,
-                "lineTotal": 40.32
+                "packagePrice": 12.92,
+                "lineTotal": 25.84
               },
               {
                 "productId": "805c0b08-1eb3-44bc-b71e-dfbe101df439",
@@ -431031,8 +431415,8 @@
                 "productId": "9a0b3919-fcc3-49e2-b18c-30d17bbbd3f0",
                 "productName": "MORTA C/OURO 50",
                 "packages": 2,
-                "packagePrice": 2.59,
-                "lineTotal": 5.18
+                "packagePrice": 6.19,
+                "lineTotal": 12.38
               },
               {
                 "productId": "28c110e1-6b4c-4788-a7ee-d5c1cd9a4c1f",
@@ -431080,8 +431464,8 @@
                 "productId": "cb694a10-0246-4474-a20a-dac634a05dc5",
                 "productName": "NOZES C/CASCA KG BJ",
                 "packages": 2,
-                "packagePrice": 40.18,
-                "lineTotal": 80.36
+                "packagePrice": 40.02,
+                "lineTotal": 80.04
               },
               {
                 "productId": "61089b35-66da-44d2-ae28-fc136de02055",
@@ -431717,8 +432101,8 @@
                 "productId": "7e5fc137-286f-4f7c-9592-14768a8dc023",
                 "productName": "REFR PO TANG LARANJA",
                 "packages": 2,
-                "packagePrice": 14.29,
-                "lineTotal": 28.58
+                "packagePrice": 6.69,
+                "lineTotal": 13.38
               },
               {
                 "productId": "33532ac8-caa3-44b4-b3fb-16342cc74b7a",
@@ -431780,8 +432164,8 @@
                 "productId": "96372bf3-79e0-4ce9-af41-62ecadf1492b",
                 "productName": "SAB. FRANCIS S.856",
                 "packages": 2,
-                "packagePrice": 8.21,
-                "lineTotal": 16.42
+                "packagePrice": 3.48,
+                "lineTotal": 6.96
               },
               {
                 "productId": "a084aef8-bd8b-4432-b247-5267f6904b8e",
@@ -432115,13 +432499,13 @@
             ]
           }
         ],
-        "productsCost": 311272.14,
+        "productsCost": 311306.32,
         "totalDistanceKm": 6.7,
         "totalDurationMin": 11,
         "gasCost": 3.76,
         "uberCost": 21.14,
-        "totalWithGas": 311275.9,
-        "totalWithUber": 311293.28,
+        "totalWithGas": 311310.08,
+        "totalWithUber": 311327.46,
         "routeLegs": [
           {
             "fromName": "Minha Casa",
@@ -433078,8 +433462,8 @@
             "storeName": "SHIBATA SUPERMERCADOS",
             "lat": -23.3053,
             "lng": -45.9658,
-            "itemsCount": 426,
-            "subtotalProducts": 311206.73,
+            "itemsCount": 428,
+            "subtotalProducts": 311255.39,
             "items": [
               {
                 "productId": "cb4a20bd-de13-4c0e-905d-bd400610a24f",
@@ -433484,8 +433868,8 @@
                 "productId": "919e3d09-e7a1-41cb-b541-f8c7f4c80765",
                 "productName": "BEBIDA MISTA SMIRNOFF",
                 "packages": 2,
-                "packagePrice": 7.36,
-                "lineTotal": 14.72
+                "packagePrice": 6.76,
+                "lineTotal": 13.52
               },
               {
                 "productId": "65ea6669-d71b-4f4f-b05b-4e970736953d",
@@ -433869,8 +434253,8 @@
                 "productId": "a1759b8d-1d14-406a-bd44-6940bde4a57a",
                 "productName": "COPO VISTA HOME ISIS",
                 "packages": 2,
-                "packagePrice": 3.2,
-                "lineTotal": 6.4
+                "packagePrice": 5.55,
+                "lineTotal": 11.1
               },
               {
                 "productId": "cf3d9ba4-eb9d-4ed6-95b9-7306fbff35c1",
@@ -434538,6 +434922,13 @@
                 "lineTotal": 20.97
               },
               {
+                "productId": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+                "productName": "LEITE CONDENSADO MOCA S",
+                "packages": 3,
+                "packagePrice": 5.99,
+                "lineTotal": 17.97
+              },
+              {
                 "productId": "a0ec019e-638c-4bc6-99fc-315d5cbd6f07",
                 "productName": "LEITE GARRAFA JUSÇARA M",
                 "packages": 3,
@@ -434606,6 +434997,13 @@
                 "packages": 3,
                 "packagePrice": 6.19,
                 "lineTotal": 18.57
+              },
+              {
+                "productId": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+                "productName": "LEITE PO ITAMBE INST 40",
+                "packages": 3,
+                "packagePrice": 14.99,
+                "lineTotal": 44.97
               },
               {
                 "productId": "fa500563-b7d0-4664-b226-eb63eb3082b3",
@@ -434982,8 +435380,8 @@
                 "productId": "9a0b3919-fcc3-49e2-b18c-30d17bbbd3f0",
                 "productName": "MORTA C/OURO 50",
                 "packages": 2,
-                "packagePrice": 2.59,
-                "lineTotal": 5.18
+                "packagePrice": 6.19,
+                "lineTotal": 12.38
               },
               {
                 "productId": "28c110e1-6b4c-4788-a7ee-d5c1cd9a4c1f",
@@ -435031,8 +435429,8 @@
                 "productId": "cb694a10-0246-4474-a20a-dac634a05dc5",
                 "productName": "NOZES C/CASCA KG BJ",
                 "packages": 2,
-                "packagePrice": 40.18,
-                "lineTotal": 80.36
+                "packagePrice": 40.02,
+                "lineTotal": 80.04
               },
               {
                 "productId": "61089b35-66da-44d2-ae28-fc136de02055",
@@ -435668,8 +436066,8 @@
                 "productId": "7e5fc137-286f-4f7c-9592-14768a8dc023",
                 "productName": "REFR PO TANG LARANJA",
                 "packages": 2,
-                "packagePrice": 14.29,
-                "lineTotal": 28.58
+                "packagePrice": 6.69,
+                "lineTotal": 13.38
               },
               {
                 "productId": "33532ac8-caa3-44b4-b3fb-16342cc74b7a",
@@ -435731,8 +436129,8 @@
                 "productId": "96372bf3-79e0-4ce9-af41-62ecadf1492b",
                 "productName": "SAB. FRANCIS S.856",
                 "packages": 2,
-                "packagePrice": 8.21,
-                "lineTotal": 16.42
+                "packagePrice": 3.48,
+                "lineTotal": 6.96
               },
               {
                 "productId": "a084aef8-bd8b-4432-b247-5267f6904b8e",
@@ -436066,13 +436464,13 @@
             ]
           }
         ],
-        "productsCost": 311206.73,
+        "productsCost": 311255.39,
         "totalDistanceKm": 165.07,
         "totalDurationMin": 142,
         "gasCost": 92.6,
         "uberCost": 319.12,
-        "totalWithGas": 311299.33,
-        "totalWithUber": 311525.85,
+        "totalWithGas": 311347.99,
+        "totalWithUber": 311574.51,
         "routeLegs": [
           {
             "fromName": "Minha Casa",
@@ -445285,23 +445683,23 @@
         ]
       }
     ],
-    "grossProductSavings": 96.56,
-    "netSavingsWithGas": 96.56,
-    "netSavingsWithUber": 87.66,
+    "grossProductSavings": 102.32,
+    "netSavingsWithGas": 102.32,
+    "netSavingsWithUber": 93.42,
     "minSavingsHurdle": 25,
     "recommendSplitWithGas": true,
     "recommendSplitWithUber": true,
     "recommendedTransportMode": "CAR_GAS",
-    "argusVerdictText": "👁️ VEREDITO ARGUS: A Compra Dividida (COMERCIAL MATRIT + MERCADO SOUZA) indo de Carro gera uma economia líquida de R$ 96.56 (superando a trava mínima de R$ 25.00). De Uber, o trecho intermediário encarece a rota e reduz o ganho para R$ 87.66."
+    "argusVerdictText": "👁️ VEREDITO ARGUS: A Compra Dividida (COMERCIAL MATRIT + MERCADO SOUZA) indo de Carro gera uma economia líquida de R$ 102.32 (superando a trava mínima de R$ 25.00). De Uber, o trecho intermediário encarece a rota e reduz o ganho para R$ 93.42."
   },
   "reconciliation": {
-    "scannedReceipts": 37,
+    "scannedReceipts": 38,
     "pluggyTransactions": 0,
     "newlyMatched": 0,
-    "totalReconciled": 10,
-    "reconciliationRatePct": 27,
-    "vrVaSyncedCount": 10,
-    "sheetsSyncedRows": 751,
+    "totalReconciled": 11,
+    "reconciliationRatePct": 28.9,
+    "vrVaSyncedCount": 11,
+    "sheetsSyncedRows": 753,
     "matches": []
   },
   "openFinanceTransactions": [],
@@ -445309,10 +445707,94 @@
   "queueSummary": [
     {
       "status": "SUCCEEDED",
-      "total": 35
+      "total": 36
     }
   ],
   "scannedProducts": [
+    {
+      "id": "cdaf6deb-9e8c-408a-871e-05eec8f2839a",
+      "observedAt": "2026-12-21T23:16:47.000Z",
+      "sourceKind": "RECEIPT_ITEM",
+      "storeId": "5a565221-4cbe-4621-bb2c-748b1eeb612f",
+      "storeName": "MERCADO SOUZA",
+      "storeLocation": "Rua Doutor Nelson da Costa Marrelli, 147 - Jardim Paraiso, Jacarei - SP",
+      "rawDescription": "COCA COLA 2L RETORNAVEL",
+      "brandName": "Coca-Cola",
+      "canonicalProductId": "d81002ae-8eb7-4ae1-af72-47f339e54b8d",
+      "canonicalProductName": "COCA COLA RETORNAVEL",
+      "category": "Besteiras/Impulso",
+      "baseUnit": "ml",
+      "standardPackageSize": 2000,
+      "isEssential": false,
+      "quantity": 3,
+      "unitType": "UN",
+      "unitPrice": 8.49,
+      "totalPrice": 25.47,
+      "promoPrice": null,
+      "normalizedPricePerBaseUnit": 0.004245,
+      "normalizedPackagePrice": 8.49,
+      "confidenceScorePct": 100,
+      "paymentMethod": "VR_VA",
+      "missingInfoFlags": [],
+      "nfceAccessKey": null,
+      "nfceUrl": null
+    },
+    {
+      "id": "8b8033ba-18bf-4430-8ba5-6f11f81a375a",
+      "observedAt": "2026-12-21T23:16:47.000Z",
+      "sourceKind": "RECEIPT_ITEM",
+      "storeId": "5a565221-4cbe-4621-bb2c-748b1eeb612f",
+      "storeName": "MERCADO SOUZA",
+      "storeLocation": "Rua Doutor Nelson da Costa Marrelli, 147 - Jardim Paraiso, Jacarei - SP",
+      "rawDescription": "LEITE PO ITAMBE INST 40",
+      "brandName": "Itambé",
+      "canonicalProductId": "a7cf9d69-6c82-4ad9-9bd8-fd52063fa13a",
+      "canonicalProductName": "LEITE PO ITAMBE INST 40",
+      "category": "Laticínios",
+      "baseUnit": "un",
+      "standardPackageSize": 1,
+      "isEssential": true,
+      "quantity": 1,
+      "unitType": "UN",
+      "unitPrice": 14.99,
+      "totalPrice": 14.99,
+      "promoPrice": null,
+      "normalizedPricePerBaseUnit": 14.99,
+      "normalizedPackagePrice": 14.99,
+      "confidenceScorePct": 100,
+      "paymentMethod": "VR_VA",
+      "missingInfoFlags": [],
+      "nfceAccessKey": null,
+      "nfceUrl": null
+    },
+    {
+      "id": "55a8a6cf-b636-4d6e-99bf-0ee9ab5ba843",
+      "observedAt": "2026-12-21T23:16:47.000Z",
+      "sourceKind": "RECEIPT_ITEM",
+      "storeId": "5a565221-4cbe-4621-bb2c-748b1eeb612f",
+      "storeName": "MERCADO SOUZA",
+      "storeLocation": "Rua Doutor Nelson da Costa Marrelli, 147 - Jardim Paraiso, Jacarei - SP",
+      "rawDescription": "LEITE CONDENSADO MOCA S",
+      "brandName": "Não especificada",
+      "canonicalProductId": "feece5a4-5ae1-4acb-be97-a28c3c7ca6f8",
+      "canonicalProductName": "LEITE CONDENSADO MOCA S",
+      "category": "Laticínios",
+      "baseUnit": "un",
+      "standardPackageSize": 1,
+      "isEssential": true,
+      "quantity": 2,
+      "unitType": "UN",
+      "unitPrice": 5.99,
+      "totalPrice": 11.98,
+      "promoPrice": null,
+      "normalizedPricePerBaseUnit": 5.99,
+      "normalizedPackagePrice": 5.99,
+      "confidenceScorePct": 100,
+      "paymentMethod": "VR_VA",
+      "missingInfoFlags": [],
+      "nfceAccessKey": null,
+      "nfceUrl": null
+    },
     {
       "id": "f028ad19-19b5-4111-b2a2-4a065f7af9d7",
       "observedAt": "2026-12-18T21:28:48.000Z",
@@ -459228,90 +459710,6 @@
       "missingInfoFlags": [],
       "nfceAccessKey": null,
       "nfceUrl": null
-    },
-    {
-      "id": "2d5bc86b-3cf9-491d-9a09-715c095058eb",
-      "observedAt": "2026-06-15T15:37:41.000Z",
-      "sourceKind": "RECEIPT_ITEM",
-      "storeId": "5a565221-4cbe-4621-bb2c-748b1eeb612f",
-      "storeName": "MERCADO SOUZA",
-      "storeLocation": "Rua Doutor Nelson da Costa Marrelli, 147 - Jardim Paraiso, Jacarei - SP",
-      "rawDescription": "BANANA NANICA",
-      "brandName": "Não especificada",
-      "canonicalProductId": "50bc595f-89d2-4236-ae4d-1ce83564bb94",
-      "canonicalProductName": "BANANA NANICA",
-      "category": "Hortifruti",
-      "baseUnit": "g",
-      "standardPackageSize": 1000,
-      "isEssential": true,
-      "quantity": 0.66,
-      "unitType": "KG",
-      "unitPrice": 4.99,
-      "totalPrice": 3.29,
-      "promoPrice": null,
-      "normalizedPricePerBaseUnit": 0.004985,
-      "normalizedPackagePrice": 4.98,
-      "confidenceScorePct": 100,
-      "paymentMethod": "CREDIT_CARD",
-      "missingInfoFlags": [],
-      "nfceAccessKey": null,
-      "nfceUrl": null
-    },
-    {
-      "id": "2a884f25-56af-440f-aa34-658c1bdd6690",
-      "observedAt": "2026-06-15T15:37:41.000Z",
-      "sourceKind": "RECEIPT_ITEM",
-      "storeId": "5a565221-4cbe-4621-bb2c-748b1eeb612f",
-      "storeName": "MERCADO SOUZA",
-      "storeLocation": "Rua Doutor Nelson da Costa Marrelli, 147 - Jardim Paraiso, Jacarei - SP",
-      "rawDescription": "DIVERSOS",
-      "brandName": "Não especificada",
-      "canonicalProductId": "fd565e3e-9ca5-4d1f-864c-df3643c4a17f",
-      "canonicalProductName": "DIVERSOS",
-      "category": "Mercearia",
-      "baseUnit": "un",
-      "standardPackageSize": 1,
-      "isEssential": true,
-      "quantity": 1,
-      "unitType": "UN",
-      "unitPrice": 4.99,
-      "totalPrice": 4.99,
-      "promoPrice": null,
-      "normalizedPricePerBaseUnit": 4.99,
-      "normalizedPackagePrice": 4.99,
-      "confidenceScorePct": 100,
-      "paymentMethod": "CREDIT_CARD",
-      "missingInfoFlags": [],
-      "nfceAccessKey": null,
-      "nfceUrl": null
-    },
-    {
-      "id": "251578a7-0754-4446-b575-f3cf0d98d85e",
-      "observedAt": "2026-06-15T15:37:41.000Z",
-      "sourceKind": "RECEIPT_ITEM",
-      "storeId": "5a565221-4cbe-4621-bb2c-748b1eeb612f",
-      "storeName": "MERCADO SOUZA",
-      "storeLocation": "Rua Doutor Nelson da Costa Marrelli, 147 - Jardim Paraiso, Jacarei - SP",
-      "rawDescription": "BISC CLUB SOCIAL CEBOLA",
-      "brandName": "Club Social",
-      "canonicalProductId": "0868d903-a5ef-4851-997c-902daee4c98c",
-      "canonicalProductName": "BISC CLUB SOCIAL CEBOLA",
-      "category": "Hortifruti",
-      "baseUnit": "un",
-      "standardPackageSize": 1,
-      "isEssential": true,
-      "quantity": 1,
-      "unitType": "UN",
-      "unitPrice": 3.99,
-      "totalPrice": 3.99,
-      "promoPrice": null,
-      "normalizedPricePerBaseUnit": 3.99,
-      "normalizedPackagePrice": 3.99,
-      "confidenceScorePct": 100,
-      "paymentMethod": "CREDIT_CARD",
-      "missingInfoFlags": [],
-      "nfceAccessKey": null,
-      "nfceUrl": null
     }
   ],
   "storesBi": [
@@ -459666,7 +460064,7 @@
           "totalSpent": 730.41,
           "sharePct": 56.6,
           "itemsCount": 66,
-          "competitivenessIndex": 101.4
+          "competitivenessIndex": 100.7
         },
         {
           "category": "Carnes",
@@ -459745,7 +460143,7 @@
           "itemsCount": 29
         }
       ],
-      "overallCompetitivenessIndex": 103.8
+      "overallCompetitivenessIndex": 103.7
     },
     {
       "storeId": "3df68784-696b-498c-a52e-5b3b3fb87255",
@@ -460183,24 +460581,24 @@
       "googleMapsUrl": null,
       "latitude": -23.573414,
       "longitude": -46.670881,
-      "totalSpentAllTime": 1646.19,
+      "totalSpentAllTime": 1698.63,
       "totalDiscountAllTime": 0,
-      "receiptsCount": 24,
+      "receiptsCount": 25,
       "itemsPurchasedCount": 131,
       "collectedPricesCount": 0,
-      "avgTicket": 68.59,
+      "avgTicket": 67.95,
       "currentMonthLabel": "Dez/26",
-      "currentMonthSpent": 256.71,
-      "currentMonthReceiptsCount": 3,
+      "currentMonthSpent": 309.15,
+      "currentMonthReceiptsCount": 4,
       "previousMonthSpent": 195.15,
-      "momSpendDeltaPct": 31.5,
-      "dailySpendRateHistorical": 4.21,
-      "dailySpendRateCurrentMonth": 11.67,
+      "momSpendDeltaPct": 58.4,
+      "dailySpendRateHistorical": 4.34,
+      "dailySpendRateCurrentMonth": 14.05,
       "activeSpanDays": 391,
-      "avgDaysBetweenVisits": 16.8,
-      "visitsPerWeek": 0.43,
+      "avgDaysBetweenVisits": 16.3,
+      "visitsPerWeek": 0.45,
       "firstPurchaseAt": "2025-11-26T21:28:56.000Z",
-      "lastPurchaseAt": "2026-12-18T21:28:48.000Z",
+      "lastPurchaseAt": "2026-12-21T23:16:47.000Z",
       "mostConsumedProduct": {
         "canonicalProductId": "9b75e15e-76df-476a-b23d-12e4e3ef7c5d",
         "productName": "MUSSARELA",
@@ -460272,13 +460670,26 @@
           "productName": "DIVERSOS",
           "category": "Mercearia",
           "baseUnit": "un",
-          "timesPurchased": 6,
-          "totalQuantityInUnit": 10.97,
-          "totalSpent": 20.25,
-          "avgUnitPrice": 3.38,
-          "avgNormalizedPackagePrice": 2.55,
+          "timesPurchased": 5,
+          "totalQuantityInUnit": 9.97,
+          "totalSpent": 15.26,
+          "avgUnitPrice": 3.05,
+          "avgNormalizedPackagePrice": 2.06,
           "lastPurchasedAt": "2026-12-18T21:28:48.000Z",
           "topBrand": "Variada"
+        },
+        {
+          "canonicalProductId": "d81002ae-8eb7-4ae1-af72-47f339e54b8d",
+          "productName": "COCA COLA RETORNAVEL",
+          "category": "Besteiras/Impulso",
+          "baseUnit": "ml",
+          "timesPurchased": 4,
+          "totalQuantityInUnit": 9,
+          "totalSpent": 71.41,
+          "avgUnitPrice": 17.85,
+          "avgNormalizedPackagePrice": 7.24,
+          "lastPurchasedAt": "2026-12-21T23:16:47.000Z",
+          "topBrand": "Coca-Cola"
         },
         {
           "canonicalProductId": "2077a1c1-633d-47e3-9c1c-992fe53b0b93",
@@ -460292,19 +460703,6 @@
           "avgNormalizedPackagePrice": 3.84,
           "lastPurchasedAt": "2026-12-18T21:28:48.000Z",
           "topBrand": "Variada"
-        },
-        {
-          "canonicalProductId": "d81002ae-8eb7-4ae1-af72-47f339e54b8d",
-          "productName": "COCA COLA RETORNAVEL",
-          "category": "Besteiras/Impulso",
-          "baseUnit": "ml",
-          "timesPurchased": 3,
-          "totalQuantityInUnit": 6,
-          "totalSpent": 45.94,
-          "avgUnitPrice": 15.31,
-          "avgNormalizedPackagePrice": 6.82,
-          "lastPurchasedAt": "2026-12-18T21:28:48.000Z",
-          "topBrand": "Coca-Cola"
         },
         {
           "canonicalProductId": "65d0beca-a708-4f8d-881c-5654403a662b",
@@ -460463,9 +460861,9 @@
         {
           "monthKey": "2026-12",
           "monthLabel": "Dez/26",
-          "totalSpent": 256.71,
-          "receiptsCount": 3,
-          "avgTicket": 85.57
+          "totalSpent": 309.15,
+          "receiptsCount": 4,
+          "avgTicket": 77.29
         }
       ],
       "weekdaySeries": [
@@ -460479,9 +460877,9 @@
         {
           "weekdayIndex": 1,
           "weekdayLabel": "Seg",
-          "totalSpent": 354.42,
-          "receiptsCount": 5,
-          "avgSpentPerVisit": 70.88
+          "totalSpent": 406.86,
+          "receiptsCount": 6,
+          "avgSpentPerVisit": 67.81
         },
         {
           "weekdayIndex": 2,
@@ -460522,36 +460920,36 @@
       "categoryBreakdown": [
         {
           "category": "Mercearia",
-          "totalSpent": 715.1,
-          "sharePct": 61,
-          "itemsCount": 80,
+          "totalSpent": 710.11,
+          "sharePct": 58.6,
+          "itemsCount": 79,
           "competitivenessIndex": 100
         },
         {
           "category": "Besteiras/Impulso",
-          "totalSpent": 240.34,
-          "sharePct": 20.5,
-          "itemsCount": 21,
+          "totalSpent": 265.81,
+          "sharePct": 21.9,
+          "itemsCount": 22,
           "competitivenessIndex": 100
         },
         {
           "category": "Laticínios",
-          "totalSpent": 116.97,
-          "sharePct": 10,
-          "itemsCount": 11,
+          "totalSpent": 143.94,
+          "sharePct": 11.9,
+          "itemsCount": 13,
           "competitivenessIndex": 100
         },
         {
           "category": "Hortifruti",
-          "totalSpent": 56.42,
-          "sharePct": 4.8,
-          "itemsCount": 17,
+          "totalSpent": 49.14,
+          "sharePct": 4.1,
+          "itemsCount": 15,
           "competitivenessIndex": 101.5
         },
         {
           "category": "Carnes",
           "totalSpent": 43.73,
-          "sharePct": 3.7,
+          "sharePct": 3.6,
           "itemsCount": 2,
           "competitivenessIndex": 100
         }
@@ -460561,16 +460959,25 @@
           "method": "Cartão de Crédito",
           "totalSpent": 1201.52,
           "receiptsCount": 17,
-          "sharePct": 73
+          "sharePct": 70.7
         },
         {
           "method": "Vale Refeição / Alimentação (VR/VA)",
-          "totalSpent": 444.67,
-          "receiptsCount": 7,
-          "sharePct": 27
+          "totalSpent": 497.11,
+          "receiptsCount": 8,
+          "sharePct": 29.3
         }
       ],
       "recentReceipts": [
+        {
+          "receiptId": "0fcf5a5e-34f1-45d1-b40f-f2bfe9f74e63",
+          "purchaseDate": "2026-12-21T23:16:47.000Z",
+          "totalAmount": 52.44,
+          "discountAmount": 0,
+          "paymentMethod": "VR_VA",
+          "reconciled": true,
+          "itemsCount": 3
+        },
         {
           "receiptId": "1b3edc14-d829-4616-ba10-201480353693",
           "purchaseDate": "2026-12-18T21:28:48.000Z",
@@ -460731,7 +461138,7 @@
           "discountAmount": 0,
           "paymentMethod": "CREDIT_CARD",
           "reconciled": false,
-          "itemsCount": 8
+          "itemsCount": 5
         },
         {
           "receiptId": "64e2b01b-be08-4aca-bc4e-49738c47a8fe",
@@ -461733,9 +462140,9 @@
       "currentMonthReceiptsCount": 0,
       "previousMonthSpent": 209.17,
       "momSpendDeltaPct": -100,
-      "dailySpendRateHistorical": 6.97,
+      "dailySpendRateHistorical": 6.75,
       "dailySpendRateCurrentMonth": 0,
-      "activeSpanDays": 30,
+      "activeSpanDays": 31,
       "avgDaysBetweenVisits": null,
       "visitsPerWeek": 0.23,
       "firstPurchaseAt": "2026-11-22T16:51:56.000Z",
@@ -462097,7 +462504,7 @@
       "momSpendDeltaPct": null,
       "dailySpendRateHistorical": 0.79,
       "dailySpendRateCurrentMonth": 0,
-      "activeSpanDays": 188,
+      "activeSpanDays": 189,
       "avgDaysBetweenVisits": null,
       "visitsPerWeek": 0.04,
       "firstPurchaseAt": "2026-06-17T13:36:36.000Z",
@@ -463205,7 +463612,7 @@
           "totalSpent": 358.46,
           "sharePct": 70.6,
           "itemsCount": 45,
-          "competitivenessIndex": 94.4
+          "competitivenessIndex": 96.1
         },
         {
           "category": "Besteiras/Impulso",
@@ -463255,7 +463662,7 @@
           "itemsCount": 66
         }
       ],
-      "overallCompetitivenessIndex": 93.8
+      "overallCompetitivenessIndex": 94.1
     },
     {
       "storeId": "420870e7-83b5-4fda-82d6-a5343b9d43b0",
@@ -464689,6 +465096,61 @@
     }
   ],
   "receiptsDetailed": [
+    {
+      "receiptId": "0fcf5a5e-34f1-45d1-b40f-f2bfe9f74e63",
+      "storeId": "5a565221-4cbe-4621-bb2c-748b1eeb612f",
+      "storeName": "MERCADO SOUZA",
+      "storeAddress": "Rua Doutor Nelson da Costa Marrelli, 147 - Jardim Paraiso, Jacarei - SP",
+      "purchaseDate": "2026-12-21T23:16:47.000Z",
+      "totalAmount": 52.44,
+      "discountAmount": 0,
+      "paymentMethod": "VR_VA",
+      "reconciled": true,
+      "hasOfficialAccessKey": false,
+      "accessKey": null,
+      "protocolNumber": null,
+      "nfceUrl": null,
+      "receiptNumber": "2635816",
+      "itemsCount": 3,
+      "items": [
+        {
+          "id": "cdaf6deb-9e8c-408a-871e-05eec8f2839a",
+          "rawDescription": "COCA COLA 2L RETORNAVEL",
+          "canonicalProductName": "COCA COLA RETORNAVEL",
+          "category": "Besteiras/Impulso",
+          "quantity": 3,
+          "unitType": "UN",
+          "unitPrice": 8.49,
+          "totalPrice": 25.47,
+          "baseUnit": "ml",
+          "normalizedPricePerBaseUnit": 0.004245
+        },
+        {
+          "id": "8b8033ba-18bf-4430-8ba5-6f11f81a375a",
+          "rawDescription": "LEITE PO ITAMBE INST 40",
+          "canonicalProductName": "LEITE PO ITAMBE INST 40",
+          "category": "Laticínios",
+          "quantity": 1,
+          "unitType": "UN",
+          "unitPrice": 14.99,
+          "totalPrice": 14.99,
+          "baseUnit": "un",
+          "normalizedPricePerBaseUnit": 14.99
+        },
+        {
+          "id": "55a8a6cf-b636-4d6e-99bf-0ee9ab5ba843",
+          "rawDescription": "LEITE CONDENSADO MOCA S",
+          "canonicalProductName": "LEITE CONDENSADO MOCA S",
+          "category": "Laticínios",
+          "quantity": 2,
+          "unitType": "UN",
+          "unitPrice": 5.99,
+          "totalPrice": 11.98,
+          "baseUnit": "un",
+          "normalizedPricePerBaseUnit": 5.99
+        }
+      ]
+    },
     {
       "receiptId": "1b3edc14-d829-4616-ba10-201480353693",
       "storeId": "5a565221-4cbe-4621-bb2c-748b1eeb612f",
@@ -471121,7 +471583,7 @@
       "protocolNumber": null,
       "nfceUrl": null,
       "receiptNumber": "2447684",
-      "itemsCount": 8,
+      "itemsCount": 5,
       "items": [
         {
           "id": "f8e64713-4236-4c90-af85-bbb12dd08fba",
@@ -471182,42 +471644,6 @@
           "totalPrice": 19.94,
           "baseUnit": "g",
           "normalizedPricePerBaseUnit": 0.034982
-        },
-        {
-          "id": "2d5bc86b-3cf9-491d-9a09-715c095058eb",
-          "rawDescription": "BANANA NANICA",
-          "canonicalProductName": "BANANA NANICA",
-          "category": "Hortifruti",
-          "quantity": 0.66,
-          "unitType": "KG",
-          "unitPrice": 4.99,
-          "totalPrice": 3.29,
-          "baseUnit": "g",
-          "normalizedPricePerBaseUnit": 0.004985
-        },
-        {
-          "id": "2a884f25-56af-440f-aa34-658c1bdd6690",
-          "rawDescription": "DIVERSOS",
-          "canonicalProductName": "DIVERSOS",
-          "category": "Mercearia",
-          "quantity": 1,
-          "unitType": "UN",
-          "unitPrice": 4.99,
-          "totalPrice": 4.99,
-          "baseUnit": "un",
-          "normalizedPricePerBaseUnit": 4.99
-        },
-        {
-          "id": "251578a7-0754-4446-b575-f3cf0d98d85e",
-          "rawDescription": "BISC CLUB SOCIAL CEBOLA",
-          "canonicalProductName": "BISC CLUB SOCIAL CEBOLA",
-          "category": "Hortifruti",
-          "quantity": 1,
-          "unitType": "UN",
-          "unitPrice": 3.99,
-          "totalPrice": 3.99,
-          "baseUnit": "un",
-          "normalizedPricePerBaseUnit": 3.99
         }
       ]
     },
