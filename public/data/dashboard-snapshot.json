@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-31T22:21:47.570Z",
+  "generatedAt": "2027-01-01T02:57:04.831Z",
   "homeLocation": {
     "lat": -23.305,
     "lng": -45.965,
@@ -65,7 +65,7 @@
       "estimated_package_price": 39.9,
       "min_historical_price": 39.9,
       "max_historical_price": 39.9,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -150,7 +150,7 @@
       "estimated_package_price": 4.69,
       "min_historical_price": 4.69,
       "max_historical_price": 4.69,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -167,7 +167,7 @@
       "estimated_package_price": 3.19,
       "min_historical_price": 3.19,
       "max_historical_price": 3.19,
-      "days_since_last_seen": 194,
+      "days_since_last_seen": 195,
       "last_seen_at": "2026-06-20T00:06:24.000Z",
       "observations_count": 1
     },
@@ -184,7 +184,7 @@
       "estimated_package_price": 2.49,
       "min_historical_price": 2.49,
       "max_historical_price": 2.49,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -235,7 +235,7 @@
       "estimated_package_price": 2.89,
       "min_historical_price": 2.89,
       "max_historical_price": 2.89,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -354,7 +354,7 @@
       "estimated_package_price": 5.99,
       "min_historical_price": 5.99,
       "max_historical_price": 5.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -473,7 +473,7 @@
       "estimated_package_price": 6.99,
       "min_historical_price": 6.99,
       "max_historical_price": 6.99,
-      "days_since_last_seen": 37,
+      "days_since_last_seen": 38,
       "last_seen_at": "2026-11-23T22:39:13.000Z",
       "observations_count": 1
     },
@@ -490,7 +490,7 @@
       "estimated_package_price": 24.98,
       "min_historical_price": 24.98,
       "max_historical_price": 24.98,
-      "days_since_last_seen": 37,
+      "days_since_last_seen": 38,
       "last_seen_at": "2026-11-23T22:39:13.000Z",
       "observations_count": 1
     },
@@ -507,7 +507,7 @@
       "estimated_package_price": 69.93,
       "min_historical_price": 69.93,
       "max_historical_price": 69.93,
-      "days_since_last_seen": 37,
+      "days_since_last_seen": 38,
       "last_seen_at": "2026-11-23T22:39:13.000Z",
       "observations_count": 1
     },
@@ -541,7 +541,7 @@
       "estimated_package_price": 49.91,
       "min_historical_price": 49.91,
       "max_historical_price": 49.91,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -592,7 +592,7 @@
       "estimated_package_price": 20.99,
       "min_historical_price": 20.99,
       "max_historical_price": 20.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -626,7 +626,7 @@
       "estimated_package_price": 19.99,
       "min_historical_price": 19.99,
       "max_historical_price": 19.99,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -660,7 +660,7 @@
       "estimated_package_price": 3.19,
       "min_historical_price": 3.19,
       "max_historical_price": 3.19,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -711,7 +711,7 @@
       "estimated_package_price": 11.99,
       "min_historical_price": 11.99,
       "max_historical_price": 11.99,
-      "days_since_last_seen": 37,
+      "days_since_last_seen": 38,
       "last_seen_at": "2026-11-23T22:39:13.000Z",
       "observations_count": 1
     },
@@ -762,7 +762,7 @@
       "estimated_package_price": 10.94,
       "min_historical_price": 2.19,
       "max_historical_price": 16.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 2
     },
@@ -864,7 +864,7 @@
       "estimated_package_price": 10.99,
       "min_historical_price": 10.99,
       "max_historical_price": 10.99,
-      "days_since_last_seen": 37,
+      "days_since_last_seen": 38,
       "last_seen_at": "2026-11-23T22:39:13.000Z",
       "observations_count": 2
     },
@@ -932,7 +932,7 @@
       "estimated_package_price": 7.9,
       "min_historical_price": 7.68,
       "max_historical_price": 7.99,
-      "days_since_last_seen": 8,
+      "days_since_last_seen": 9,
       "last_seen_at": "2026-12-22T22:50:39.000Z",
       "observations_count": 2
     },
@@ -1119,7 +1119,7 @@
       "estimated_package_price": 12.49,
       "min_historical_price": 12.49,
       "max_historical_price": 12.49,
-      "days_since_last_seen": 194,
+      "days_since_last_seen": 195,
       "last_seen_at": "2026-06-20T00:06:24.000Z",
       "observations_count": 1
     },
@@ -1170,7 +1170,7 @@
       "estimated_package_price": 0.99,
       "min_historical_price": 0.99,
       "max_historical_price": 0.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -1289,7 +1289,7 @@
       "estimated_package_price": 1.99,
       "min_historical_price": 1.99,
       "max_historical_price": 1.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -1340,7 +1340,7 @@
       "estimated_package_price": 7.99,
       "min_historical_price": 7.99,
       "max_historical_price": 7.99,
-      "days_since_last_seen": 159,
+      "days_since_last_seen": 160,
       "last_seen_at": "2026-07-24T22:55:16.000Z",
       "observations_count": 1
     },
@@ -1646,7 +1646,7 @@
       "estimated_package_price": 0.99,
       "min_historical_price": 0.99,
       "max_historical_price": 0.99,
-      "days_since_last_seen": 159,
+      "days_since_last_seen": 160,
       "last_seen_at": "2026-07-24T22:55:16.000Z",
       "observations_count": 1
     },
@@ -1714,7 +1714,7 @@
       "estimated_package_price": 7.99,
       "min_historical_price": 7.99,
       "max_historical_price": 7.99,
-      "days_since_last_seen": 37,
+      "days_since_last_seen": 38,
       "last_seen_at": "2026-11-23T22:39:13.000Z",
       "observations_count": 1
     },
@@ -1765,7 +1765,7 @@
       "estimated_package_price": 30,
       "min_historical_price": 30,
       "max_historical_price": 30,
-      "days_since_last_seen": 8,
+      "days_since_last_seen": 9,
       "last_seen_at": "2026-12-22T22:50:39.000Z",
       "observations_count": 1
     },
@@ -1850,7 +1850,7 @@
       "estimated_package_price": 19.98,
       "min_historical_price": 19.98,
       "max_historical_price": 19.98,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -1952,7 +1952,7 @@
       "estimated_package_price": 6.58,
       "min_historical_price": 6.58,
       "max_historical_price": 6.58,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -1986,7 +1986,7 @@
       "estimated_package_price": 10.38,
       "min_historical_price": 6.48,
       "max_historical_price": 11.49,
-      "days_since_last_seen": 8,
+      "days_since_last_seen": 9,
       "last_seen_at": "2026-12-22T22:50:39.000Z",
       "observations_count": 3
     },
@@ -2020,7 +2020,7 @@
       "estimated_package_price": 4.99,
       "min_historical_price": 4.99,
       "max_historical_price": 4.99,
-      "days_since_last_seen": 8,
+      "days_since_last_seen": 9,
       "last_seen_at": "2026-12-22T22:50:39.000Z",
       "observations_count": 2
     },
@@ -2037,7 +2037,7 @@
       "estimated_package_price": 16.8,
       "min_historical_price": 16.8,
       "max_historical_price": 16.8,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -2054,7 +2054,7 @@
       "estimated_package_price": 49.91,
       "min_historical_price": 49.91,
       "max_historical_price": 49.91,
-      "days_since_last_seen": 37,
+      "days_since_last_seen": 38,
       "last_seen_at": "2026-11-23T22:39:13.000Z",
       "observations_count": 1
     },
@@ -2088,7 +2088,7 @@
       "estimated_package_price": 10.9,
       "min_historical_price": 10.9,
       "max_historical_price": 10.9,
-      "days_since_last_seen": 37,
+      "days_since_last_seen": 38,
       "last_seen_at": "2026-11-23T22:39:13.000Z",
       "observations_count": 1
     },
@@ -2139,7 +2139,7 @@
       "estimated_package_price": 9.99,
       "min_historical_price": 9.99,
       "max_historical_price": 9.99,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -2258,7 +2258,7 @@
       "estimated_package_price": 8.99,
       "min_historical_price": 8.99,
       "max_historical_price": 8.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -2275,7 +2275,7 @@
       "estimated_package_price": 19.98,
       "min_historical_price": 19.98,
       "max_historical_price": 19.98,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -2326,7 +2326,7 @@
       "estimated_package_price": 10.89,
       "min_historical_price": 10.89,
       "max_historical_price": 10.89,
-      "days_since_last_seen": 4,
+      "days_since_last_seen": 5,
       "last_seen_at": "2026-12-26T22:28:00.000Z",
       "observations_count": 1
     },
@@ -2343,7 +2343,7 @@
       "estimated_package_price": 4.99,
       "min_historical_price": 4.99,
       "max_historical_price": 4.99,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 2
     },
@@ -2394,7 +2394,7 @@
       "estimated_package_price": 9.49,
       "min_historical_price": 9.49,
       "max_historical_price": 9.49,
-      "days_since_last_seen": 4,
+      "days_since_last_seen": 5,
       "last_seen_at": "2026-12-26T22:28:00.000Z",
       "observations_count": 2
     },
@@ -2411,7 +2411,7 @@
       "estimated_package_price": 7.99,
       "min_historical_price": 7.99,
       "max_historical_price": 7.99,
-      "days_since_last_seen": 159,
+      "days_since_last_seen": 160,
       "last_seen_at": "2026-07-24T22:55:16.000Z",
       "observations_count": 1
     },
@@ -2428,7 +2428,7 @@
       "estimated_package_price": 7.99,
       "min_historical_price": 7.99,
       "max_historical_price": 7.99,
-      "days_since_last_seen": 156,
+      "days_since_last_seen": 157,
       "last_seen_at": "2026-07-27T23:44:57.000Z",
       "observations_count": 1
     },
@@ -2496,7 +2496,7 @@
       "estimated_package_price": 7.99,
       "min_historical_price": 3.49,
       "max_historical_price": 8.49,
-      "days_since_last_seen": 9,
+      "days_since_last_seen": 10,
       "last_seen_at": "2026-12-21T23:16:47.000Z",
       "observations_count": 4
     },
@@ -2530,7 +2530,7 @@
       "estimated_package_price": 49.9,
       "min_historical_price": 49.9,
       "max_historical_price": 49.9,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -2581,7 +2581,7 @@
       "estimated_package_price": 6.19,
       "min_historical_price": 6.19,
       "max_historical_price": 6.19,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 3
     },
@@ -2615,7 +2615,7 @@
       "estimated_package_price": 5.28,
       "min_historical_price": 2.19,
       "max_historical_price": 6.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 6
     },
@@ -2700,7 +2700,7 @@
       "estimated_package_price": 2.69,
       "min_historical_price": 2.29,
       "max_historical_price": 13.99,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 4
     },
@@ -2751,7 +2751,7 @@
       "estimated_package_price": 59.99,
       "min_historical_price": 59.99,
       "max_historical_price": 59.99,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -2819,7 +2819,7 @@
       "estimated_package_price": 16.99,
       "min_historical_price": 16.99,
       "max_historical_price": 16.99,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -2887,7 +2887,7 @@
       "estimated_package_price": 15.89,
       "min_historical_price": 15.89,
       "max_historical_price": 15.89,
-      "days_since_last_seen": 37,
+      "days_since_last_seen": 38,
       "last_seen_at": "2026-11-23T22:39:13.000Z",
       "observations_count": 1
     },
@@ -2921,7 +2921,7 @@
       "estimated_package_price": 14.99,
       "min_historical_price": 14.99,
       "max_historical_price": 14.99,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -2938,7 +2938,7 @@
       "estimated_package_price": 36.76,
       "min_historical_price": 5.99,
       "max_historical_price": 49.95,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 3
     },
@@ -2955,7 +2955,7 @@
       "estimated_package_price": 9.99,
       "min_historical_price": 9.99,
       "max_historical_price": 9.99,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -2972,7 +2972,7 @@
       "estimated_package_price": 2.69,
       "min_historical_price": 2.69,
       "max_historical_price": 2.69,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -2989,7 +2989,7 @@
       "estimated_package_price": 5.99,
       "min_historical_price": 5.99,
       "max_historical_price": 5.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -3227,7 +3227,7 @@
       "estimated_package_price": 7.99,
       "min_historical_price": 7.99,
       "max_historical_price": 7.99,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -3295,7 +3295,7 @@
       "estimated_package_price": 8.49,
       "min_historical_price": 7.49,
       "max_historical_price": 16.99,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -3329,7 +3329,7 @@
       "estimated_package_price": 5.99,
       "min_historical_price": 5.99,
       "max_historical_price": 5.99,
-      "days_since_last_seen": 37,
+      "days_since_last_seen": 38,
       "last_seen_at": "2026-11-23T22:39:13.000Z",
       "observations_count": 2
     },
@@ -3380,7 +3380,7 @@
       "estimated_package_price": 4.99,
       "min_historical_price": 4.99,
       "max_historical_price": 4.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -3397,7 +3397,7 @@
       "estimated_package_price": 5.29,
       "min_historical_price": 5.29,
       "max_historical_price": 5.29,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -3414,7 +3414,7 @@
       "estimated_package_price": 9.59,
       "min_historical_price": 9.59,
       "max_historical_price": 9.59,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 2
     },
@@ -3448,7 +3448,7 @@
       "estimated_package_price": 11.99,
       "min_historical_price": 4.55,
       "max_historical_price": 11.99,
-      "days_since_last_seen": 37,
+      "days_since_last_seen": 38,
       "last_seen_at": "2026-11-23T22:39:13.000Z",
       "observations_count": 1
     },
@@ -3465,7 +3465,7 @@
       "estimated_package_price": 12.89,
       "min_historical_price": 12.89,
       "max_historical_price": 12.89,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -3482,7 +3482,7 @@
       "estimated_package_price": 5.19,
       "min_historical_price": 5.19,
       "max_historical_price": 5.19,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -3550,7 +3550,7 @@
       "estimated_package_price": 1.45,
       "min_historical_price": 1.45,
       "max_historical_price": 1.45,
-      "days_since_last_seen": 37,
+      "days_since_last_seen": 38,
       "last_seen_at": "2026-11-23T22:39:13.000Z",
       "observations_count": 2
     },
@@ -3567,7 +3567,7 @@
       "estimated_package_price": 3.39,
       "min_historical_price": 3.39,
       "max_historical_price": 3.39,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -3618,7 +3618,7 @@
       "estimated_package_price": 37.98,
       "min_historical_price": 37.98,
       "max_historical_price": 37.98,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -3635,7 +3635,7 @@
       "estimated_package_price": 35.9,
       "min_historical_price": 35.9,
       "max_historical_price": 35.9,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 2
     },
@@ -3720,7 +3720,7 @@
       "estimated_package_price": 9.8,
       "min_historical_price": 9.8,
       "max_historical_price": 9.8,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -3754,7 +3754,7 @@
       "estimated_package_price": 4.29,
       "min_historical_price": 4.29,
       "max_historical_price": 4.29,
-      "days_since_last_seen": 37,
+      "days_since_last_seen": 38,
       "last_seen_at": "2026-11-23T22:39:13.000Z",
       "observations_count": 1
     },
@@ -3788,7 +3788,7 @@
       "estimated_package_price": 3.99,
       "min_historical_price": 3.99,
       "max_historical_price": 3.99,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -3805,7 +3805,7 @@
       "estimated_package_price": 17.99,
       "min_historical_price": 17.99,
       "max_historical_price": 17.99,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -3839,7 +3839,7 @@
       "estimated_package_price": 14,
       "min_historical_price": 14,
       "max_historical_price": 14,
-      "days_since_last_seen": 194,
+      "days_since_last_seen": 195,
       "last_seen_at": "2026-06-20T00:06:24.000Z",
       "observations_count": 1
     },
@@ -3856,7 +3856,7 @@
       "estimated_package_price": 5.99,
       "min_historical_price": 5.99,
       "max_historical_price": 5.99,
-      "days_since_last_seen": 156,
+      "days_since_last_seen": 157,
       "last_seen_at": "2026-07-27T23:44:57.000Z",
       "observations_count": 1
     },
@@ -3873,7 +3873,7 @@
       "estimated_package_price": 102.93,
       "min_historical_price": 102.93,
       "max_historical_price": 102.93,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -3941,7 +3941,7 @@
       "estimated_package_price": 19.89,
       "min_historical_price": 19.89,
       "max_historical_price": 19.89,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -4043,7 +4043,7 @@
       "estimated_package_price": 8.99,
       "min_historical_price": 8.99,
       "max_historical_price": 8.99,
-      "days_since_last_seen": 37,
+      "days_since_last_seen": 38,
       "last_seen_at": "2026-11-23T22:39:13.000Z",
       "observations_count": 1
     },
@@ -4145,7 +4145,7 @@
       "estimated_package_price": 2.19,
       "min_historical_price": 2.19,
       "max_historical_price": 2.19,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -4298,7 +4298,7 @@
       "estimated_package_price": 8.49,
       "min_historical_price": 8.49,
       "max_historical_price": 8.49,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 3
     },
@@ -4383,7 +4383,7 @@
       "estimated_package_price": 16.99,
       "min_historical_price": 16.99,
       "max_historical_price": 16.99,
-      "days_since_last_seen": 37,
+      "days_since_last_seen": 38,
       "last_seen_at": "2026-11-23T22:39:13.000Z",
       "observations_count": 1
     },
@@ -4468,7 +4468,7 @@
       "estimated_package_price": 13.99,
       "min_historical_price": 13.99,
       "max_historical_price": 13.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -4485,7 +4485,7 @@
       "estimated_package_price": 26.99,
       "min_historical_price": 26.99,
       "max_historical_price": 26.99,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -4519,7 +4519,7 @@
       "estimated_package_price": 3.69,
       "min_historical_price": 3.69,
       "max_historical_price": 3.69,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -4553,7 +4553,7 @@
       "estimated_package_price": 4.99,
       "min_historical_price": 4.99,
       "max_historical_price": 4.99,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 2
     },
@@ -4587,7 +4587,7 @@
       "estimated_package_price": 6.39,
       "min_historical_price": 5.39,
       "max_historical_price": 6.39,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -4672,7 +4672,7 @@
       "estimated_package_price": 5.99,
       "min_historical_price": 5.99,
       "max_historical_price": 5.99,
-      "days_since_last_seen": 9,
+      "days_since_last_seen": 10,
       "last_seen_at": "2026-12-21T23:16:47.000Z",
       "observations_count": 1
     },
@@ -4723,7 +4723,7 @@
       "estimated_package_price": 3.64,
       "min_historical_price": 3.49,
       "max_historical_price": 3.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 3
     },
@@ -4740,7 +4740,7 @@
       "estimated_package_price": 1951.54,
       "min_historical_price": 6.49,
       "max_historical_price": 6490,
-      "days_since_last_seen": 156,
+      "days_since_last_seen": 157,
       "last_seen_at": "2026-07-27T23:44:57.000Z",
       "observations_count": 3
     },
@@ -4825,7 +4825,7 @@
       "estimated_package_price": 2.59,
       "min_historical_price": 2.59,
       "max_historical_price": 2.59,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -4859,7 +4859,7 @@
       "estimated_package_price": 14.99,
       "min_historical_price": 14.99,
       "max_historical_price": 14.99,
-      "days_since_last_seen": 9,
+      "days_since_last_seen": 10,
       "last_seen_at": "2026-12-21T23:16:47.000Z",
       "observations_count": 1
     },
@@ -4927,7 +4927,7 @@
       "estimated_package_price": 16.89,
       "min_historical_price": 16.89,
       "max_historical_price": 16.89,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -4961,7 +4961,7 @@
       "estimated_package_price": 24.83,
       "min_historical_price": 24.83,
       "max_historical_price": 24.83,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -4978,7 +4978,7 @@
       "estimated_package_price": 16.99,
       "min_historical_price": 16.99,
       "max_historical_price": 16.99,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 2
     },
@@ -5114,7 +5114,7 @@
       "estimated_package_price": 15.93,
       "min_historical_price": 15.93,
       "max_historical_price": 15.93,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -5131,7 +5131,7 @@
       "estimated_package_price": 27.99,
       "min_historical_price": 27.99,
       "max_historical_price": 27.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -5148,7 +5148,7 @@
       "estimated_package_price": 3.29,
       "min_historical_price": 3.29,
       "max_historical_price": 5.69,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -5199,7 +5199,7 @@
       "estimated_package_price": 3.29,
       "min_historical_price": 3.29,
       "max_historical_price": 3.29,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 2
     },
@@ -5335,7 +5335,7 @@
       "estimated_package_price": 8.99,
       "min_historical_price": 8.99,
       "max_historical_price": 8.99,
-      "days_since_last_seen": 37,
+      "days_since_last_seen": 38,
       "last_seen_at": "2026-11-23T22:39:13.000Z",
       "observations_count": 1
     },
@@ -5369,7 +5369,7 @@
       "estimated_package_price": 4.99,
       "min_historical_price": 4.99,
       "max_historical_price": 4.99,
-      "days_since_last_seen": 194,
+      "days_since_last_seen": 195,
       "last_seen_at": "2026-06-20T00:06:24.000Z",
       "observations_count": 1
     },
@@ -5386,7 +5386,7 @@
       "estimated_package_price": 3.99,
       "min_historical_price": 3.99,
       "max_historical_price": 3.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -5471,7 +5471,7 @@
       "estimated_package_price": 10.99,
       "min_historical_price": 10.99,
       "max_historical_price": 10.99,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 2
     },
@@ -5522,7 +5522,7 @@
       "estimated_package_price": 5.99,
       "min_historical_price": 5.99,
       "max_historical_price": 5.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -5590,7 +5590,7 @@
       "estimated_package_price": 12.99,
       "min_historical_price": 12.99,
       "max_historical_price": 12.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -5641,7 +5641,7 @@
       "estimated_package_price": 19.57,
       "min_historical_price": 19.57,
       "max_historical_price": 19.57,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -5692,7 +5692,7 @@
       "estimated_package_price": 15.9,
       "min_historical_price": 15.9,
       "max_historical_price": 15.9,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -5726,7 +5726,7 @@
       "estimated_package_price": 1.49,
       "min_historical_price": 1.49,
       "max_historical_price": 1.49,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 4
     },
@@ -5743,7 +5743,7 @@
       "estimated_package_price": 5.99,
       "min_historical_price": 5.99,
       "max_historical_price": 5.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -5777,7 +5777,7 @@
       "estimated_package_price": 7.99,
       "min_historical_price": 4.49,
       "max_historical_price": 7.99,
-      "days_since_last_seen": 37,
+      "days_since_last_seen": 38,
       "last_seen_at": "2026-11-23T22:39:13.000Z",
       "observations_count": 1
     },
@@ -5862,7 +5862,7 @@
       "estimated_package_price": 2.99,
       "min_historical_price": 2.99,
       "max_historical_price": 2.99,
-      "days_since_last_seen": 156,
+      "days_since_last_seen": 157,
       "last_seen_at": "2026-07-27T23:44:57.000Z",
       "observations_count": 1
     },
@@ -5930,7 +5930,7 @@
       "estimated_package_price": 22.88,
       "min_historical_price": 22.88,
       "max_historical_price": 22.88,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -5947,7 +5947,7 @@
       "estimated_package_price": 2.59,
       "min_historical_price": 1.99,
       "max_historical_price": 7.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 4
     },
@@ -5998,7 +5998,7 @@
       "estimated_package_price": 8.99,
       "min_historical_price": 8.99,
       "max_historical_price": 8.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -6049,7 +6049,7 @@
       "estimated_package_price": 4.49,
       "min_historical_price": 4.49,
       "max_historical_price": 4.49,
-      "days_since_last_seen": 194,
+      "days_since_last_seen": 195,
       "last_seen_at": "2026-06-20T00:06:24.000Z",
       "observations_count": 1
     },
@@ -6168,7 +6168,7 @@
       "estimated_package_price": 7.39,
       "min_historical_price": 7.39,
       "max_historical_price": 9.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -6287,7 +6287,7 @@
       "estimated_package_price": 19.99,
       "min_historical_price": 19.99,
       "max_historical_price": 19.99,
-      "days_since_last_seen": 37,
+      "days_since_last_seen": 38,
       "last_seen_at": "2026-11-23T22:39:13.000Z",
       "observations_count": 1
     },
@@ -6304,7 +6304,7 @@
       "estimated_package_price": 10.99,
       "min_historical_price": 10.99,
       "max_historical_price": 10.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -6389,7 +6389,7 @@
       "estimated_package_price": 1.99,
       "min_historical_price": 1.99,
       "max_historical_price": 1.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -6457,7 +6457,7 @@
       "estimated_package_price": 12.99,
       "min_historical_price": 12.99,
       "max_historical_price": 12.99,
-      "days_since_last_seen": 156,
+      "days_since_last_seen": 157,
       "last_seen_at": "2026-07-27T23:44:57.000Z",
       "observations_count": 1
     },
@@ -6491,7 +6491,7 @@
       "estimated_package_price": 12.99,
       "min_historical_price": 12.99,
       "max_historical_price": 12.99,
-      "days_since_last_seen": 37,
+      "days_since_last_seen": 38,
       "last_seen_at": "2026-11-23T22:39:13.000Z",
       "observations_count": 1
     },
@@ -6525,7 +6525,7 @@
       "estimated_package_price": 10.99,
       "min_historical_price": 10.99,
       "max_historical_price": 10.99,
-      "days_since_last_seen": 8,
+      "days_since_last_seen": 9,
       "last_seen_at": "2026-12-22T22:50:39.000Z",
       "observations_count": 1
     },
@@ -6559,7 +6559,7 @@
       "estimated_package_price": 10.99,
       "min_historical_price": 10.99,
       "max_historical_price": 10.99,
-      "days_since_last_seen": 194,
+      "days_since_last_seen": 195,
       "last_seen_at": "2026-06-20T00:06:24.000Z",
       "observations_count": 1
     },
@@ -6576,7 +6576,7 @@
       "estimated_package_price": 10.99,
       "min_historical_price": 10.99,
       "max_historical_price": 10.99,
-      "days_since_last_seen": 156,
+      "days_since_last_seen": 157,
       "last_seen_at": "2026-07-27T23:44:57.000Z",
       "observations_count": 1
     },
@@ -6593,7 +6593,7 @@
       "estimated_package_price": 6.99,
       "min_historical_price": 6.99,
       "max_historical_price": 6.99,
-      "days_since_last_seen": 194,
+      "days_since_last_seen": 195,
       "last_seen_at": "2026-06-20T00:06:24.000Z",
       "observations_count": 1
     },
@@ -6627,7 +6627,7 @@
       "estimated_package_price": 6.99,
       "min_historical_price": 6.99,
       "max_historical_price": 6.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -6644,7 +6644,7 @@
       "estimated_package_price": 11.55,
       "min_historical_price": 11.55,
       "max_historical_price": 11.55,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 2
     },
@@ -6729,7 +6729,7 @@
       "estimated_package_price": 10.58,
       "min_historical_price": 10.58,
       "max_historical_price": 10.58,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -6780,7 +6780,7 @@
       "estimated_package_price": 12.89,
       "min_historical_price": 11.99,
       "max_historical_price": 12.89,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 2
     },
@@ -6797,7 +6797,7 @@
       "estimated_package_price": 7.99,
       "min_historical_price": 7.99,
       "max_historical_price": 7.99,
-      "days_since_last_seen": 37,
+      "days_since_last_seen": 38,
       "last_seen_at": "2026-11-23T22:39:13.000Z",
       "observations_count": 3
     },
@@ -6848,7 +6848,7 @@
       "estimated_package_price": 6.99,
       "min_historical_price": 6.99,
       "max_historical_price": 6.99,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -6933,7 +6933,7 @@
       "estimated_package_price": 24.99,
       "min_historical_price": 24.99,
       "max_historical_price": 24.99,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -7001,7 +7001,7 @@
       "estimated_package_price": 179.9,
       "min_historical_price": 179.9,
       "max_historical_price": 179.9,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -7018,7 +7018,7 @@
       "estimated_package_price": 97474.23,
       "min_historical_price": 97474.23,
       "max_historical_price": 97474.23,
-      "days_since_last_seen": 37,
+      "days_since_last_seen": 38,
       "last_seen_at": "2026-11-23T22:39:13.000Z",
       "observations_count": 1
     },
@@ -7222,7 +7222,7 @@
       "estimated_package_price": 22.99,
       "min_historical_price": 22.99,
       "max_historical_price": 22.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -7341,7 +7341,7 @@
       "estimated_package_price": 25.89,
       "min_historical_price": 25.89,
       "max_historical_price": 25.91,
-      "days_since_last_seen": 37,
+      "days_since_last_seen": 38,
       "last_seen_at": "2026-11-23T22:39:13.000Z",
       "observations_count": 2
     },
@@ -7409,7 +7409,7 @@
       "estimated_package_price": 27.91,
       "min_historical_price": 27.91,
       "max_historical_price": 27.91,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -7494,7 +7494,7 @@
       "estimated_package_price": 54.9,
       "min_historical_price": 54.9,
       "max_historical_price": 54.9,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -7562,7 +7562,7 @@
       "estimated_package_price": 16.27,
       "min_historical_price": 16.27,
       "max_historical_price": 16.27,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -7630,7 +7630,7 @@
       "estimated_package_price": 59.9,
       "min_historical_price": 59.9,
       "max_historical_price": 59.9,
-      "days_since_last_seen": 37,
+      "days_since_last_seen": 38,
       "last_seen_at": "2026-11-23T22:39:13.000Z",
       "observations_count": 2
     },
@@ -7766,7 +7766,7 @@
       "estimated_package_price": 0.99,
       "min_historical_price": 0.99,
       "max_historical_price": 0.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 2
     },
@@ -7851,7 +7851,7 @@
       "estimated_package_price": 12.89,
       "min_historical_price": 0.99,
       "max_historical_price": 12.89,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -7868,7 +7868,7 @@
       "estimated_package_price": 0.99,
       "min_historical_price": 0.99,
       "max_historical_price": 19.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -8089,7 +8089,7 @@
       "estimated_package_price": 4.69,
       "min_historical_price": 4.69,
       "max_historical_price": 4.69,
-      "days_since_last_seen": 37,
+      "days_since_last_seen": 38,
       "last_seen_at": "2026-11-23T22:39:13.000Z",
       "observations_count": 1
     },
@@ -8191,7 +8191,7 @@
       "estimated_package_price": 6.99,
       "min_historical_price": 6.99,
       "max_historical_price": 6.99,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 3
     },
@@ -8225,7 +8225,7 @@
       "estimated_package_price": 8.21,
       "min_historical_price": 2.19,
       "max_historical_price": 10.79,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 3
     },
@@ -8276,7 +8276,7 @@
       "estimated_package_price": 0.99,
       "min_historical_price": 0.99,
       "max_historical_price": 0.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -8310,7 +8310,7 @@
       "estimated_package_price": 3.69,
       "min_historical_price": 3.69,
       "max_historical_price": 3.69,
-      "days_since_last_seen": 8,
+      "days_since_last_seen": 9,
       "last_seen_at": "2026-12-22T22:50:39.000Z",
       "observations_count": 1
     },
@@ -8361,7 +8361,7 @@
       "estimated_package_price": 6.99,
       "min_historical_price": 6.99,
       "max_historical_price": 6.99,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -8395,7 +8395,7 @@
       "estimated_package_price": 2.09,
       "min_historical_price": 2.09,
       "max_historical_price": 2.09,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -8548,7 +8548,7 @@
       "estimated_package_price": 4.99,
       "min_historical_price": 4.99,
       "max_historical_price": 4.99,
-      "days_since_last_seen": 194,
+      "days_since_last_seen": 195,
       "last_seen_at": "2026-06-20T00:06:24.000Z",
       "observations_count": 1
     },
@@ -8616,7 +8616,7 @@
       "estimated_package_price": 6.99,
       "min_historical_price": 6.99,
       "max_historical_price": 6.99,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -8684,7 +8684,7 @@
       "estimated_package_price": 3.78,
       "min_historical_price": 2.59,
       "max_historical_price": 4.29,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 2
     },
@@ -8769,7 +8769,7 @@
       "estimated_package_price": 15.99,
       "min_historical_price": 15.99,
       "max_historical_price": 15.99,
-      "days_since_last_seen": 4,
+      "days_since_last_seen": 5,
       "last_seen_at": "2026-12-26T22:28:00.000Z",
       "observations_count": 1
     },
@@ -8973,7 +8973,7 @@
       "estimated_package_price": 7.99,
       "min_historical_price": 7.99,
       "max_historical_price": 7.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -9024,7 +9024,7 @@
       "estimated_package_price": 5.49,
       "min_historical_price": 5.49,
       "max_historical_price": 5.49,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -9041,7 +9041,7 @@
       "estimated_package_price": 6.49,
       "min_historical_price": 6.49,
       "max_historical_price": 6.49,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -9075,7 +9075,7 @@
       "estimated_package_price": 2.59,
       "min_historical_price": 2.59,
       "max_historical_price": 2.59,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -9092,7 +9092,7 @@
       "estimated_package_price": 12.89,
       "min_historical_price": 12.89,
       "max_historical_price": 12.89,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -9126,7 +9126,7 @@
       "estimated_package_price": 0.99,
       "min_historical_price": 0.99,
       "max_historical_price": 0.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -9194,7 +9194,7 @@
       "estimated_package_price": 19.98,
       "min_historical_price": 18,
       "max_historical_price": 21.98,
-      "days_since_last_seen": 37,
+      "days_since_last_seen": 38,
       "last_seen_at": "2026-11-23T22:39:13.000Z",
       "observations_count": 1
     },
@@ -9211,7 +9211,7 @@
       "estimated_package_price": 20.7,
       "min_historical_price": 18,
       "max_historical_price": 21.98,
-      "days_since_last_seen": 8,
+      "days_since_last_seen": 9,
       "last_seen_at": "2026-12-22T22:50:39.000Z",
       "observations_count": 3
     },
@@ -9296,7 +9296,7 @@
       "estimated_package_price": 20.99,
       "min_historical_price": 20.99,
       "max_historical_price": 20.99,
-      "days_since_last_seen": 4,
+      "days_since_last_seen": 5,
       "last_seen_at": "2026-12-26T22:28:00.000Z",
       "observations_count": 1
     },
@@ -9364,7 +9364,7 @@
       "estimated_package_price": 13.99,
       "min_historical_price": 13.99,
       "max_historical_price": 13.99,
-      "days_since_last_seen": 238,
+      "days_since_last_seen": 239,
       "last_seen_at": "2026-05-07T01:52:00.000Z",
       "observations_count": 1
     },
@@ -9415,7 +9415,7 @@
       "estimated_package_price": 16.98,
       "min_historical_price": 7.99,
       "max_historical_price": 16.99,
-      "days_since_last_seen": 37,
+      "days_since_last_seen": 38,
       "last_seen_at": "2026-11-23T22:39:13.000Z",
       "observations_count": 1
     },
@@ -9449,7 +9449,7 @@
       "estimated_package_price": 45.9,
       "min_historical_price": 45.9,
       "max_historical_price": 45.9,
-      "days_since_last_seen": 120,
+      "days_since_last_seen": 121,
       "last_seen_at": "2026-09-02T00:52:55.000Z",
       "observations_count": 1
     },
@@ -9513,7 +9513,7 @@
       "products_tracked": 10,
       "competitiveness_index": 102.9,
       "basket_category_cost": 84.68,
-      "min_days_since_seen": 37,
+      "min_days_since_seen": 38,
       "max_days_since_seen": 168,
       "freshness_tier": "> 30 dias"
     },
@@ -9524,8 +9524,8 @@
       "products_tracked": 3,
       "competitiveness_index": 100,
       "basket_category_cost": 97531.12,
-      "min_days_since_seen": 37,
-      "max_days_since_seen": 120,
+      "min_days_since_seen": 38,
+      "max_days_since_seen": 121,
       "freshness_tier": "> 30 dias"
     },
     {
@@ -9547,7 +9547,7 @@
       "competitiveness_index": 98.1,
       "basket_category_cost": 180.42,
       "min_days_since_seen": 5,
-      "max_days_since_seen": 120,
+      "max_days_since_seen": 121,
       "freshness_tier": "> 30 dias"
     },
     {
@@ -9568,7 +9568,7 @@
       "products_tracked": 6,
       "competitiveness_index": 100,
       "basket_category_cost": 74.38,
-      "min_days_since_seen": 4,
+      "min_days_since_seen": 5,
       "max_days_since_seen": 17,
       "freshness_tier": "< 15 dias"
     },
@@ -9601,7 +9601,7 @@
       "products_tracked": 23,
       "competitiveness_index": 98.6,
       "basket_category_cost": 289.42,
-      "min_days_since_seen": 4,
+      "min_days_since_seen": 5,
       "max_days_since_seen": 17,
       "freshness_tier": "15-30 dias"
     },
@@ -9612,8 +9612,8 @@
       "products_tracked": 2,
       "competitiveness_index": 100,
       "basket_category_cost": 17.79,
-      "min_days_since_seen": 238,
-      "max_days_since_seen": 238,
+      "min_days_since_seen": 239,
+      "max_days_since_seen": 239,
       "freshness_tier": "> 30 dias"
     },
     {
@@ -9623,8 +9623,8 @@
       "products_tracked": 1,
       "competitiveness_index": 100,
       "basket_category_cost": 6.58,
-      "min_days_since_seen": 238,
-      "max_days_since_seen": 238,
+      "min_days_since_seen": 239,
+      "max_days_since_seen": 239,
       "freshness_tier": "> 30 dias"
     },
     {
@@ -9634,8 +9634,8 @@
       "products_tracked": 3,
       "competitiveness_index": 100.5,
       "basket_category_cost": 12.62,
-      "min_days_since_seen": 238,
-      "max_days_since_seen": 238,
+      "min_days_since_seen": 239,
+      "max_days_since_seen": 239,
       "freshness_tier": "> 30 dias"
     },
     {
@@ -9645,8 +9645,8 @@
       "products_tracked": 47,
       "competitiveness_index": 101.5,
       "basket_category_cost": 592.02,
-      "min_days_since_seen": 238,
-      "max_days_since_seen": 238,
+      "min_days_since_seen": 239,
+      "max_days_since_seen": 239,
       "freshness_tier": "> 30 dias"
     },
     {
@@ -9821,7 +9821,7 @@
       "products_tracked": 17,
       "competitiveness_index": 100,
       "basket_category_cost": 2097.91,
-      "min_days_since_seen": 9,
+      "min_days_since_seen": 10,
       "max_days_since_seen": 400,
       "freshness_tier": "> 30 dias"
     },
@@ -23398,16 +23398,6 @@
         ],
         "timeline": [
           {
-            "periodLabel": "Jul/26",
-            "sortKey": "2026-07",
-            "mercadoSouzaCash": 79.33,
-            "neSupermercadoCash": 79.22,
-            "mercadoSouzaProportional": 22.77,
-            "neSupermercadoProportional": 22.68,
-            "mercadoSouzaRealItems": 2,
-            "neSupermercadoRealItems": 0
-          },
-          {
             "periodLabel": "Ago/26",
             "sortKey": "2026-08",
             "mercadoSouzaCash": 79.33,
@@ -23450,6 +23440,16 @@
           {
             "periodLabel": "Dez/26",
             "sortKey": "2026-12",
+            "mercadoSouzaCash": 82.83,
+            "neSupermercadoCash": 79.22,
+            "mercadoSouzaProportional": 22.8,
+            "neSupermercadoProportional": 22.68,
+            "mercadoSouzaRealItems": 2,
+            "neSupermercadoRealItems": 0
+          },
+          {
+            "periodLabel": "Jan/27",
+            "sortKey": "2027-01",
             "mercadoSouzaCash": 82.83,
             "neSupermercadoCash": 79.22,
             "mercadoSouzaProportional": 22.8,
@@ -28406,76 +28406,6 @@
         ],
         "timeline": [
           {
-            "periodLabel": "Jul/26",
-            "sortKey": "2026-07",
-            "byStoreCash": {
-              "CLUBE SEMAR": 79.22,
-              "COMERCIAL": 79.22,
-              "COMERCIAL MATRIZ": 79.22,
-              "Comercial Melhor": 79.22,
-              "COMERCIAL NUTRI T LTDA": 79.22,
-              "COMERCIAL WATT LTDA": 79.22,
-              "COMERCIAL WHITTIT LTDA": 79.22,
-              "Desconhecido/Não visível na imagem": 79.22,
-              "Friboi": 79.22,
-              "LJ-36 (Rede Desconhecida)": 79.22,
-              "MANDARIN": 79.22,
-              "MERCADO": 79.22,
-              "MERCED": 79.22,
-              "NE Supermercado": 79.22,
-              "PEDIDO": 79.22,
-              "Semar": 79.22,
-              "Semar Supermercados": 79.22,
-              "SHIBATA SUPERMERCADOS": 79.22,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 79.22,
-              "Mercado Souza": 79.33
-            },
-            "byStoreProportional": {
-              "CLUBE SEMAR": 22.68,
-              "COMERCIAL": 22.68,
-              "COMERCIAL MATRIZ": 22.68,
-              "Comercial Melhor": 22.68,
-              "COMERCIAL NUTRI T LTDA": 22.68,
-              "COMERCIAL WATT LTDA": 22.68,
-              "COMERCIAL WHITTIT LTDA": 22.68,
-              "Desconhecido/Não visível na imagem": 22.68,
-              "Friboi": 22.68,
-              "LJ-36 (Rede Desconhecida)": 22.68,
-              "MANDARIN": 22.68,
-              "MERCADO": 22.68,
-              "MERCED": 22.68,
-              "NE Supermercado": 22.68,
-              "PEDIDO": 22.68,
-              "Semar": 22.68,
-              "Semar Supermercados": 22.68,
-              "SHIBATA SUPERMERCADOS": 22.68,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 22.68,
-              "Mercado Souza": 22.77
-            },
-            "byStoreRealItems": {
-              "CLUBE SEMAR": 0,
-              "COMERCIAL": 0,
-              "COMERCIAL MATRIZ": 0,
-              "Comercial Melhor": 0,
-              "COMERCIAL NUTRI T LTDA": 0,
-              "COMERCIAL WATT LTDA": 0,
-              "COMERCIAL WHITTIT LTDA": 0,
-              "Desconhecido/Não visível na imagem": 0,
-              "Friboi": 0,
-              "LJ-36 (Rede Desconhecida)": 0,
-              "MANDARIN": 0,
-              "MERCADO": 0,
-              "MERCED": 0,
-              "NE Supermercado": 0,
-              "PEDIDO": 0,
-              "Semar": 0,
-              "Semar Supermercados": 0,
-              "SHIBATA SUPERMERCADOS": 1,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 0,
-              "Mercado Souza": 2
-            }
-          },
-          {
             "periodLabel": "Ago/26",
             "sortKey": "2026-08",
             "byStoreCash": {
@@ -28758,6 +28688,76 @@
           {
             "periodLabel": "Dez/26",
             "sortKey": "2026-12",
+            "byStoreCash": {
+              "CLUBE SEMAR": 79.22,
+              "COMERCIAL": 79.22,
+              "COMERCIAL MATRIZ": 79.22,
+              "Comercial Melhor": 79.22,
+              "COMERCIAL NUTRI T LTDA": 79.22,
+              "COMERCIAL WATT LTDA": 79.22,
+              "COMERCIAL WHITTIT LTDA": 79.22,
+              "Desconhecido/Não visível na imagem": 79.22,
+              "Friboi": 79.22,
+              "LJ-36 (Rede Desconhecida)": 79.22,
+              "MANDARIN": 79.22,
+              "MERCADO": 79.22,
+              "MERCED": 79.22,
+              "NE Supermercado": 79.22,
+              "PEDIDO": 79.22,
+              "Semar": 79.22,
+              "Semar Supermercados": 79.22,
+              "SHIBATA SUPERMERCADOS": 79.22,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 79.22,
+              "Mercado Souza": 82.83
+            },
+            "byStoreProportional": {
+              "CLUBE SEMAR": 22.68,
+              "COMERCIAL": 22.68,
+              "COMERCIAL MATRIZ": 22.68,
+              "Comercial Melhor": 22.68,
+              "COMERCIAL NUTRI T LTDA": 22.68,
+              "COMERCIAL WATT LTDA": 22.68,
+              "COMERCIAL WHITTIT LTDA": 22.68,
+              "Desconhecido/Não visível na imagem": 22.68,
+              "Friboi": 22.68,
+              "LJ-36 (Rede Desconhecida)": 22.68,
+              "MANDARIN": 22.68,
+              "MERCADO": 22.68,
+              "MERCED": 22.68,
+              "NE Supermercado": 22.68,
+              "PEDIDO": 22.68,
+              "Semar": 22.68,
+              "Semar Supermercados": 22.68,
+              "SHIBATA SUPERMERCADOS": 22.68,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 22.68,
+              "Mercado Souza": 22.8
+            },
+            "byStoreRealItems": {
+              "CLUBE SEMAR": 0,
+              "COMERCIAL": 0,
+              "COMERCIAL MATRIZ": 0,
+              "Comercial Melhor": 0,
+              "COMERCIAL NUTRI T LTDA": 0,
+              "COMERCIAL WATT LTDA": 0,
+              "COMERCIAL WHITTIT LTDA": 0,
+              "Desconhecido/Não visível na imagem": 0,
+              "Friboi": 0,
+              "LJ-36 (Rede Desconhecida)": 0,
+              "MANDARIN": 0,
+              "MERCADO": 0,
+              "MERCED": 0,
+              "NE Supermercado": 0,
+              "PEDIDO": 0,
+              "Semar": 0,
+              "Semar Supermercados": 0,
+              "SHIBATA SUPERMERCADOS": 1,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 0,
+              "Mercado Souza": 2
+            }
+          },
+          {
+            "periodLabel": "Jan/27",
+            "sortKey": "2027-01",
             "byStoreCash": {
               "CLUBE SEMAR": 79.22,
               "COMERCIAL": 79.22,
@@ -71103,16 +71103,6 @@
         ],
         "timeline": [
           {
-            "periodLabel": "Jul/26",
-            "sortKey": "2026-07",
-            "mercadoSouzaCash": 207.22,
-            "neSupermercadoCash": 222.73,
-            "mercadoSouzaProportional": 180.62,
-            "neSupermercadoProportional": 195.37,
-            "mercadoSouzaRealItems": 1,
-            "neSupermercadoRealItems": 0
-          },
-          {
             "periodLabel": "Ago/26",
             "sortKey": "2026-08",
             "mercadoSouzaCash": 207.22,
@@ -71155,6 +71145,16 @@
           {
             "periodLabel": "Dez/26",
             "sortKey": "2026-12",
+            "mercadoSouzaCash": 232.72,
+            "neSupermercadoCash": 222.73,
+            "mercadoSouzaProportional": 202.07,
+            "neSupermercadoProportional": 195.37,
+            "mercadoSouzaRealItems": 2,
+            "neSupermercadoRealItems": 0
+          },
+          {
+            "periodLabel": "Jan/27",
+            "sortKey": "2027-01",
             "mercadoSouzaCash": 232.72,
             "neSupermercadoCash": 222.73,
             "mercadoSouzaProportional": 202.07,
@@ -76112,76 +76112,6 @@
         ],
         "timeline": [
           {
-            "periodLabel": "Jul/26",
-            "sortKey": "2026-07",
-            "byStoreCash": {
-              "CLUBE SEMAR": 222.73,
-              "COMERCIAL": 222.73,
-              "COMERCIAL MATRIZ": 222.73,
-              "Comercial Melhor": 222.73,
-              "COMERCIAL NUTRI T LTDA": 222.73,
-              "COMERCIAL WATT LTDA": 222.73,
-              "COMERCIAL WHITTIT LTDA": 222.73,
-              "Desconhecido/Não visível na imagem": 222.73,
-              "Friboi": 222.73,
-              "LJ-36 (Rede Desconhecida)": 222.73,
-              "MANDARIN": 222.73,
-              "MERCADO": 222.73,
-              "MERCED": 222.73,
-              "NE Supermercado": 222.73,
-              "PEDIDO": 222.73,
-              "Semar": 222.73,
-              "Semar Supermercados": 222.73,
-              "SHIBATA SUPERMERCADOS": 222.73,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 222.73,
-              "Mercado Souza": 207.22
-            },
-            "byStoreProportional": {
-              "CLUBE SEMAR": 195.37,
-              "COMERCIAL": 195.37,
-              "COMERCIAL MATRIZ": 195.37,
-              "Comercial Melhor": 195.37,
-              "COMERCIAL NUTRI T LTDA": 195.37,
-              "COMERCIAL WATT LTDA": 195.37,
-              "COMERCIAL WHITTIT LTDA": 195.37,
-              "Desconhecido/Não visível na imagem": 195.37,
-              "Friboi": 195.37,
-              "LJ-36 (Rede Desconhecida)": 195.37,
-              "MANDARIN": 195.37,
-              "MERCADO": 195.37,
-              "MERCED": 195.37,
-              "NE Supermercado": 195.37,
-              "PEDIDO": 195.37,
-              "Semar": 195.37,
-              "Semar Supermercados": 195.37,
-              "SHIBATA SUPERMERCADOS": 195.37,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 195.37,
-              "Mercado Souza": 180.62
-            },
-            "byStoreRealItems": {
-              "CLUBE SEMAR": 0,
-              "COMERCIAL": 0,
-              "COMERCIAL MATRIZ": 0,
-              "Comercial Melhor": 0,
-              "COMERCIAL NUTRI T LTDA": 0,
-              "COMERCIAL WATT LTDA": 0,
-              "COMERCIAL WHITTIT LTDA": 0,
-              "Desconhecido/Não visível na imagem": 0,
-              "Friboi": 0,
-              "LJ-36 (Rede Desconhecida)": 0,
-              "MANDARIN": 0,
-              "MERCADO": 0,
-              "MERCED": 0,
-              "NE Supermercado": 0,
-              "PEDIDO": 0,
-              "Semar": 0,
-              "Semar Supermercados": 0,
-              "SHIBATA SUPERMERCADOS": 2,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 0,
-              "Mercado Souza": 1
-            }
-          },
-          {
             "periodLabel": "Ago/26",
             "sortKey": "2026-08",
             "byStoreCash": {
@@ -76464,6 +76394,76 @@
           {
             "periodLabel": "Dez/26",
             "sortKey": "2026-12",
+            "byStoreCash": {
+              "CLUBE SEMAR": 222.73,
+              "COMERCIAL": 222.73,
+              "COMERCIAL MATRIZ": 222.73,
+              "Comercial Melhor": 222.73,
+              "COMERCIAL NUTRI T LTDA": 222.73,
+              "COMERCIAL WATT LTDA": 222.73,
+              "COMERCIAL WHITTIT LTDA": 222.73,
+              "Desconhecido/Não visível na imagem": 222.73,
+              "Friboi": 222.73,
+              "LJ-36 (Rede Desconhecida)": 222.73,
+              "MANDARIN": 222.73,
+              "MERCADO": 222.73,
+              "MERCED": 222.73,
+              "NE Supermercado": 222.73,
+              "PEDIDO": 222.73,
+              "Semar": 222.73,
+              "Semar Supermercados": 222.73,
+              "SHIBATA SUPERMERCADOS": 222.73,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 222.73,
+              "Mercado Souza": 232.72
+            },
+            "byStoreProportional": {
+              "CLUBE SEMAR": 195.37,
+              "COMERCIAL": 195.37,
+              "COMERCIAL MATRIZ": 195.37,
+              "Comercial Melhor": 195.37,
+              "COMERCIAL NUTRI T LTDA": 195.37,
+              "COMERCIAL WATT LTDA": 195.37,
+              "COMERCIAL WHITTIT LTDA": 195.37,
+              "Desconhecido/Não visível na imagem": 195.37,
+              "Friboi": 195.37,
+              "LJ-36 (Rede Desconhecida)": 195.37,
+              "MANDARIN": 195.37,
+              "MERCADO": 195.37,
+              "MERCED": 195.37,
+              "NE Supermercado": 195.37,
+              "PEDIDO": 195.37,
+              "Semar": 195.37,
+              "Semar Supermercados": 195.37,
+              "SHIBATA SUPERMERCADOS": 195.37,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 195.37,
+              "Mercado Souza": 202.07
+            },
+            "byStoreRealItems": {
+              "CLUBE SEMAR": 0,
+              "COMERCIAL": 0,
+              "COMERCIAL MATRIZ": 0,
+              "Comercial Melhor": 0,
+              "COMERCIAL NUTRI T LTDA": 0,
+              "COMERCIAL WATT LTDA": 0,
+              "COMERCIAL WHITTIT LTDA": 0,
+              "Desconhecido/Não visível na imagem": 0,
+              "Friboi": 0,
+              "LJ-36 (Rede Desconhecida)": 0,
+              "MANDARIN": 0,
+              "MERCADO": 0,
+              "MERCED": 0,
+              "NE Supermercado": 0,
+              "PEDIDO": 0,
+              "Semar": 0,
+              "Semar Supermercados": 0,
+              "SHIBATA SUPERMERCADOS": 2,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 0,
+              "Mercado Souza": 2
+            }
+          },
+          {
+            "periodLabel": "Jan/27",
+            "sortKey": "2027-01",
             "byStoreCash": {
               "CLUBE SEMAR": 222.73,
               "COMERCIAL": 222.73,
@@ -99113,16 +99113,6 @@
         ],
         "timeline": [
           {
-            "periodLabel": "Jul/26",
-            "sortKey": "2026-07",
-            "mercadoSouzaCash": 70.22,
-            "neSupermercadoCash": 70.11,
-            "mercadoSouzaProportional": 29.9,
-            "neSupermercadoProportional": 29.88,
-            "mercadoSouzaRealItems": 2,
-            "neSupermercadoRealItems": 0
-          },
-          {
             "periodLabel": "Ago/26",
             "sortKey": "2026-08",
             "mercadoSouzaCash": 70.22,
@@ -99165,6 +99155,16 @@
           {
             "periodLabel": "Dez/26",
             "sortKey": "2026-12",
+            "mercadoSouzaCash": 73.72,
+            "neSupermercadoCash": 70.11,
+            "mercadoSouzaProportional": 30.23,
+            "neSupermercadoProportional": 29.88,
+            "mercadoSouzaRealItems": 2,
+            "neSupermercadoRealItems": 0
+          },
+          {
+            "periodLabel": "Jan/27",
+            "sortKey": "2027-01",
             "mercadoSouzaCash": 73.72,
             "neSupermercadoCash": 70.11,
             "mercadoSouzaProportional": 30.23,
@@ -102776,76 +102776,6 @@
         ],
         "timeline": [
           {
-            "periodLabel": "Jul/26",
-            "sortKey": "2026-07",
-            "byStoreCash": {
-              "CLUBE SEMAR": 70.11,
-              "COMERCIAL": 70.11,
-              "COMERCIAL MATRIZ": 70.11,
-              "Comercial Melhor": 70.11,
-              "COMERCIAL NUTRI T LTDA": 70.11,
-              "COMERCIAL WATT LTDA": 70.11,
-              "COMERCIAL WHITTIT LTDA": 70.11,
-              "Desconhecido/Não visível na imagem": 70.11,
-              "Friboi": 70.11,
-              "LJ-36 (Rede Desconhecida)": 70.11,
-              "MANDARIN": 70.11,
-              "MERCADO": 70.11,
-              "MERCED": 70.11,
-              "NE Supermercado": 70.11,
-              "PEDIDO": 70.11,
-              "Semar": 70.11,
-              "Semar Supermercados": 70.11,
-              "SHIBATA SUPERMERCADOS": 70.11,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 70.11,
-              "Mercado Souza": 70.22
-            },
-            "byStoreProportional": {
-              "CLUBE SEMAR": 29.88,
-              "COMERCIAL": 29.88,
-              "COMERCIAL MATRIZ": 29.88,
-              "Comercial Melhor": 29.88,
-              "COMERCIAL NUTRI T LTDA": 29.88,
-              "COMERCIAL WATT LTDA": 29.88,
-              "COMERCIAL WHITTIT LTDA": 29.88,
-              "Desconhecido/Não visível na imagem": 29.88,
-              "Friboi": 29.88,
-              "LJ-36 (Rede Desconhecida)": 29.88,
-              "MANDARIN": 29.88,
-              "MERCADO": 29.88,
-              "MERCED": 29.88,
-              "NE Supermercado": 29.88,
-              "PEDIDO": 29.88,
-              "Semar": 29.88,
-              "Semar Supermercados": 29.88,
-              "SHIBATA SUPERMERCADOS": 29.87,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 29.88,
-              "Mercado Souza": 29.9
-            },
-            "byStoreRealItems": {
-              "CLUBE SEMAR": 0,
-              "COMERCIAL": 0,
-              "COMERCIAL MATRIZ": 0,
-              "Comercial Melhor": 0,
-              "COMERCIAL NUTRI T LTDA": 0,
-              "COMERCIAL WATT LTDA": 0,
-              "COMERCIAL WHITTIT LTDA": 0,
-              "Desconhecido/Não visível na imagem": 0,
-              "Friboi": 0,
-              "LJ-36 (Rede Desconhecida)": 0,
-              "MANDARIN": 0,
-              "MERCADO": 0,
-              "MERCED": 0,
-              "NE Supermercado": 0,
-              "PEDIDO": 0,
-              "Semar": 0,
-              "Semar Supermercados": 0,
-              "SHIBATA SUPERMERCADOS": 3,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 0,
-              "Mercado Souza": 2
-            }
-          },
-          {
             "periodLabel": "Ago/26",
             "sortKey": "2026-08",
             "byStoreCash": {
@@ -103128,6 +103058,76 @@
           {
             "periodLabel": "Dez/26",
             "sortKey": "2026-12",
+            "byStoreCash": {
+              "CLUBE SEMAR": 70.11,
+              "COMERCIAL": 70.11,
+              "COMERCIAL MATRIZ": 70.11,
+              "Comercial Melhor": 70.11,
+              "COMERCIAL NUTRI T LTDA": 70.11,
+              "COMERCIAL WATT LTDA": 70.11,
+              "COMERCIAL WHITTIT LTDA": 70.11,
+              "Desconhecido/Não visível na imagem": 70.11,
+              "Friboi": 70.11,
+              "LJ-36 (Rede Desconhecida)": 70.11,
+              "MANDARIN": 70.11,
+              "MERCADO": 70.11,
+              "MERCED": 70.11,
+              "NE Supermercado": 70.11,
+              "PEDIDO": 70.11,
+              "Semar": 70.11,
+              "Semar Supermercados": 70.11,
+              "SHIBATA SUPERMERCADOS": 70.11,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 70.11,
+              "Mercado Souza": 73.72
+            },
+            "byStoreProportional": {
+              "CLUBE SEMAR": 29.88,
+              "COMERCIAL": 29.88,
+              "COMERCIAL MATRIZ": 29.88,
+              "Comercial Melhor": 29.88,
+              "COMERCIAL NUTRI T LTDA": 29.88,
+              "COMERCIAL WATT LTDA": 29.88,
+              "COMERCIAL WHITTIT LTDA": 29.88,
+              "Desconhecido/Não visível na imagem": 29.88,
+              "Friboi": 29.88,
+              "LJ-36 (Rede Desconhecida)": 29.88,
+              "MANDARIN": 29.88,
+              "MERCADO": 29.88,
+              "MERCED": 29.88,
+              "NE Supermercado": 29.88,
+              "PEDIDO": 29.88,
+              "Semar": 29.88,
+              "Semar Supermercados": 29.88,
+              "SHIBATA SUPERMERCADOS": 29.87,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 29.88,
+              "Mercado Souza": 30.23
+            },
+            "byStoreRealItems": {
+              "CLUBE SEMAR": 0,
+              "COMERCIAL": 0,
+              "COMERCIAL MATRIZ": 0,
+              "Comercial Melhor": 0,
+              "COMERCIAL NUTRI T LTDA": 0,
+              "COMERCIAL WATT LTDA": 0,
+              "COMERCIAL WHITTIT LTDA": 0,
+              "Desconhecido/Não visível na imagem": 0,
+              "Friboi": 0,
+              "LJ-36 (Rede Desconhecida)": 0,
+              "MANDARIN": 0,
+              "MERCADO": 0,
+              "MERCED": 0,
+              "NE Supermercado": 0,
+              "PEDIDO": 0,
+              "Semar": 0,
+              "Semar Supermercados": 0,
+              "SHIBATA SUPERMERCADOS": 3,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 0,
+              "Mercado Souza": 2
+            }
+          },
+          {
+            "periodLabel": "Jan/27",
+            "sortKey": "2027-01",
             "byStoreCash": {
               "CLUBE SEMAR": 70.11,
               "COMERCIAL": 70.11,
@@ -127200,16 +127200,6 @@
         ],
         "timeline": [
           {
-            "periodLabel": "Jul/26",
-            "sortKey": "2026-07",
-            "mercadoSouzaCash": 88.85,
-            "neSupermercadoCash": 89.29,
-            "mercadoSouzaProportional": 56.63,
-            "neSupermercadoProportional": 56.61,
-            "mercadoSouzaRealItems": 3,
-            "neSupermercadoRealItems": 0
-          },
-          {
             "periodLabel": "Ago/26",
             "sortKey": "2026-08",
             "mercadoSouzaCash": 88.85,
@@ -127252,6 +127242,16 @@
           {
             "periodLabel": "Dez/26",
             "sortKey": "2026-12",
+            "mercadoSouzaCash": 89.37,
+            "neSupermercadoCash": 89.29,
+            "mercadoSouzaProportional": 56.55,
+            "neSupermercadoProportional": 56.61,
+            "mercadoSouzaRealItems": 3,
+            "neSupermercadoRealItems": 0
+          },
+          {
+            "periodLabel": "Jan/27",
+            "sortKey": "2027-01",
             "mercadoSouzaCash": 89.37,
             "neSupermercadoCash": 89.29,
             "mercadoSouzaProportional": 56.55,
@@ -132662,76 +132662,6 @@
         ],
         "timeline": [
           {
-            "periodLabel": "Jul/26",
-            "sortKey": "2026-07",
-            "byStoreCash": {
-              "CLUBE SEMAR": 89.29,
-              "COMERCIAL": 89.29,
-              "COMERCIAL MATRIZ": 89.29,
-              "Comercial Melhor": 89.29,
-              "COMERCIAL NUTRI T LTDA": 89.29,
-              "COMERCIAL WATT LTDA": 89.29,
-              "COMERCIAL WHITTIT LTDA": 89.29,
-              "Desconhecido/Não visível na imagem": 89.29,
-              "Friboi": 89.29,
-              "LJ-36 (Rede Desconhecida)": 89.29,
-              "MANDARIN": 89.29,
-              "MERCADO": 89.29,
-              "Mercado Souza": 88.85,
-              "MERCED": 89.29,
-              "NE Supermercado": 89.29,
-              "PEDIDO": 89.29,
-              "Semar": 89.29,
-              "Semar Supermercados": 89.29,
-              "SHIBATA SUPERMERCADOS": 89.29,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 89.29
-            },
-            "byStoreProportional": {
-              "CLUBE SEMAR": 56.61,
-              "COMERCIAL": 56.61,
-              "COMERCIAL MATRIZ": 56.61,
-              "Comercial Melhor": 56.61,
-              "COMERCIAL NUTRI T LTDA": 56.61,
-              "COMERCIAL WATT LTDA": 56.61,
-              "COMERCIAL WHITTIT LTDA": 56.61,
-              "Desconhecido/Não visível na imagem": 56.61,
-              "Friboi": 56.61,
-              "LJ-36 (Rede Desconhecida)": 56.61,
-              "MANDARIN": 56.61,
-              "MERCADO": 56.61,
-              "Mercado Souza": 56.63,
-              "MERCED": 56.61,
-              "NE Supermercado": 56.61,
-              "PEDIDO": 56.61,
-              "Semar": 56.61,
-              "Semar Supermercados": 56.61,
-              "SHIBATA SUPERMERCADOS": 56.61,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 56.61
-            },
-            "byStoreRealItems": {
-              "CLUBE SEMAR": 0,
-              "COMERCIAL": 0,
-              "COMERCIAL MATRIZ": 1,
-              "Comercial Melhor": 0,
-              "COMERCIAL NUTRI T LTDA": 0,
-              "COMERCIAL WATT LTDA": 0,
-              "COMERCIAL WHITTIT LTDA": 0,
-              "Desconhecido/Não visível na imagem": 0,
-              "Friboi": 0,
-              "LJ-36 (Rede Desconhecida)": 0,
-              "MANDARIN": 0,
-              "MERCADO": 0,
-              "Mercado Souza": 3,
-              "MERCED": 0,
-              "NE Supermercado": 0,
-              "PEDIDO": 0,
-              "Semar": 0,
-              "Semar Supermercados": 0,
-              "SHIBATA SUPERMERCADOS": 0,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 0
-            }
-          },
-          {
             "periodLabel": "Ago/26",
             "sortKey": "2026-08",
             "byStoreCash": {
@@ -133014,6 +132944,76 @@
           {
             "periodLabel": "Dez/26",
             "sortKey": "2026-12",
+            "byStoreCash": {
+              "CLUBE SEMAR": 89.29,
+              "COMERCIAL": 89.29,
+              "COMERCIAL MATRIZ": 89.29,
+              "Comercial Melhor": 89.29,
+              "COMERCIAL NUTRI T LTDA": 89.29,
+              "COMERCIAL WATT LTDA": 89.29,
+              "COMERCIAL WHITTIT LTDA": 89.29,
+              "Desconhecido/Não visível na imagem": 89.29,
+              "Friboi": 89.29,
+              "LJ-36 (Rede Desconhecida)": 89.29,
+              "MANDARIN": 89.29,
+              "MERCADO": 89.29,
+              "Mercado Souza": 89.37,
+              "MERCED": 89.29,
+              "NE Supermercado": 89.29,
+              "PEDIDO": 89.29,
+              "Semar": 89.29,
+              "Semar Supermercados": 89.29,
+              "SHIBATA SUPERMERCADOS": 89.29,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 89.29
+            },
+            "byStoreProportional": {
+              "CLUBE SEMAR": 56.61,
+              "COMERCIAL": 56.61,
+              "COMERCIAL MATRIZ": 56.61,
+              "Comercial Melhor": 56.61,
+              "COMERCIAL NUTRI T LTDA": 56.61,
+              "COMERCIAL WATT LTDA": 56.61,
+              "COMERCIAL WHITTIT LTDA": 56.61,
+              "Desconhecido/Não visível na imagem": 56.61,
+              "Friboi": 56.61,
+              "LJ-36 (Rede Desconhecida)": 56.61,
+              "MANDARIN": 56.61,
+              "MERCADO": 56.61,
+              "Mercado Souza": 56.55,
+              "MERCED": 56.61,
+              "NE Supermercado": 56.61,
+              "PEDIDO": 56.61,
+              "Semar": 56.61,
+              "Semar Supermercados": 56.61,
+              "SHIBATA SUPERMERCADOS": 56.61,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 56.61
+            },
+            "byStoreRealItems": {
+              "CLUBE SEMAR": 0,
+              "COMERCIAL": 0,
+              "COMERCIAL MATRIZ": 1,
+              "Comercial Melhor": 0,
+              "COMERCIAL NUTRI T LTDA": 0,
+              "COMERCIAL WATT LTDA": 0,
+              "COMERCIAL WHITTIT LTDA": 0,
+              "Desconhecido/Não visível na imagem": 0,
+              "Friboi": 0,
+              "LJ-36 (Rede Desconhecida)": 0,
+              "MANDARIN": 0,
+              "MERCADO": 0,
+              "Mercado Souza": 3,
+              "MERCED": 0,
+              "NE Supermercado": 0,
+              "PEDIDO": 0,
+              "Semar": 0,
+              "Semar Supermercados": 0,
+              "SHIBATA SUPERMERCADOS": 0,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 0
+            }
+          },
+          {
+            "periodLabel": "Jan/27",
+            "sortKey": "2027-01",
             "byStoreCash": {
               "CLUBE SEMAR": 89.29,
               "COMERCIAL": 89.29,
@@ -178267,16 +178267,6 @@
         ],
         "timeline": [
           {
-            "periodLabel": "Jul/26",
-            "sortKey": "2026-07",
-            "mercadoSouzaCash": 100.63,
-            "neSupermercadoCash": 109.44,
-            "mercadoSouzaProportional": 5.68,
-            "neSupermercadoProportional": 6.03,
-            "mercadoSouzaRealItems": 2,
-            "neSupermercadoRealItems": 0
-          },
-          {
             "periodLabel": "Ago/26",
             "sortKey": "2026-08",
             "mercadoSouzaCash": 100.63,
@@ -178319,6 +178309,16 @@
           {
             "periodLabel": "Dez/26",
             "sortKey": "2026-12",
+            "mercadoSouzaCash": 110.94,
+            "neSupermercadoCash": 109.44,
+            "mercadoSouzaProportional": 6.09,
+            "neSupermercadoProportional": 6.03,
+            "mercadoSouzaRealItems": 2,
+            "neSupermercadoRealItems": 0
+          },
+          {
+            "periodLabel": "Jan/27",
+            "sortKey": "2027-01",
             "mercadoSouzaCash": 110.94,
             "neSupermercadoCash": 109.44,
             "mercadoSouzaProportional": 6.09,
@@ -182851,76 +182851,6 @@
         ],
         "timeline": [
           {
-            "periodLabel": "Jul/26",
-            "sortKey": "2026-07",
-            "byStoreCash": {
-              "CLUBE SEMAR": 109.44,
-              "COMERCIAL": 109.44,
-              "COMERCIAL MATRIZ": 109.44,
-              "Comercial Melhor": 109.44,
-              "COMERCIAL NUTRI T LTDA": 109.44,
-              "COMERCIAL WATT LTDA": 109.44,
-              "COMERCIAL WHITTIT LTDA": 109.44,
-              "Desconhecido/Não visível na imagem": 109.44,
-              "Friboi": 109.44,
-              "LJ-36 (Rede Desconhecida)": 109.44,
-              "MANDARIN": 109.44,
-              "MERCADO": 109.44,
-              "Mercado Souza": 100.63,
-              "MERCED": 109.44,
-              "NE Supermercado": 109.44,
-              "PEDIDO": 109.44,
-              "Semar": 109.44,
-              "Semar Supermercados": 109.44,
-              "SHIBATA SUPERMERCADOS": 109.44,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 109.44
-            },
-            "byStoreProportional": {
-              "CLUBE SEMAR": 6.03,
-              "COMERCIAL": 6.03,
-              "COMERCIAL MATRIZ": 6.03,
-              "Comercial Melhor": 6.03,
-              "COMERCIAL NUTRI T LTDA": 6.03,
-              "COMERCIAL WATT LTDA": 6.03,
-              "COMERCIAL WHITTIT LTDA": 6.03,
-              "Desconhecido/Não visível na imagem": 6.03,
-              "Friboi": 6.03,
-              "LJ-36 (Rede Desconhecida)": 6.03,
-              "MANDARIN": 6.03,
-              "MERCADO": 6.03,
-              "Mercado Souza": 5.68,
-              "MERCED": 6.03,
-              "NE Supermercado": 6.03,
-              "PEDIDO": 6.03,
-              "Semar": 6.03,
-              "Semar Supermercados": 6.03,
-              "SHIBATA SUPERMERCADOS": 6.03,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 6.03
-            },
-            "byStoreRealItems": {
-              "CLUBE SEMAR": 0,
-              "COMERCIAL": 0,
-              "COMERCIAL MATRIZ": 0,
-              "Comercial Melhor": 0,
-              "COMERCIAL NUTRI T LTDA": 0,
-              "COMERCIAL WATT LTDA": 0,
-              "COMERCIAL WHITTIT LTDA": 0,
-              "Desconhecido/Não visível na imagem": 0,
-              "Friboi": 0,
-              "LJ-36 (Rede Desconhecida)": 0,
-              "MANDARIN": 0,
-              "MERCADO": 0,
-              "Mercado Souza": 2,
-              "MERCED": 0,
-              "NE Supermercado": 0,
-              "PEDIDO": 0,
-              "Semar": 0,
-              "Semar Supermercados": 0,
-              "SHIBATA SUPERMERCADOS": 0,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 0
-            }
-          },
-          {
             "periodLabel": "Ago/26",
             "sortKey": "2026-08",
             "byStoreCash": {
@@ -183203,6 +183133,76 @@
           {
             "periodLabel": "Dez/26",
             "sortKey": "2026-12",
+            "byStoreCash": {
+              "CLUBE SEMAR": 109.44,
+              "COMERCIAL": 109.44,
+              "COMERCIAL MATRIZ": 109.44,
+              "Comercial Melhor": 109.44,
+              "COMERCIAL NUTRI T LTDA": 109.44,
+              "COMERCIAL WATT LTDA": 109.44,
+              "COMERCIAL WHITTIT LTDA": 109.44,
+              "Desconhecido/Não visível na imagem": 109.44,
+              "Friboi": 109.44,
+              "LJ-36 (Rede Desconhecida)": 109.44,
+              "MANDARIN": 109.44,
+              "MERCADO": 109.44,
+              "Mercado Souza": 110.94,
+              "MERCED": 109.44,
+              "NE Supermercado": 109.44,
+              "PEDIDO": 109.44,
+              "Semar": 109.44,
+              "Semar Supermercados": 109.44,
+              "SHIBATA SUPERMERCADOS": 109.44,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 109.44
+            },
+            "byStoreProportional": {
+              "CLUBE SEMAR": 6.03,
+              "COMERCIAL": 6.03,
+              "COMERCIAL MATRIZ": 6.03,
+              "Comercial Melhor": 6.03,
+              "COMERCIAL NUTRI T LTDA": 6.03,
+              "COMERCIAL WATT LTDA": 6.03,
+              "COMERCIAL WHITTIT LTDA": 6.03,
+              "Desconhecido/Não visível na imagem": 6.03,
+              "Friboi": 6.03,
+              "LJ-36 (Rede Desconhecida)": 6.03,
+              "MANDARIN": 6.03,
+              "MERCADO": 6.03,
+              "Mercado Souza": 6.09,
+              "MERCED": 6.03,
+              "NE Supermercado": 6.03,
+              "PEDIDO": 6.03,
+              "Semar": 6.03,
+              "Semar Supermercados": 6.03,
+              "SHIBATA SUPERMERCADOS": 6.03,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 6.03
+            },
+            "byStoreRealItems": {
+              "CLUBE SEMAR": 0,
+              "COMERCIAL": 0,
+              "COMERCIAL MATRIZ": 0,
+              "Comercial Melhor": 0,
+              "COMERCIAL NUTRI T LTDA": 0,
+              "COMERCIAL WATT LTDA": 0,
+              "COMERCIAL WHITTIT LTDA": 0,
+              "Desconhecido/Não visível na imagem": 0,
+              "Friboi": 0,
+              "LJ-36 (Rede Desconhecida)": 0,
+              "MANDARIN": 0,
+              "MERCADO": 0,
+              "Mercado Souza": 2,
+              "MERCED": 0,
+              "NE Supermercado": 0,
+              "PEDIDO": 0,
+              "Semar": 0,
+              "Semar Supermercados": 0,
+              "SHIBATA SUPERMERCADOS": 0,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 0
+            }
+          },
+          {
+            "periodLabel": "Jan/27",
+            "sortKey": "2027-01",
             "byStoreCash": {
               "CLUBE SEMAR": 109.44,
               "COMERCIAL": 109.44,
@@ -196324,16 +196324,6 @@
         ],
         "timeline": [
           {
-            "periodLabel": "Jul/26",
-            "sortKey": "2026-07",
-            "mercadoSouzaCash": 87.61,
-            "neSupermercadoCash": 88.76,
-            "mercadoSouzaProportional": 41.23,
-            "neSupermercadoProportional": 41.4,
-            "mercadoSouzaRealItems": 2,
-            "neSupermercadoRealItems": 0
-          },
-          {
             "periodLabel": "Ago/26",
             "sortKey": "2026-08",
             "mercadoSouzaCash": 87.61,
@@ -196376,6 +196366,16 @@
           {
             "periodLabel": "Dez/26",
             "sortKey": "2026-12",
+            "mercadoSouzaCash": 89.13,
+            "neSupermercadoCash": 88.76,
+            "mercadoSouzaProportional": 41.46,
+            "neSupermercadoProportional": 41.4,
+            "mercadoSouzaRealItems": 2,
+            "neSupermercadoRealItems": 0
+          },
+          {
+            "periodLabel": "Jan/27",
+            "sortKey": "2027-01",
             "mercadoSouzaCash": 89.13,
             "neSupermercadoCash": 88.76,
             "mercadoSouzaProportional": 41.46,
@@ -202219,76 +202219,6 @@
         ],
         "timeline": [
           {
-            "periodLabel": "Jul/26",
-            "sortKey": "2026-07",
-            "byStoreCash": {
-              "CLUBE SEMAR": 88.76,
-              "COMERCIAL": 88.76,
-              "COMERCIAL MATRIZ": 88.76,
-              "Comercial Melhor": 88.76,
-              "COMERCIAL NUTRI T LTDA": 88.76,
-              "COMERCIAL WATT LTDA": 88.76,
-              "COMERCIAL WHITTIT LTDA": 88.76,
-              "Desconhecido/Não visível na imagem": 88.76,
-              "Friboi": 88.76,
-              "LJ-36 (Rede Desconhecida)": 88.76,
-              "MANDARIN": 88.76,
-              "MERCADO": 88.76,
-              "Mercado Souza": 87.61,
-              "MERCED": 88.76,
-              "NE Supermercado": 88.76,
-              "PEDIDO": 88.76,
-              "Semar": 88.76,
-              "Semar Supermercados": 88.76,
-              "SHIBATA SUPERMERCADOS": 88.76,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 88.76
-            },
-            "byStoreProportional": {
-              "CLUBE SEMAR": 41.4,
-              "COMERCIAL": 41.4,
-              "COMERCIAL MATRIZ": 41.4,
-              "Comercial Melhor": 41.4,
-              "COMERCIAL NUTRI T LTDA": 41.4,
-              "COMERCIAL WATT LTDA": 41.4,
-              "COMERCIAL WHITTIT LTDA": 41.4,
-              "Desconhecido/Não visível na imagem": 41.4,
-              "Friboi": 41.4,
-              "LJ-36 (Rede Desconhecida)": 41.4,
-              "MANDARIN": 41.4,
-              "MERCADO": 41.4,
-              "Mercado Souza": 41.23,
-              "MERCED": 41.4,
-              "NE Supermercado": 41.4,
-              "PEDIDO": 41.4,
-              "Semar": 41.4,
-              "Semar Supermercados": 41.4,
-              "SHIBATA SUPERMERCADOS": 41.4,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 41.4
-            },
-            "byStoreRealItems": {
-              "CLUBE SEMAR": 0,
-              "COMERCIAL": 0,
-              "COMERCIAL MATRIZ": 0,
-              "Comercial Melhor": 0,
-              "COMERCIAL NUTRI T LTDA": 0,
-              "COMERCIAL WATT LTDA": 0,
-              "COMERCIAL WHITTIT LTDA": 0,
-              "Desconhecido/Não visível na imagem": 0,
-              "Friboi": 0,
-              "LJ-36 (Rede Desconhecida)": 0,
-              "MANDARIN": 0,
-              "MERCADO": 0,
-              "Mercado Souza": 2,
-              "MERCED": 0,
-              "NE Supermercado": 0,
-              "PEDIDO": 0,
-              "Semar": 0,
-              "Semar Supermercados": 0,
-              "SHIBATA SUPERMERCADOS": 0,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 0
-            }
-          },
-          {
             "periodLabel": "Ago/26",
             "sortKey": "2026-08",
             "byStoreCash": {
@@ -202571,6 +202501,76 @@
           {
             "periodLabel": "Dez/26",
             "sortKey": "2026-12",
+            "byStoreCash": {
+              "CLUBE SEMAR": 88.76,
+              "COMERCIAL": 88.76,
+              "COMERCIAL MATRIZ": 88.76,
+              "Comercial Melhor": 88.76,
+              "COMERCIAL NUTRI T LTDA": 88.76,
+              "COMERCIAL WATT LTDA": 88.76,
+              "COMERCIAL WHITTIT LTDA": 88.76,
+              "Desconhecido/Não visível na imagem": 88.76,
+              "Friboi": 88.76,
+              "LJ-36 (Rede Desconhecida)": 88.76,
+              "MANDARIN": 88.76,
+              "MERCADO": 88.76,
+              "Mercado Souza": 89.13,
+              "MERCED": 88.76,
+              "NE Supermercado": 88.76,
+              "PEDIDO": 88.76,
+              "Semar": 88.76,
+              "Semar Supermercados": 88.76,
+              "SHIBATA SUPERMERCADOS": 88.76,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 88.76
+            },
+            "byStoreProportional": {
+              "CLUBE SEMAR": 41.4,
+              "COMERCIAL": 41.4,
+              "COMERCIAL MATRIZ": 41.4,
+              "Comercial Melhor": 41.4,
+              "COMERCIAL NUTRI T LTDA": 41.4,
+              "COMERCIAL WATT LTDA": 41.4,
+              "COMERCIAL WHITTIT LTDA": 41.4,
+              "Desconhecido/Não visível na imagem": 41.4,
+              "Friboi": 41.4,
+              "LJ-36 (Rede Desconhecida)": 41.4,
+              "MANDARIN": 41.4,
+              "MERCADO": 41.4,
+              "Mercado Souza": 41.46,
+              "MERCED": 41.4,
+              "NE Supermercado": 41.4,
+              "PEDIDO": 41.4,
+              "Semar": 41.4,
+              "Semar Supermercados": 41.4,
+              "SHIBATA SUPERMERCADOS": 41.4,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 41.4
+            },
+            "byStoreRealItems": {
+              "CLUBE SEMAR": 0,
+              "COMERCIAL": 0,
+              "COMERCIAL MATRIZ": 0,
+              "Comercial Melhor": 0,
+              "COMERCIAL NUTRI T LTDA": 0,
+              "COMERCIAL WATT LTDA": 0,
+              "COMERCIAL WHITTIT LTDA": 0,
+              "Desconhecido/Não visível na imagem": 0,
+              "Friboi": 0,
+              "LJ-36 (Rede Desconhecida)": 0,
+              "MANDARIN": 0,
+              "MERCADO": 0,
+              "Mercado Souza": 2,
+              "MERCED": 0,
+              "NE Supermercado": 0,
+              "PEDIDO": 0,
+              "Semar": 0,
+              "Semar Supermercados": 0,
+              "SHIBATA SUPERMERCADOS": 0,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 0
+            }
+          },
+          {
+            "periodLabel": "Jan/27",
+            "sortKey": "2027-01",
             "byStoreCash": {
               "CLUBE SEMAR": 88.76,
               "COMERCIAL": 88.76,
@@ -215819,16 +215819,6 @@
         ],
         "timeline": [
           {
-            "periodLabel": "Jul/26",
-            "sortKey": "2026-07",
-            "mercadoSouzaCash": 75.53,
-            "neSupermercadoCash": 76.04,
-            "mercadoSouzaProportional": 25.64,
-            "neSupermercadoProportional": 25.72,
-            "mercadoSouzaRealItems": 1,
-            "neSupermercadoRealItems": 0
-          },
-          {
             "periodLabel": "Ago/26",
             "sortKey": "2026-08",
             "mercadoSouzaCash": 75.53,
@@ -215871,6 +215861,16 @@
           {
             "periodLabel": "Dez/26",
             "sortKey": "2026-12",
+            "mercadoSouzaCash": 80.03,
+            "neSupermercadoCash": 76.04,
+            "mercadoSouzaProportional": 26.32,
+            "neSupermercadoProportional": 25.72,
+            "mercadoSouzaRealItems": 1,
+            "neSupermercadoRealItems": 0
+          },
+          {
+            "periodLabel": "Jan/27",
+            "sortKey": "2027-01",
             "mercadoSouzaCash": 80.03,
             "neSupermercadoCash": 76.04,
             "mercadoSouzaProportional": 26.32,
@@ -219902,76 +219902,6 @@
         ],
         "timeline": [
           {
-            "periodLabel": "Jul/26",
-            "sortKey": "2026-07",
-            "byStoreCash": {
-              "CLUBE SEMAR": 76.04,
-              "COMERCIAL": 76.04,
-              "COMERCIAL MATRIZ": 76.04,
-              "Comercial Melhor": 76.04,
-              "COMERCIAL NUTRI T LTDA": 76.04,
-              "COMERCIAL WATT LTDA": 76.04,
-              "COMERCIAL WHITTIT LTDA": 76.04,
-              "Desconhecido/Não visível na imagem": 76.04,
-              "Friboi": 76.04,
-              "LJ-36 (Rede Desconhecida)": 76.04,
-              "MANDARIN": 76.04,
-              "MERCADO": 76.04,
-              "MERCED": 76.04,
-              "NE Supermercado": 76.04,
-              "PEDIDO": 76.04,
-              "Semar": 76.04,
-              "Semar Supermercados": 76.04,
-              "SHIBATA SUPERMERCADOS": 76.04,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 76.04,
-              "Mercado Souza": 75.53
-            },
-            "byStoreProportional": {
-              "CLUBE SEMAR": 25.72,
-              "COMERCIAL": 25.72,
-              "COMERCIAL MATRIZ": 25.72,
-              "Comercial Melhor": 25.72,
-              "COMERCIAL NUTRI T LTDA": 25.72,
-              "COMERCIAL WATT LTDA": 25.72,
-              "COMERCIAL WHITTIT LTDA": 25.72,
-              "Desconhecido/Não visível na imagem": 25.72,
-              "Friboi": 25.72,
-              "LJ-36 (Rede Desconhecida)": 25.72,
-              "MANDARIN": 25.72,
-              "MERCADO": 25.72,
-              "MERCED": 25.72,
-              "NE Supermercado": 25.72,
-              "PEDIDO": 25.72,
-              "Semar": 25.72,
-              "Semar Supermercados": 25.72,
-              "SHIBATA SUPERMERCADOS": 25.72,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 25.72,
-              "Mercado Souza": 25.64
-            },
-            "byStoreRealItems": {
-              "CLUBE SEMAR": 0,
-              "COMERCIAL": 0,
-              "COMERCIAL MATRIZ": 0,
-              "Comercial Melhor": 0,
-              "COMERCIAL NUTRI T LTDA": 0,
-              "COMERCIAL WATT LTDA": 0,
-              "COMERCIAL WHITTIT LTDA": 0,
-              "Desconhecido/Não visível na imagem": 0,
-              "Friboi": 0,
-              "LJ-36 (Rede Desconhecida)": 0,
-              "MANDARIN": 0,
-              "MERCADO": 0,
-              "MERCED": 0,
-              "NE Supermercado": 0,
-              "PEDIDO": 0,
-              "Semar": 0,
-              "Semar Supermercados": 0,
-              "SHIBATA SUPERMERCADOS": 1,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 0,
-              "Mercado Souza": 1
-            }
-          },
-          {
             "periodLabel": "Ago/26",
             "sortKey": "2026-08",
             "byStoreCash": {
@@ -220254,6 +220184,76 @@
           {
             "periodLabel": "Dez/26",
             "sortKey": "2026-12",
+            "byStoreCash": {
+              "CLUBE SEMAR": 76.04,
+              "COMERCIAL": 76.04,
+              "COMERCIAL MATRIZ": 76.04,
+              "Comercial Melhor": 76.04,
+              "COMERCIAL NUTRI T LTDA": 76.04,
+              "COMERCIAL WATT LTDA": 76.04,
+              "COMERCIAL WHITTIT LTDA": 76.04,
+              "Desconhecido/Não visível na imagem": 76.04,
+              "Friboi": 76.04,
+              "LJ-36 (Rede Desconhecida)": 76.04,
+              "MANDARIN": 76.04,
+              "MERCADO": 76.04,
+              "MERCED": 76.04,
+              "NE Supermercado": 76.04,
+              "PEDIDO": 76.04,
+              "Semar": 76.04,
+              "Semar Supermercados": 76.04,
+              "SHIBATA SUPERMERCADOS": 76.04,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 76.04,
+              "Mercado Souza": 80.03
+            },
+            "byStoreProportional": {
+              "CLUBE SEMAR": 25.72,
+              "COMERCIAL": 25.72,
+              "COMERCIAL MATRIZ": 25.72,
+              "Comercial Melhor": 25.72,
+              "COMERCIAL NUTRI T LTDA": 25.72,
+              "COMERCIAL WATT LTDA": 25.72,
+              "COMERCIAL WHITTIT LTDA": 25.72,
+              "Desconhecido/Não visível na imagem": 25.72,
+              "Friboi": 25.72,
+              "LJ-36 (Rede Desconhecida)": 25.72,
+              "MANDARIN": 25.72,
+              "MERCADO": 25.72,
+              "MERCED": 25.72,
+              "NE Supermercado": 25.72,
+              "PEDIDO": 25.72,
+              "Semar": 25.72,
+              "Semar Supermercados": 25.72,
+              "SHIBATA SUPERMERCADOS": 25.72,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 25.72,
+              "Mercado Souza": 26.32
+            },
+            "byStoreRealItems": {
+              "CLUBE SEMAR": 0,
+              "COMERCIAL": 0,
+              "COMERCIAL MATRIZ": 0,
+              "Comercial Melhor": 0,
+              "COMERCIAL NUTRI T LTDA": 0,
+              "COMERCIAL WATT LTDA": 0,
+              "COMERCIAL WHITTIT LTDA": 0,
+              "Desconhecido/Não visível na imagem": 0,
+              "Friboi": 0,
+              "LJ-36 (Rede Desconhecida)": 0,
+              "MANDARIN": 0,
+              "MERCADO": 0,
+              "MERCED": 0,
+              "NE Supermercado": 0,
+              "PEDIDO": 0,
+              "Semar": 0,
+              "Semar Supermercados": 0,
+              "SHIBATA SUPERMERCADOS": 1,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 0,
+              "Mercado Souza": 1
+            }
+          },
+          {
+            "periodLabel": "Jan/27",
+            "sortKey": "2027-01",
             "byStoreCash": {
               "CLUBE SEMAR": 76.04,
               "COMERCIAL": 76.04,
@@ -278703,16 +278703,6 @@
         ],
         "timeline": [
           {
-            "periodLabel": "Jul/26",
-            "sortKey": "2026-07",
-            "mercadoSouzaCash": 173.32,
-            "neSupermercadoCash": 173.21,
-            "mercadoSouzaProportional": 122.39,
-            "neSupermercadoProportional": 122.38,
-            "mercadoSouzaRealItems": 3,
-            "neSupermercadoRealItems": 0
-          },
-          {
             "periodLabel": "Ago/26",
             "sortKey": "2026-08",
             "mercadoSouzaCash": 173.32,
@@ -278755,6 +278745,16 @@
           {
             "periodLabel": "Dez/26",
             "sortKey": "2026-12",
+            "mercadoSouzaCash": 176.82,
+            "neSupermercadoCash": 173.21,
+            "mercadoSouzaProportional": 122.56,
+            "neSupermercadoProportional": 122.38,
+            "mercadoSouzaRealItems": 3,
+            "neSupermercadoRealItems": 0
+          },
+          {
+            "periodLabel": "Jan/27",
+            "sortKey": "2027-01",
             "mercadoSouzaCash": 176.82,
             "neSupermercadoCash": 173.21,
             "mercadoSouzaProportional": 122.56,
@@ -283278,76 +283278,6 @@
         ],
         "timeline": [
           {
-            "periodLabel": "Jul/26",
-            "sortKey": "2026-07",
-            "byStoreCash": {
-              "CLUBE SEMAR": 173.21,
-              "COMERCIAL": 173.21,
-              "COMERCIAL MATRIZ": 173.21,
-              "Comercial Melhor": 173.21,
-              "COMERCIAL NUTRI T LTDA": 173.21,
-              "COMERCIAL WATT LTDA": 173.21,
-              "COMERCIAL WHITTIT LTDA": 173.21,
-              "Desconhecido/Não visível na imagem": 173.21,
-              "Friboi": 173.21,
-              "LJ-36 (Rede Desconhecida)": 173.21,
-              "MANDARIN": 173.21,
-              "MERCADO": 173.21,
-              "MERCED": 173.21,
-              "NE Supermercado": 173.21,
-              "PEDIDO": 173.21,
-              "Semar": 173.21,
-              "Semar Supermercados": 173.21,
-              "SHIBATA SUPERMERCADOS": 173.21,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 173.21,
-              "Mercado Souza": 173.32
-            },
-            "byStoreProportional": {
-              "CLUBE SEMAR": 122.38,
-              "COMERCIAL": 122.38,
-              "COMERCIAL MATRIZ": 122.38,
-              "Comercial Melhor": 122.38,
-              "COMERCIAL NUTRI T LTDA": 122.38,
-              "COMERCIAL WATT LTDA": 122.38,
-              "COMERCIAL WHITTIT LTDA": 122.38,
-              "Desconhecido/Não visível na imagem": 122.38,
-              "Friboi": 122.38,
-              "LJ-36 (Rede Desconhecida)": 122.38,
-              "MANDARIN": 122.38,
-              "MERCADO": 122.38,
-              "MERCED": 122.38,
-              "NE Supermercado": 122.38,
-              "PEDIDO": 122.38,
-              "Semar": 122.38,
-              "Semar Supermercados": 122.38,
-              "SHIBATA SUPERMERCADOS": 122.38,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 122.38,
-              "Mercado Souza": 122.39
-            },
-            "byStoreRealItems": {
-              "CLUBE SEMAR": 0,
-              "COMERCIAL": 0,
-              "COMERCIAL MATRIZ": 0,
-              "Comercial Melhor": 0,
-              "COMERCIAL NUTRI T LTDA": 0,
-              "COMERCIAL WATT LTDA": 0,
-              "COMERCIAL WHITTIT LTDA": 0,
-              "Desconhecido/Não visível na imagem": 0,
-              "Friboi": 0,
-              "LJ-36 (Rede Desconhecida)": 0,
-              "MANDARIN": 0,
-              "MERCADO": 0,
-              "MERCED": 0,
-              "NE Supermercado": 0,
-              "PEDIDO": 0,
-              "Semar": 0,
-              "Semar Supermercados": 0,
-              "SHIBATA SUPERMERCADOS": 1,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 0,
-              "Mercado Souza": 3
-            }
-          },
-          {
             "periodLabel": "Ago/26",
             "sortKey": "2026-08",
             "byStoreCash": {
@@ -283630,6 +283560,76 @@
           {
             "periodLabel": "Dez/26",
             "sortKey": "2026-12",
+            "byStoreCash": {
+              "CLUBE SEMAR": 173.21,
+              "COMERCIAL": 173.21,
+              "COMERCIAL MATRIZ": 173.21,
+              "Comercial Melhor": 173.21,
+              "COMERCIAL NUTRI T LTDA": 173.21,
+              "COMERCIAL WATT LTDA": 173.21,
+              "COMERCIAL WHITTIT LTDA": 173.21,
+              "Desconhecido/Não visível na imagem": 173.21,
+              "Friboi": 173.21,
+              "LJ-36 (Rede Desconhecida)": 173.21,
+              "MANDARIN": 173.21,
+              "MERCADO": 173.21,
+              "MERCED": 173.21,
+              "NE Supermercado": 173.21,
+              "PEDIDO": 173.21,
+              "Semar": 173.21,
+              "Semar Supermercados": 173.21,
+              "SHIBATA SUPERMERCADOS": 173.21,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 173.21,
+              "Mercado Souza": 176.82
+            },
+            "byStoreProportional": {
+              "CLUBE SEMAR": 122.38,
+              "COMERCIAL": 122.38,
+              "COMERCIAL MATRIZ": 122.38,
+              "Comercial Melhor": 122.38,
+              "COMERCIAL NUTRI T LTDA": 122.38,
+              "COMERCIAL WATT LTDA": 122.38,
+              "COMERCIAL WHITTIT LTDA": 122.38,
+              "Desconhecido/Não visível na imagem": 122.38,
+              "Friboi": 122.38,
+              "LJ-36 (Rede Desconhecida)": 122.38,
+              "MANDARIN": 122.38,
+              "MERCADO": 122.38,
+              "MERCED": 122.38,
+              "NE Supermercado": 122.38,
+              "PEDIDO": 122.38,
+              "Semar": 122.38,
+              "Semar Supermercados": 122.38,
+              "SHIBATA SUPERMERCADOS": 122.38,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 122.38,
+              "Mercado Souza": 122.56
+            },
+            "byStoreRealItems": {
+              "CLUBE SEMAR": 0,
+              "COMERCIAL": 0,
+              "COMERCIAL MATRIZ": 1,
+              "Comercial Melhor": 0,
+              "COMERCIAL NUTRI T LTDA": 0,
+              "COMERCIAL WATT LTDA": 0,
+              "COMERCIAL WHITTIT LTDA": 0,
+              "Desconhecido/Não visível na imagem": 0,
+              "Friboi": 0,
+              "LJ-36 (Rede Desconhecida)": 0,
+              "MANDARIN": 0,
+              "MERCADO": 0,
+              "MERCED": 0,
+              "NE Supermercado": 0,
+              "PEDIDO": 0,
+              "Semar": 0,
+              "Semar Supermercados": 0,
+              "SHIBATA SUPERMERCADOS": 1,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 0,
+              "Mercado Souza": 3
+            }
+          },
+          {
+            "periodLabel": "Jan/27",
+            "sortKey": "2027-01",
             "byStoreCash": {
               "CLUBE SEMAR": 173.21,
               "COMERCIAL": 173.21,
@@ -300798,16 +300798,6 @@
         ],
         "timeline": [
           {
-            "periodLabel": "Jul/26",
-            "sortKey": "2026-07",
-            "mercadoSouzaCash": 68.7,
-            "neSupermercadoCash": 70.61,
-            "mercadoSouzaProportional": 24.77,
-            "neSupermercadoProportional": 25.21,
-            "mercadoSouzaRealItems": 3,
-            "neSupermercadoRealItems": 0
-          },
-          {
             "periodLabel": "Ago/26",
             "sortKey": "2026-08",
             "mercadoSouzaCash": 68.7,
@@ -300850,6 +300840,16 @@
           {
             "periodLabel": "Dez/26",
             "sortKey": "2026-12",
+            "mercadoSouzaCash": 75.2,
+            "neSupermercadoCash": 70.61,
+            "mercadoSouzaProportional": 25.95,
+            "neSupermercadoProportional": 25.21,
+            "mercadoSouzaRealItems": 3,
+            "neSupermercadoRealItems": 0
+          },
+          {
+            "periodLabel": "Jan/27",
+            "sortKey": "2027-01",
             "mercadoSouzaCash": 75.2,
             "neSupermercadoCash": 70.61,
             "mercadoSouzaProportional": 25.95,
@@ -306720,76 +306720,6 @@
         ],
         "timeline": [
           {
-            "periodLabel": "Jul/26",
-            "sortKey": "2026-07",
-            "byStoreCash": {
-              "CLUBE SEMAR": 70.61,
-              "COMERCIAL": 70.61,
-              "COMERCIAL MATRIZ": 70.61,
-              "Comercial Melhor": 70.61,
-              "COMERCIAL NUTRI T LTDA": 70.61,
-              "COMERCIAL WATT LTDA": 70.61,
-              "COMERCIAL WHITTIT LTDA": 70.61,
-              "Desconhecido/Não visível na imagem": 70.61,
-              "Friboi": 70.61,
-              "LJ-36 (Rede Desconhecida)": 70.61,
-              "MANDARIN": 70.61,
-              "MERCADO": 70.61,
-              "MERCED": 70.61,
-              "NE Supermercado": 70.61,
-              "PEDIDO": 70.61,
-              "Semar": 70.61,
-              "Semar Supermercados": 70.61,
-              "SHIBATA SUPERMERCADOS": 70.61,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 70.61,
-              "Mercado Souza": 68.7
-            },
-            "byStoreProportional": {
-              "CLUBE SEMAR": 25.21,
-              "COMERCIAL": 25.21,
-              "COMERCIAL MATRIZ": 25.21,
-              "Comercial Melhor": 25.21,
-              "COMERCIAL NUTRI T LTDA": 25.21,
-              "COMERCIAL WATT LTDA": 25.21,
-              "COMERCIAL WHITTIT LTDA": 25.21,
-              "Desconhecido/Não visível na imagem": 25.21,
-              "Friboi": 25.21,
-              "LJ-36 (Rede Desconhecida)": 25.21,
-              "MANDARIN": 25.21,
-              "MERCADO": 25.21,
-              "MERCED": 25.21,
-              "NE Supermercado": 25.21,
-              "PEDIDO": 25.21,
-              "Semar": 25.21,
-              "Semar Supermercados": 25.21,
-              "SHIBATA SUPERMERCADOS": 25.21,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 25.21,
-              "Mercado Souza": 24.77
-            },
-            "byStoreRealItems": {
-              "CLUBE SEMAR": 0,
-              "COMERCIAL": 0,
-              "COMERCIAL MATRIZ": 0,
-              "Comercial Melhor": 0,
-              "COMERCIAL NUTRI T LTDA": 0,
-              "COMERCIAL WATT LTDA": 0,
-              "COMERCIAL WHITTIT LTDA": 0,
-              "Desconhecido/Não visível na imagem": 0,
-              "Friboi": 0,
-              "LJ-36 (Rede Desconhecida)": 0,
-              "MANDARIN": 0,
-              "MERCADO": 0,
-              "MERCED": 0,
-              "NE Supermercado": 0,
-              "PEDIDO": 0,
-              "Semar": 0,
-              "Semar Supermercados": 0,
-              "SHIBATA SUPERMERCADOS": 2,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 0,
-              "Mercado Souza": 3
-            }
-          },
-          {
             "periodLabel": "Ago/26",
             "sortKey": "2026-08",
             "byStoreCash": {
@@ -307072,6 +307002,76 @@
           {
             "periodLabel": "Dez/26",
             "sortKey": "2026-12",
+            "byStoreCash": {
+              "CLUBE SEMAR": 70.61,
+              "COMERCIAL": 70.61,
+              "COMERCIAL MATRIZ": 70.61,
+              "Comercial Melhor": 70.61,
+              "COMERCIAL NUTRI T LTDA": 70.61,
+              "COMERCIAL WATT LTDA": 70.61,
+              "COMERCIAL WHITTIT LTDA": 70.61,
+              "Desconhecido/Não visível na imagem": 70.61,
+              "Friboi": 70.61,
+              "LJ-36 (Rede Desconhecida)": 70.61,
+              "MANDARIN": 70.61,
+              "MERCADO": 70.61,
+              "MERCED": 70.61,
+              "NE Supermercado": 70.61,
+              "PEDIDO": 70.61,
+              "Semar": 70.61,
+              "Semar Supermercados": 70.61,
+              "SHIBATA SUPERMERCADOS": 70.61,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 70.61,
+              "Mercado Souza": 75.2
+            },
+            "byStoreProportional": {
+              "CLUBE SEMAR": 25.21,
+              "COMERCIAL": 25.21,
+              "COMERCIAL MATRIZ": 25.21,
+              "Comercial Melhor": 25.21,
+              "COMERCIAL NUTRI T LTDA": 25.21,
+              "COMERCIAL WATT LTDA": 25.21,
+              "COMERCIAL WHITTIT LTDA": 25.21,
+              "Desconhecido/Não visível na imagem": 25.21,
+              "Friboi": 25.21,
+              "LJ-36 (Rede Desconhecida)": 25.21,
+              "MANDARIN": 25.21,
+              "MERCADO": 25.21,
+              "MERCED": 25.21,
+              "NE Supermercado": 25.21,
+              "PEDIDO": 25.21,
+              "Semar": 25.21,
+              "Semar Supermercados": 25.21,
+              "SHIBATA SUPERMERCADOS": 25.21,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 25.21,
+              "Mercado Souza": 25.95
+            },
+            "byStoreRealItems": {
+              "CLUBE SEMAR": 0,
+              "COMERCIAL": 0,
+              "COMERCIAL MATRIZ": 0,
+              "Comercial Melhor": 0,
+              "COMERCIAL NUTRI T LTDA": 0,
+              "COMERCIAL WATT LTDA": 0,
+              "COMERCIAL WHITTIT LTDA": 0,
+              "Desconhecido/Não visível na imagem": 0,
+              "Friboi": 0,
+              "LJ-36 (Rede Desconhecida)": 0,
+              "MANDARIN": 0,
+              "MERCADO": 0,
+              "MERCED": 0,
+              "NE Supermercado": 0,
+              "PEDIDO": 0,
+              "Semar": 0,
+              "Semar Supermercados": 0,
+              "SHIBATA SUPERMERCADOS": 2,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 0,
+              "Mercado Souza": 3
+            }
+          },
+          {
+            "periodLabel": "Jan/27",
+            "sortKey": "2027-01",
             "byStoreCash": {
               "CLUBE SEMAR": 70.61,
               "COMERCIAL": 70.61,
@@ -323447,16 +323447,6 @@
         ],
         "timeline": [
           {
-            "periodLabel": "Jul/26",
-            "sortKey": "2026-07",
-            "mercadoSouzaCash": 61.31,
-            "neSupermercadoCash": 63.22,
-            "mercadoSouzaProportional": 19.46,
-            "neSupermercadoProportional": 19.59,
-            "mercadoSouzaRealItems": 3,
-            "neSupermercadoRealItems": 0
-          },
-          {
             "periodLabel": "Ago/26",
             "sortKey": "2026-08",
             "mercadoSouzaCash": 61.31,
@@ -323499,6 +323489,16 @@
           {
             "periodLabel": "Dez/26",
             "sortKey": "2026-12",
+            "mercadoSouzaCash": 67.81,
+            "neSupermercadoCash": 63.22,
+            "mercadoSouzaProportional": 20.21,
+            "neSupermercadoProportional": 19.59,
+            "mercadoSouzaRealItems": 3,
+            "neSupermercadoRealItems": 0
+          },
+          {
+            "periodLabel": "Jan/27",
+            "sortKey": "2027-01",
             "mercadoSouzaCash": 67.81,
             "neSupermercadoCash": 63.22,
             "mercadoSouzaProportional": 20.21,
@@ -328909,76 +328909,6 @@
         ],
         "timeline": [
           {
-            "periodLabel": "Jul/26",
-            "sortKey": "2026-07",
-            "byStoreCash": {
-              "CLUBE SEMAR": 63.22,
-              "COMERCIAL": 63.22,
-              "COMERCIAL MATRIZ": 63.22,
-              "Comercial Melhor": 63.22,
-              "COMERCIAL NUTRI T LTDA": 63.22,
-              "COMERCIAL WATT LTDA": 63.22,
-              "COMERCIAL WHITTIT LTDA": 63.22,
-              "Desconhecido/Não visível na imagem": 63.22,
-              "Friboi": 63.22,
-              "LJ-36 (Rede Desconhecida)": 63.22,
-              "MANDARIN": 63.22,
-              "MERCADO": 63.22,
-              "MERCED": 63.22,
-              "NE Supermercado": 63.22,
-              "PEDIDO": 63.22,
-              "Semar": 63.22,
-              "Semar Supermercados": 63.22,
-              "SHIBATA SUPERMERCADOS": 63.22,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 63.22,
-              "Mercado Souza": 61.31
-            },
-            "byStoreProportional": {
-              "CLUBE SEMAR": 19.59,
-              "COMERCIAL": 19.59,
-              "COMERCIAL MATRIZ": 19.59,
-              "Comercial Melhor": 19.59,
-              "COMERCIAL NUTRI T LTDA": 19.59,
-              "COMERCIAL WATT LTDA": 19.59,
-              "COMERCIAL WHITTIT LTDA": 19.59,
-              "Desconhecido/Não visível na imagem": 19.59,
-              "Friboi": 19.59,
-              "LJ-36 (Rede Desconhecida)": 19.59,
-              "MANDARIN": 19.59,
-              "MERCADO": 19.59,
-              "MERCED": 19.59,
-              "NE Supermercado": 19.59,
-              "PEDIDO": 19.59,
-              "Semar": 19.59,
-              "Semar Supermercados": 19.59,
-              "SHIBATA SUPERMERCADOS": 19.59,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 19.59,
-              "Mercado Souza": 19.46
-            },
-            "byStoreRealItems": {
-              "CLUBE SEMAR": 0,
-              "COMERCIAL": 0,
-              "COMERCIAL MATRIZ": 0,
-              "Comercial Melhor": 0,
-              "COMERCIAL NUTRI T LTDA": 0,
-              "COMERCIAL WATT LTDA": 0,
-              "COMERCIAL WHITTIT LTDA": 0,
-              "Desconhecido/Não visível na imagem": 0,
-              "Friboi": 0,
-              "LJ-36 (Rede Desconhecida)": 0,
-              "MANDARIN": 0,
-              "MERCADO": 0,
-              "MERCED": 0,
-              "NE Supermercado": 0,
-              "PEDIDO": 0,
-              "Semar": 0,
-              "Semar Supermercados": 0,
-              "SHIBATA SUPERMERCADOS": 1,
-              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 0,
-              "Mercado Souza": 3
-            }
-          },
-          {
             "periodLabel": "Ago/26",
             "sortKey": "2026-08",
             "byStoreCash": {
@@ -329261,6 +329191,76 @@
           {
             "periodLabel": "Dez/26",
             "sortKey": "2026-12",
+            "byStoreCash": {
+              "CLUBE SEMAR": 63.22,
+              "COMERCIAL": 63.22,
+              "COMERCIAL MATRIZ": 63.22,
+              "Comercial Melhor": 63.22,
+              "COMERCIAL NUTRI T LTDA": 63.22,
+              "COMERCIAL WATT LTDA": 63.22,
+              "COMERCIAL WHITTIT LTDA": 63.22,
+              "Desconhecido/Não visível na imagem": 63.22,
+              "Friboi": 63.22,
+              "LJ-36 (Rede Desconhecida)": 63.22,
+              "MANDARIN": 63.22,
+              "MERCADO": 63.22,
+              "MERCED": 63.22,
+              "NE Supermercado": 63.22,
+              "PEDIDO": 63.22,
+              "Semar": 63.22,
+              "Semar Supermercados": 63.22,
+              "SHIBATA SUPERMERCADOS": 63.22,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 63.22,
+              "Mercado Souza": 67.81
+            },
+            "byStoreProportional": {
+              "CLUBE SEMAR": 19.59,
+              "COMERCIAL": 19.59,
+              "COMERCIAL MATRIZ": 19.59,
+              "Comercial Melhor": 19.59,
+              "COMERCIAL NUTRI T LTDA": 19.59,
+              "COMERCIAL WATT LTDA": 19.59,
+              "COMERCIAL WHITTIT LTDA": 19.59,
+              "Desconhecido/Não visível na imagem": 19.59,
+              "Friboi": 19.59,
+              "LJ-36 (Rede Desconhecida)": 19.59,
+              "MANDARIN": 19.59,
+              "MERCADO": 19.59,
+              "MERCED": 19.59,
+              "NE Supermercado": 19.59,
+              "PEDIDO": 19.59,
+              "Semar": 19.59,
+              "Semar Supermercados": 19.59,
+              "SHIBATA SUPERMERCADOS": 19.59,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 19.59,
+              "Mercado Souza": 20.21
+            },
+            "byStoreRealItems": {
+              "CLUBE SEMAR": 0,
+              "COMERCIAL": 0,
+              "COMERCIAL MATRIZ": 0,
+              "Comercial Melhor": 0,
+              "COMERCIAL NUTRI T LTDA": 0,
+              "COMERCIAL WATT LTDA": 0,
+              "COMERCIAL WHITTIT LTDA": 0,
+              "Desconhecido/Não visível na imagem": 0,
+              "Friboi": 0,
+              "LJ-36 (Rede Desconhecida)": 0,
+              "MANDARIN": 0,
+              "MERCADO": 0,
+              "MERCED": 0,
+              "NE Supermercado": 0,
+              "PEDIDO": 0,
+              "Semar": 0,
+              "Semar Supermercados": 0,
+              "SHIBATA SUPERMERCADOS": 1,
+              "SHIDATA COMERCIO E ATACADO DE PRODUTOS EM GERAL LTDA": 0,
+              "Mercado Souza": 3
+            }
+          },
+          {
+            "periodLabel": "Jan/27",
+            "sortKey": "2027-01",
             "byStoreCash": {
               "CLUBE SEMAR": 63.22,
               "COMERCIAL": 63.22,
@@ -470538,7 +470538,7 @@
       "itemsPurchasedCount": 69,
       "collectedPricesCount": 0,
       "avgTicket": 1208.59,
-      "currentMonthLabel": "Dez/26",
+      "currentMonthLabel": "Jan/27",
       "currentMonthSpent": 0,
       "currentMonthReceiptsCount": 0,
       "previousMonthSpent": 0,
@@ -470775,13 +470775,6 @@
       ],
       "monthlySeries": [
         {
-          "monthKey": "2026-07",
-          "monthLabel": "Jul/26",
-          "totalSpent": 1198.74,
-          "receiptsCount": 1,
-          "avgTicket": 1198.74
-        },
-        {
           "monthKey": "2026-08",
           "monthLabel": "Ago/26",
           "totalSpent": 0,
@@ -470812,6 +470805,13 @@
         {
           "monthKey": "2026-12",
           "monthLabel": "Dez/26",
+          "totalSpent": 0,
+          "receiptsCount": 0,
+          "avgTicket": 0
+        },
+        {
+          "monthKey": "2027-01",
+          "monthLabel": "Jan/27",
           "totalSpent": 0,
           "receiptsCount": 0,
           "avgTicket": 0
@@ -470963,13 +470963,13 @@
       "itemsPurchasedCount": 175,
       "collectedPricesCount": 0,
       "avgTicket": 537.93,
-      "currentMonthLabel": "Dez/26",
-      "currentMonthSpent": 445.27,
-      "currentMonthReceiptsCount": 1,
-      "previousMonthSpent": 384.51,
-      "momSpendDeltaPct": 15.8,
+      "currentMonthLabel": "Jan/27",
+      "currentMonthSpent": 0,
+      "currentMonthReceiptsCount": 0,
+      "previousMonthSpent": 445.27,
+      "momSpendDeltaPct": -100,
       "dailySpendRateHistorical": 12.73,
-      "dailySpendRateCurrentMonth": 14.36,
+      "dailySpendRateCurrentMonth": 0,
       "activeSpanDays": 169,
       "avgDaysBetweenVisits": 54.4,
       "visitsPerWeek": 0.17,
@@ -471200,13 +471200,6 @@
       ],
       "monthlySeries": [
         {
-          "monthKey": "2026-07",
-          "monthLabel": "Jul/26",
-          "totalSpent": 182.34,
-          "receiptsCount": 1,
-          "avgTicket": 182.34
-        },
-        {
           "monthKey": "2026-08",
           "monthLabel": "Ago/26",
           "totalSpent": 0,
@@ -471240,6 +471233,13 @@
           "totalSpent": 445.27,
           "receiptsCount": 1,
           "avgTicket": 445.27
+        },
+        {
+          "monthKey": "2027-01",
+          "monthLabel": "Jan/27",
+          "totalSpent": 0,
+          "receiptsCount": 0,
+          "avgTicket": 0
         }
       ],
       "weekdaySeries": [
@@ -471405,13 +471405,13 @@
       "itemsPurchasedCount": 123,
       "collectedPricesCount": 0,
       "avgTicket": 71.47,
-      "currentMonthLabel": "Dez/26",
-      "currentMonthSpent": 611.8,
-      "currentMonthReceiptsCount": 7,
-      "previousMonthSpent": 195.15,
-      "momSpendDeltaPct": 213.5,
+      "currentMonthLabel": "Jan/27",
+      "currentMonthSpent": 0,
+      "currentMonthReceiptsCount": 0,
+      "previousMonthSpent": 611.8,
+      "momSpendDeltaPct": -100,
       "dailySpendRateHistorical": 4.99,
-      "dailySpendRateCurrentMonth": 19.74,
+      "dailySpendRateCurrentMonth": 0,
       "activeSpanDays": 401,
       "avgDaysBetweenVisits": 14.8,
       "visitsPerWeek": 0.49,
@@ -471642,13 +471642,6 @@
       ],
       "monthlySeries": [
         {
-          "monthKey": "2026-07",
-          "monthLabel": "Jul/26",
-          "totalSpent": 416.96,
-          "receiptsCount": 7,
-          "avgTicket": 59.57
-        },
-        {
           "monthKey": "2026-08",
           "monthLabel": "Ago/26",
           "totalSpent": 0,
@@ -471682,6 +471675,13 @@
           "totalSpent": 611.8,
           "receiptsCount": 7,
           "avgTicket": 87.4
+        },
+        {
+          "monthKey": "2027-01",
+          "monthLabel": "Jan/27",
+          "totalSpent": 0,
+          "receiptsCount": 0,
+          "avgTicket": 0
         }
       ],
       "weekdaySeries": [
@@ -472057,7 +472057,7 @@
       "itemsPurchasedCount": 14,
       "collectedPricesCount": 0,
       "avgTicket": 218.93,
-      "currentMonthLabel": "Dez/26",
+      "currentMonthLabel": "Jan/27",
       "currentMonthSpent": 0,
       "currentMonthReceiptsCount": 0,
       "previousMonthSpent": 0,
@@ -472268,13 +472268,6 @@
       ],
       "monthlySeries": [
         {
-          "monthKey": "2026-07",
-          "monthLabel": "Jul/26",
-          "totalSpent": 129.7,
-          "receiptsCount": 1,
-          "avgTicket": 129.7
-        },
-        {
           "monthKey": "2026-08",
           "monthLabel": "Ago/26",
           "totalSpent": 0,
@@ -472305,6 +472298,13 @@
         {
           "monthKey": "2026-12",
           "monthLabel": "Dez/26",
+          "totalSpent": 0,
+          "receiptsCount": 0,
+          "avgTicket": 0
+        },
+        {
+          "monthKey": "2027-01",
+          "monthLabel": "Jan/27",
           "totalSpent": 0,
           "receiptsCount": 0,
           "avgTicket": 0
@@ -472437,14 +472437,14 @@
       "itemsPurchasedCount": 0,
       "collectedPricesCount": 0,
       "avgTicket": 487.45,
-      "currentMonthLabel": "Dez/26",
+      "currentMonthLabel": "Jan/27",
       "currentMonthSpent": 0,
       "currentMonthReceiptsCount": 0,
       "previousMonthSpent": 0,
       "momSpendDeltaPct": null,
-      "dailySpendRateHistorical": 2.04,
+      "dailySpendRateHistorical": 2.03,
       "dailySpendRateCurrentMonth": 0,
-      "activeSpanDays": 239,
+      "activeSpanDays": 240,
       "avgDaysBetweenVisits": null,
       "visitsPerWeek": 0.03,
       "firstPurchaseAt": "2026-05-07T01:52:00.000Z",
@@ -472453,13 +472453,6 @@
       "highestSpendProduct": null,
       "topProducts": [],
       "monthlySeries": [
-        {
-          "monthKey": "2026-07",
-          "monthLabel": "Jul/26",
-          "totalSpent": 0,
-          "receiptsCount": 0,
-          "avgTicket": 0
-        },
         {
           "monthKey": "2026-08",
           "monthLabel": "Ago/26",
@@ -472491,6 +472484,13 @@
         {
           "monthKey": "2026-12",
           "monthLabel": "Dez/26",
+          "totalSpent": 0,
+          "receiptsCount": 0,
+          "avgTicket": 0
+        },
+        {
+          "monthKey": "2027-01",
+          "monthLabel": "Jan/27",
           "totalSpent": 0,
           "receiptsCount": 0,
           "avgTicket": 0
@@ -472584,13 +472584,13 @@
       "itemsPurchasedCount": 39,
       "collectedPricesCount": 0,
       "avgTicket": 208.33,
-      "currentMonthLabel": "Dez/26",
-      "currentMonthSpent": 416.66,
-      "currentMonthReceiptsCount": 2,
-      "previousMonthSpent": 0,
-      "momSpendDeltaPct": null,
+      "currentMonthLabel": "Jan/27",
+      "currentMonthSpent": 0,
+      "currentMonthReceiptsCount": 0,
+      "previousMonthSpent": 416.66,
+      "momSpendDeltaPct": -100,
       "dailySpendRateHistorical": 23.15,
-      "dailySpendRateCurrentMonth": 13.44,
+      "dailySpendRateCurrentMonth": 0,
       "activeSpanDays": 18,
       "avgDaysBetweenVisits": 12,
       "visitsPerWeek": 0.78,
@@ -472821,13 +472821,6 @@
       ],
       "monthlySeries": [
         {
-          "monthKey": "2026-07",
-          "monthLabel": "Jul/26",
-          "totalSpent": 0,
-          "receiptsCount": 0,
-          "avgTicket": 0
-        },
-        {
           "monthKey": "2026-08",
           "monthLabel": "Ago/26",
           "totalSpent": 0,
@@ -472861,6 +472854,13 @@
           "totalSpent": 416.66,
           "receiptsCount": 2,
           "avgTicket": 208.33
+        },
+        {
+          "monthKey": "2027-01",
+          "monthLabel": "Jan/27",
+          "totalSpent": 0,
+          "receiptsCount": 0,
+          "avgTicket": 0
         }
       ],
       "weekdaySeries": [
@@ -472989,11 +472989,11 @@
       "itemsPurchasedCount": 14,
       "collectedPricesCount": 0,
       "avgTicket": 209.17,
-      "currentMonthLabel": "Dez/26",
+      "currentMonthLabel": "Jan/27",
       "currentMonthSpent": 0,
       "currentMonthReceiptsCount": 0,
-      "previousMonthSpent": 209.17,
-      "momSpendDeltaPct": -100,
+      "previousMonthSpent": 0,
+      "momSpendDeltaPct": null,
       "dailySpendRateHistorical": 5.23,
       "dailySpendRateCurrentMonth": 0,
       "activeSpanDays": 40,
@@ -473213,13 +473213,6 @@
       ],
       "monthlySeries": [
         {
-          "monthKey": "2026-07",
-          "monthLabel": "Jul/26",
-          "totalSpent": 0,
-          "receiptsCount": 0,
-          "avgTicket": 0
-        },
-        {
           "monthKey": "2026-08",
           "monthLabel": "Ago/26",
           "totalSpent": 0,
@@ -473250,6 +473243,13 @@
         {
           "monthKey": "2026-12",
           "monthLabel": "Dez/26",
+          "totalSpent": 0,
+          "receiptsCount": 0,
+          "avgTicket": 0
+        },
+        {
+          "monthKey": "2027-01",
+          "monthLabel": "Jan/27",
           "totalSpent": 0,
           "receiptsCount": 0,
           "avgTicket": 0
@@ -473351,7 +473351,7 @@
       "itemsPurchasedCount": 0,
       "collectedPricesCount": 0,
       "avgTicket": 149.17,
-      "currentMonthLabel": "Dez/26",
+      "currentMonthLabel": "Jan/27",
       "currentMonthSpent": 0,
       "currentMonthReceiptsCount": 0,
       "previousMonthSpent": 0,
@@ -473367,13 +473367,6 @@
       "highestSpendProduct": null,
       "topProducts": [],
       "monthlySeries": [
-        {
-          "monthKey": "2026-07",
-          "monthLabel": "Jul/26",
-          "totalSpent": 0,
-          "receiptsCount": 0,
-          "avgTicket": 0
-        },
         {
           "monthKey": "2026-08",
           "monthLabel": "Ago/26",
@@ -473405,6 +473398,13 @@
         {
           "monthKey": "2026-12",
           "monthLabel": "Dez/26",
+          "totalSpent": 0,
+          "receiptsCount": 0,
+          "avgTicket": 0
+        },
+        {
+          "monthKey": "2027-01",
+          "monthLabel": "Jan/27",
           "totalSpent": 0,
           "receiptsCount": 0,
           "avgTicket": 0
@@ -473498,7 +473498,7 @@
       "itemsPurchasedCount": 0,
       "collectedPricesCount": 0,
       "avgTicket": 0,
-      "currentMonthLabel": "Dez/26",
+      "currentMonthLabel": "Jan/27",
       "currentMonthSpent": 0,
       "currentMonthReceiptsCount": 0,
       "previousMonthSpent": 0,
@@ -473514,13 +473514,6 @@
       "highestSpendProduct": null,
       "topProducts": [],
       "monthlySeries": [
-        {
-          "monthKey": "2026-07",
-          "monthLabel": "Jul/26",
-          "totalSpent": 0,
-          "receiptsCount": 0,
-          "avgTicket": 0
-        },
         {
           "monthKey": "2026-08",
           "monthLabel": "Ago/26",
@@ -473552,6 +473545,13 @@
         {
           "monthKey": "2026-12",
           "monthLabel": "Dez/26",
+          "totalSpent": 0,
+          "receiptsCount": 0,
+          "avgTicket": 0
+        },
+        {
+          "monthKey": "2027-01",
+          "monthLabel": "Jan/27",
           "totalSpent": 0,
           "receiptsCount": 0,
           "avgTicket": 0
@@ -473628,7 +473628,7 @@
       "itemsPurchasedCount": 0,
       "collectedPricesCount": 0,
       "avgTicket": 0,
-      "currentMonthLabel": "Dez/26",
+      "currentMonthLabel": "Jan/27",
       "currentMonthSpent": 0,
       "currentMonthReceiptsCount": 0,
       "previousMonthSpent": 0,
@@ -473644,13 +473644,6 @@
       "highestSpendProduct": null,
       "topProducts": [],
       "monthlySeries": [
-        {
-          "monthKey": "2026-07",
-          "monthLabel": "Jul/26",
-          "totalSpent": 0,
-          "receiptsCount": 0,
-          "avgTicket": 0
-        },
         {
           "monthKey": "2026-08",
           "monthLabel": "Ago/26",
@@ -473682,6 +473675,13 @@
         {
           "monthKey": "2026-12",
           "monthLabel": "Dez/26",
+          "totalSpent": 0,
+          "receiptsCount": 0,
+          "avgTicket": 0
+        },
+        {
+          "monthKey": "2027-01",
+          "monthLabel": "Jan/27",
           "totalSpent": 0,
           "receiptsCount": 0,
           "avgTicket": 0
@@ -473758,7 +473758,7 @@
       "itemsPurchasedCount": 0,
       "collectedPricesCount": 0,
       "avgTicket": 0,
-      "currentMonthLabel": "Dez/26",
+      "currentMonthLabel": "Jan/27",
       "currentMonthSpent": 0,
       "currentMonthReceiptsCount": 0,
       "previousMonthSpent": 0,
@@ -473774,13 +473774,6 @@
       "highestSpendProduct": null,
       "topProducts": [],
       "monthlySeries": [
-        {
-          "monthKey": "2026-07",
-          "monthLabel": "Jul/26",
-          "totalSpent": 0,
-          "receiptsCount": 0,
-          "avgTicket": 0
-        },
         {
           "monthKey": "2026-08",
           "monthLabel": "Ago/26",
@@ -473812,6 +473805,13 @@
         {
           "monthKey": "2026-12",
           "monthLabel": "Dez/26",
+          "totalSpent": 0,
+          "receiptsCount": 0,
+          "avgTicket": 0
+        },
+        {
+          "monthKey": "2027-01",
+          "monthLabel": "Jan/27",
           "totalSpent": 0,
           "receiptsCount": 0,
           "avgTicket": 0
@@ -473888,7 +473888,7 @@
       "itemsPurchasedCount": 66,
       "collectedPricesCount": 0,
       "avgTicket": 0,
-      "currentMonthLabel": "Dez/26",
+      "currentMonthLabel": "Jan/27",
       "currentMonthSpent": 0,
       "currentMonthReceiptsCount": 0,
       "previousMonthSpent": 0,
@@ -474125,13 +474125,6 @@
       ],
       "monthlySeries": [
         {
-          "monthKey": "2026-07",
-          "monthLabel": "Jul/26",
-          "totalSpent": 0,
-          "receiptsCount": 0,
-          "avgTicket": 0
-        },
-        {
           "monthKey": "2026-08",
           "monthLabel": "Ago/26",
           "totalSpent": 0,
@@ -474162,6 +474155,13 @@
         {
           "monthKey": "2026-12",
           "monthLabel": "Dez/26",
+          "totalSpent": 0,
+          "receiptsCount": 0,
+          "avgTicket": 0
+        },
+        {
+          "monthKey": "2027-01",
+          "monthLabel": "Jan/27",
           "totalSpent": 0,
           "receiptsCount": 0,
           "avgTicket": 0
@@ -474291,7 +474291,7 @@
       "itemsPurchasedCount": 0,
       "collectedPricesCount": 0,
       "avgTicket": 0,
-      "currentMonthLabel": "Dez/26",
+      "currentMonthLabel": "Jan/27",
       "currentMonthSpent": 0,
       "currentMonthReceiptsCount": 0,
       "previousMonthSpent": 0,
@@ -474307,13 +474307,6 @@
       "highestSpendProduct": null,
       "topProducts": [],
       "monthlySeries": [
-        {
-          "monthKey": "2026-07",
-          "monthLabel": "Jul/26",
-          "totalSpent": 0,
-          "receiptsCount": 0,
-          "avgTicket": 0
-        },
         {
           "monthKey": "2026-08",
           "monthLabel": "Ago/26",
@@ -474345,6 +474338,13 @@
         {
           "monthKey": "2026-12",
           "monthLabel": "Dez/26",
+          "totalSpent": 0,
+          "receiptsCount": 0,
+          "avgTicket": 0
+        },
+        {
+          "monthKey": "2027-01",
+          "monthLabel": "Jan/27",
           "totalSpent": 0,
           "receiptsCount": 0,
           "avgTicket": 0
@@ -474421,7 +474421,7 @@
       "itemsPurchasedCount": 0,
       "collectedPricesCount": 0,
       "avgTicket": 0,
-      "currentMonthLabel": "Dez/26",
+      "currentMonthLabel": "Jan/27",
       "currentMonthSpent": 0,
       "currentMonthReceiptsCount": 0,
       "previousMonthSpent": 0,
@@ -474437,13 +474437,6 @@
       "highestSpendProduct": null,
       "topProducts": [],
       "monthlySeries": [
-        {
-          "monthKey": "2026-07",
-          "monthLabel": "Jul/26",
-          "totalSpent": 0,
-          "receiptsCount": 0,
-          "avgTicket": 0
-        },
         {
           "monthKey": "2026-08",
           "monthLabel": "Ago/26",
@@ -474475,6 +474468,13 @@
         {
           "monthKey": "2026-12",
           "monthLabel": "Dez/26",
+          "totalSpent": 0,
+          "receiptsCount": 0,
+          "avgTicket": 0
+        },
+        {
+          "monthKey": "2027-01",
+          "monthLabel": "Jan/27",
           "totalSpent": 0,
           "receiptsCount": 0,
           "avgTicket": 0
@@ -474551,7 +474551,7 @@
       "itemsPurchasedCount": 0,
       "collectedPricesCount": 0,
       "avgTicket": 0,
-      "currentMonthLabel": "Dez/26",
+      "currentMonthLabel": "Jan/27",
       "currentMonthSpent": 0,
       "currentMonthReceiptsCount": 0,
       "previousMonthSpent": 0,
@@ -474567,13 +474567,6 @@
       "highestSpendProduct": null,
       "topProducts": [],
       "monthlySeries": [
-        {
-          "monthKey": "2026-07",
-          "monthLabel": "Jul/26",
-          "totalSpent": 0,
-          "receiptsCount": 0,
-          "avgTicket": 0
-        },
         {
           "monthKey": "2026-08",
           "monthLabel": "Ago/26",
@@ -474605,6 +474598,13 @@
         {
           "monthKey": "2026-12",
           "monthLabel": "Dez/26",
+          "totalSpent": 0,
+          "receiptsCount": 0,
+          "avgTicket": 0
+        },
+        {
+          "monthKey": "2027-01",
+          "monthLabel": "Jan/27",
           "totalSpent": 0,
           "receiptsCount": 0,
           "avgTicket": 0
@@ -474681,7 +474681,7 @@
       "itemsPurchasedCount": 0,
       "collectedPricesCount": 0,
       "avgTicket": 0,
-      "currentMonthLabel": "Dez/26",
+      "currentMonthLabel": "Jan/27",
       "currentMonthSpent": 0,
       "currentMonthReceiptsCount": 0,
       "previousMonthSpent": 0,
@@ -474697,13 +474697,6 @@
       "highestSpendProduct": null,
       "topProducts": [],
       "monthlySeries": [
-        {
-          "monthKey": "2026-07",
-          "monthLabel": "Jul/26",
-          "totalSpent": 0,
-          "receiptsCount": 0,
-          "avgTicket": 0
-        },
         {
           "monthKey": "2026-08",
           "monthLabel": "Ago/26",
@@ -474735,6 +474728,13 @@
         {
           "monthKey": "2026-12",
           "monthLabel": "Dez/26",
+          "totalSpent": 0,
+          "receiptsCount": 0,
+          "avgTicket": 0
+        },
+        {
+          "monthKey": "2027-01",
+          "monthLabel": "Jan/27",
           "totalSpent": 0,
           "receiptsCount": 0,
           "avgTicket": 0
@@ -474811,7 +474811,7 @@
       "itemsPurchasedCount": 0,
       "collectedPricesCount": 0,
       "avgTicket": 0,
-      "currentMonthLabel": "Dez/26",
+      "currentMonthLabel": "Jan/27",
       "currentMonthSpent": 0,
       "currentMonthReceiptsCount": 0,
       "previousMonthSpent": 0,
@@ -474827,13 +474827,6 @@
       "highestSpendProduct": null,
       "topProducts": [],
       "monthlySeries": [
-        {
-          "monthKey": "2026-07",
-          "monthLabel": "Jul/26",
-          "totalSpent": 0,
-          "receiptsCount": 0,
-          "avgTicket": 0
-        },
         {
           "monthKey": "2026-08",
           "monthLabel": "Ago/26",
@@ -474865,6 +474858,13 @@
         {
           "monthKey": "2026-12",
           "monthLabel": "Dez/26",
+          "totalSpent": 0,
+          "receiptsCount": 0,
+          "avgTicket": 0
+        },
+        {
+          "monthKey": "2027-01",
+          "monthLabel": "Jan/27",
           "totalSpent": 0,
           "receiptsCount": 0,
           "avgTicket": 0
@@ -474941,7 +474941,7 @@
       "itemsPurchasedCount": 0,
       "collectedPricesCount": 0,
       "avgTicket": 0,
-      "currentMonthLabel": "Dez/26",
+      "currentMonthLabel": "Jan/27",
       "currentMonthSpent": 0,
       "currentMonthReceiptsCount": 0,
       "previousMonthSpent": 0,
@@ -474957,13 +474957,6 @@
       "highestSpendProduct": null,
       "topProducts": [],
       "monthlySeries": [
-        {
-          "monthKey": "2026-07",
-          "monthLabel": "Jul/26",
-          "totalSpent": 0,
-          "receiptsCount": 0,
-          "avgTicket": 0
-        },
         {
           "monthKey": "2026-08",
           "monthLabel": "Ago/26",
@@ -474995,6 +474988,13 @@
         {
           "monthKey": "2026-12",
           "monthLabel": "Dez/26",
+          "totalSpent": 0,
+          "receiptsCount": 0,
+          "avgTicket": 0
+        },
+        {
+          "monthKey": "2027-01",
+          "monthLabel": "Jan/27",
           "totalSpent": 0,
           "receiptsCount": 0,
           "avgTicket": 0
@@ -475071,7 +475071,7 @@
       "itemsPurchasedCount": 0,
       "collectedPricesCount": 0,
       "avgTicket": 0,
-      "currentMonthLabel": "Dez/26",
+      "currentMonthLabel": "Jan/27",
       "currentMonthSpent": 0,
       "currentMonthReceiptsCount": 0,
       "previousMonthSpent": 0,
@@ -475087,13 +475087,6 @@
       "highestSpendProduct": null,
       "topProducts": [],
       "monthlySeries": [
-        {
-          "monthKey": "2026-07",
-          "monthLabel": "Jul/26",
-          "totalSpent": 0,
-          "receiptsCount": 0,
-          "avgTicket": 0
-        },
         {
           "monthKey": "2026-08",
           "monthLabel": "Ago/26",
@@ -475125,6 +475118,13 @@
         {
           "monthKey": "2026-12",
           "monthLabel": "Dez/26",
+          "totalSpent": 0,
+          "receiptsCount": 0,
+          "avgTicket": 0
+        },
+        {
+          "monthKey": "2027-01",
+          "monthLabel": "Jan/27",
           "totalSpent": 0,
           "receiptsCount": 0,
           "avgTicket": 0
@@ -475201,7 +475201,7 @@
       "itemsPurchasedCount": 0,
       "collectedPricesCount": 0,
       "avgTicket": 0,
-      "currentMonthLabel": "Dez/26",
+      "currentMonthLabel": "Jan/27",
       "currentMonthSpent": 0,
       "currentMonthReceiptsCount": 0,
       "previousMonthSpent": 0,
@@ -475217,13 +475217,6 @@
       "highestSpendProduct": null,
       "topProducts": [],
       "monthlySeries": [
-        {
-          "monthKey": "2026-07",
-          "monthLabel": "Jul/26",
-          "totalSpent": 0,
-          "receiptsCount": 0,
-          "avgTicket": 0
-        },
         {
           "monthKey": "2026-08",
           "monthLabel": "Ago/26",
@@ -475255,6 +475248,13 @@
         {
           "monthKey": "2026-12",
           "monthLabel": "Dez/26",
+          "totalSpent": 0,
+          "receiptsCount": 0,
+          "avgTicket": 0
+        },
+        {
+          "monthKey": "2027-01",
+          "monthLabel": "Jan/27",
           "totalSpent": 0,
           "receiptsCount": 0,
           "avgTicket": 0
@@ -475331,7 +475331,7 @@
       "itemsPurchasedCount": 0,
       "collectedPricesCount": 0,
       "avgTicket": 0,
-      "currentMonthLabel": "Dez/26",
+      "currentMonthLabel": "Jan/27",
       "currentMonthSpent": 0,
       "currentMonthReceiptsCount": 0,
       "previousMonthSpent": 0,
@@ -475347,13 +475347,6 @@
       "highestSpendProduct": null,
       "topProducts": [],
       "monthlySeries": [
-        {
-          "monthKey": "2026-07",
-          "monthLabel": "Jul/26",
-          "totalSpent": 0,
-          "receiptsCount": 0,
-          "avgTicket": 0
-        },
         {
           "monthKey": "2026-08",
           "monthLabel": "Ago/26",
@@ -475385,6 +475378,13 @@
         {
           "monthKey": "2026-12",
           "monthLabel": "Dez/26",
+          "totalSpent": 0,
+          "receiptsCount": 0,
+          "avgTicket": 0
+        },
+        {
+          "monthKey": "2027-01",
+          "monthLabel": "Jan/27",
           "totalSpent": 0,
           "receiptsCount": 0,
           "avgTicket": 0
@@ -475461,7 +475461,7 @@
       "itemsPurchasedCount": 0,
       "collectedPricesCount": 0,
       "avgTicket": 0,
-      "currentMonthLabel": "Dez/26",
+      "currentMonthLabel": "Jan/27",
       "currentMonthSpent": 0,
       "currentMonthReceiptsCount": 0,
       "previousMonthSpent": 0,
@@ -475477,13 +475477,6 @@
       "highestSpendProduct": null,
       "topProducts": [],
       "monthlySeries": [
-        {
-          "monthKey": "2026-07",
-          "monthLabel": "Jul/26",
-          "totalSpent": 0,
-          "receiptsCount": 0,
-          "avgTicket": 0
-        },
         {
           "monthKey": "2026-08",
           "monthLabel": "Ago/26",
@@ -475515,6 +475508,13 @@
         {
           "monthKey": "2026-12",
           "monthLabel": "Dez/26",
+          "totalSpent": 0,
+          "receiptsCount": 0,
+          "avgTicket": 0
+        },
+        {
+          "monthKey": "2027-01",
+          "monthLabel": "Jan/27",
           "totalSpent": 0,
           "receiptsCount": 0,
           "avgTicket": 0
@@ -475591,7 +475591,7 @@
       "itemsPurchasedCount": 0,
       "collectedPricesCount": 0,
       "avgTicket": 0,
-      "currentMonthLabel": "Dez/26",
+      "currentMonthLabel": "Jan/27",
       "currentMonthSpent": 0,
       "currentMonthReceiptsCount": 0,
       "previousMonthSpent": 0,
@@ -475607,13 +475607,6 @@
       "highestSpendProduct": null,
       "topProducts": [],
       "monthlySeries": [
-        {
-          "monthKey": "2026-07",
-          "monthLabel": "Jul/26",
-          "totalSpent": 0,
-          "receiptsCount": 0,
-          "avgTicket": 0
-        },
         {
           "monthKey": "2026-08",
           "monthLabel": "Ago/26",
@@ -475645,6 +475638,13 @@
         {
           "monthKey": "2026-12",
           "monthLabel": "Dez/26",
+          "totalSpent": 0,
+          "receiptsCount": 0,
+          "avgTicket": 0
+        },
+        {
+          "monthKey": "2027-01",
+          "monthLabel": "Jan/27",
           "totalSpent": 0,
           "receiptsCount": 0,
           "avgTicket": 0
