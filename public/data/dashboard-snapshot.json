@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generatedAt": "2027-01-02T03:47:15.940Z",
+  "generatedAt": "2027-01-02T10:55:55.253Z",
   "homeLocation": {
     "lat": -23.305,
     "lng": -45.965,
@@ -6355,7 +6355,7 @@
       "estimated_package_price": 0.59,
       "min_historical_price": 0.59,
       "max_historical_price": 0.59,
-      "days_since_last_seen": 184,
+      "days_since_last_seen": 185,
       "last_seen_at": "2026-07-01T10:52:02.000Z",
       "observations_count": 2
     },
@@ -7273,7 +7273,7 @@
       "estimated_package_price": 3.49,
       "min_historical_price": 3.49,
       "max_historical_price": 3.49,
-      "days_since_last_seen": 184,
+      "days_since_last_seen": 185,
       "last_seen_at": "2026-07-01T10:52:02.000Z",
       "observations_count": 1
     },
@@ -7290,7 +7290,7 @@
       "estimated_package_price": 2.29,
       "min_historical_price": 2.29,
       "max_historical_price": 2.29,
-      "days_since_last_seen": 184,
+      "days_since_last_seen": 185,
       "last_seen_at": "2026-07-01T10:52:02.000Z",
       "observations_count": 1
     },
